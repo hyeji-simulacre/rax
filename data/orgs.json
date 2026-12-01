@@ -2521,5 +2521,17 @@
     "url": "https://www.unibo.it"
    }
   ]
+ },
+ {
+  "id": "taebaek-city",
+  "name": "태백시",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.taebaek.go.kr"
+   }
+  ]
  }
 ]
