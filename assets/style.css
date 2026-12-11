@@ -235,7 +235,7 @@ body.asking .ask-q { font-size: 18px; color: var(--ink-2); }
   backdrop-filter: blur(16px) saturate(160%); -webkit-backdrop-filter: blur(16px) saturate(160%);
   display: flex; justify-content: space-between; align-items: center; gap: 8px;
 }
-.cat-tile .label b { font: 600 16px var(--ko); letter-spacing: -.02em; text-shadow: 0 1px 8px rgba(0, 0, 0, .15); }
+.cat-tile .label b { font: 600 16px var(--ko); letter-spacing: -.02em; word-break: keep-all; text-shadow: 0 1px 8px rgba(0, 0, 0, .15); }
 .cat-tile .label small { display: block; font: 400 12px var(--en); opacity: .9; }
 .cat-tile .label span.n { font: 600 22px var(--en); }
 
@@ -924,7 +924,7 @@ body.asking::after { height: 520px; }
 .cp-cats button { flex: none; border: 0; background: none; padding: 10px 0; font: 600 15px var(--ko); color: var(--ink-3); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .cp-cats button[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 .cp-en { margin: 0; font: 500 14px var(--en); color: var(--ink-3); }
-.cp-head h1 { margin: 6px 0 0; font: 800 clamp(40px, 6vw, 80px)/1.05 var(--ko); letter-spacing: -.05em; }
+.cp-head h1 { margin: 6px 0 0; font: 800 clamp(40px, 6vw, 80px)/1.05 var(--ko); letter-spacing: -.05em; word-break: keep-all; }
 .cp-head h1 span { margin-left: 14px; font: 500 clamp(18px, 2vw, 24px) var(--en); color: var(--ink-3); letter-spacing: 0; vertical-align: .9em; }
 .cp-search { margin: 32px 0 20px; max-width: 640px; }
 .cp-filters { display: grid; gap: 10px; }

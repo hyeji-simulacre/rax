@@ -23,7 +23,7 @@ body:
     id: category
     attributes:
       label: 카테고리
-      options: ["분류·평가", "공개·비식별", "OCR·고문서", "메타데이터·기술", "검색·챗봇", "음성·영상", "보존·관리 자동화", "정책·가이드"]
+      options: ["분류·평가", "공개·비식별", "OCR·고문서", "메타데이터·기술·패러데이터", "검색·챗봇", "음성·영상", "보존·관리 자동화", "정책·가이드"]
   - type: textarea
     id: summary
     attributes:

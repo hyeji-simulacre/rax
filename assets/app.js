@@ -14,7 +14,7 @@
       icon: '<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h4"/>' },
     { key: "OCR·고문서", en: "OCR & Manuscripts", c: ["#a02928", "#c23634"],
       icon: '<path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h5"/>' },
-    { key: "메타데이터·기술", en: "Metadata & Description", c: ["#c23634", "#d54746"],
+    { key: "메타데이터·기술·패러데이터", en: "Metadata, Description & Paradata", c: ["#c23634", "#d54746"],
       icon: '<path d="M20 12 12 20l-8-8V4h8z"/><circle cx="8.5" cy="8.5" r="1.5"/>' },
     { key: "검색·챗봇", en: "Discovery & Chat", c: ["#d54746", "#df6b6a"],
       icon: '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/>' },
@@ -26,6 +26,11 @@
       icon: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M9 8h6M9 12h6"/>' },
   ];
   const CAT = Object.fromEntries(CATS.map(c => [c.key, c]));
+  // 이름을 바꾼 카테고리: 예전 공유 링크(#cat=, ?cat=)도 새 이름으로 연다
+  const CAT_ALIAS = { "메타데이터·기술": "메타데이터·기술·패러데이터" };
+  const catKey = k => CAT_ALIAS[k] || k;
+  // 긴 카테고리 이름은 단어 중간이 아니라 가운뎃점(·) 뒤에서만 줄을 바꾼다 (CSS word-break: keep-all과 함께 씀)
+  const catLabel = k => esc(k).replace(/·/g, "·<wbr>");
   const FACETS = [
     { field: "country", label: "국가", values: [] }, // 데이터를 읽은 뒤 사례가 많은 나라 순으로 채운다
     { field: "format", label: "형식", values: ["MCP·API", "GitHub·오픈소스", "사이트·서비스", "논문", "보고서", "기사·발표"] },
@@ -175,7 +180,7 @@
     $("#catGrid").innerHTML = CATS.map(c => {
       const n = cases.filter(x => x.category === c.key).length;
       return `<button class="cat-tile" data-cat="${esc(c.key)}" style="--cat:${c.c[0]}">
-        <span class="label"><b>${esc(c.key)}</b><small>${esc(c.en)}</small></span>
+        <span class="label"><b>${catLabel(c.key)}</b><small>${esc(c.en)}</small></span>
         <span class="n">${n}<small>건</small></span>
       </button>`;
     }).join("");
@@ -694,7 +699,7 @@
     const c = CAT[cp.cat]; if (!c) return;
     const total = cases.filter(it => it.category === cp.cat).length;
     $("#cpEn").textContent = c.en;
-    $("#cpTitle").innerHTML = `${esc(cp.cat)}<span>${total}</span>`;
+    $("#cpTitle").innerHTML = `${catLabel(cp.cat)}<span>${total}</span>`;
     $("#cpCats").innerHTML = CATS.map(x => `<button type="button" data-cpcat="${esc(x.key)}" aria-pressed="${x.key === cp.cat}">${esc(x.key)}</button>`).join("");
     // 상세 조건: 지역 · 형식 · 주체. 고를 수 있는 것만, 건수와 함께
     $("#cpFilters").innerHTML = FACETS.map(f => {
@@ -748,7 +753,7 @@
     else if (cat) { if (inView !== "cat" || cp.cat !== cat) openCat(cat, { push: false }); else showView("cat"); }
     else showHome();
   }
-  const catFromHash = () => { const m = /^#cat=(.+)$/.exec(location.hash); return m ? decodeURIComponent(m[1]) : null; };
+  const catFromHash = () => { const m = /^#cat=(.+)$/.exec(location.hash); return m ? catKey(decodeURIComponent(m[1])) : null; };
 
   // ---------- 만든 사람·조직 목록 ----------
   let makerTab = "전체", makerShown = 24, makerQ = "", makerCountry = "";
@@ -974,7 +979,7 @@
   function readParams() {
     const p = new URLSearchParams(location.search);
     state.q = p.get("q") || ""; $("#q").value = state.q;
-    state.cat = CAT[p.get("cat")] ? p.get("cat") : null;
+    state.cat = CAT[catKey(p.get("cat"))] ? catKey(p.get("cat")) : null;
     for (const f of FACETS) state[f.field] = f.values.includes(p.get(f.field)) ? p.get(f.field) : null;
   }
 
