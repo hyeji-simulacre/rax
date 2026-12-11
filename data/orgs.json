@@ -2533,5 +2533,264 @@
     "url": "https://www.taebaek.go.kr"
    }
   ]
+ },
+ {
+  "id": "mois",
+  "name": "행정안전부",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.mois.go.kr"
+   }
+  ]
+ },
+ {
+  "id": "seoul-library",
+  "name": "서울도서관",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://lib.seoul.go.kr"
+   }
+  ]
+ },
+ {
+  "id": "list-corp",
+  "name": "리스트",
+  "type": "기업",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "university-of-southampton",
+  "name": "University of Southampton",
+  "nameKo": "사우샘프턴대학교",
+  "type": "학계·연구",
+  "country": "영국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.southampton.ac.uk"
+   }
+  ]
+ },
+ {
+  "id": "us-hhs",
+  "name": "U.S. Department of Health and Human Services",
+  "nameKo": "미국 보건복지부",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.hhs.gov"
+   }
+  ]
+ },
+ {
+  "id": "arub-cas",
+  "name": "Institute of Archaeology of the Czech Academy of Sciences, Brno",
+  "nameKo": "체코 과학원 브르노 고고학연구소",
+  "type": "학계·연구",
+  "country": "체코",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.arub.cz"
+   }
+  ]
+ },
+ {
+  "id": "icaew",
+  "name": "Institute of Chartered Accountants in England and Wales (ICAEW)",
+  "nameKo": "잉글랜드·웨일스 공인회계사협회",
+  "type": "기업",
+  "country": "영국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.icaew.com"
+   }
+  ]
+ },
+ {
+  "id": "american-university-library",
+  "name": "American University Library",
+  "nameKo": "아메리칸대학교 도서관",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.american.edu/library/"
+   }
+  ]
+ },
+ {
+  "id": "university-of-idaho-library",
+  "name": "University of Idaho Library",
+  "nameKo": "아이다호대학교 도서관",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.lib.uidaho.edu"
+   }
+  ]
+ },
+ {
+  "id": "uga-hargrett",
+  "name": "Hargrett Rare Book and Manuscript Library, University of Georgia",
+  "nameKo": "조지아대학교 하그렛 희귀본·필사본 도서관",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.libs.uga.edu/hargrett"
+   }
+  ]
+ },
+ {
+  "id": "archion",
+  "name": "Kirchenbuchportal GmbH (Archion)",
+  "nameKo": "아르시온 교회기록 포털",
+  "type": "기업",
+  "country": "독일",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.archion.de"
+   }
+  ]
+ },
+ {
+  "id": "stanford-htp-lab",
+  "name": "Stanford Health & Toxics Policy Lab",
+  "nameKo": "스탠퍼드대 보건·독성정책 연구실",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": []
+ },
+ {
+  "id": "itarunnn",
+  "name": "itarunnn",
+  "type": "개인·커뮤니티",
+  "country": "일본",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://github.com/itarunnn"
+   }
+  ]
+ },
+ {
+  "id": "guangdong-archives",
+  "name": "广东省档案馆",
+  "nameKo": "광둥성당안관",
+  "type": "공공기관",
+  "country": "중국",
+  "links": []
+ },
+ {
+  "id": "beijing-chaoyang-archives",
+  "name": "北京市朝阳区档案馆",
+  "nameKo": "베이징시 차오양구당안관",
+  "type": "공공기관",
+  "country": "중국",
+  "links": []
+ },
+ {
+  "id": "guangzhou-archives",
+  "name": "广州市档案馆",
+  "nameKo": "광저우시당안관",
+  "type": "공공기관",
+  "country": "중국",
+  "links": []
+ },
+ {
+  "id": "zhoushan-archives",
+  "name": "舟山市档案馆",
+  "nameKo": "저우산시당안관",
+  "type": "공공기관",
+  "country": "중국",
+  "links": []
+ },
+ {
+  "id": "wenzhou-lucheng-archives",
+  "name": "温州市鹿城区档案馆",
+  "nameKo": "원저우시 루청구당안관",
+  "type": "공공기관",
+  "country": "중국",
+  "links": []
+ },
+ {
+  "id": "austria-bka",
+  "name": "Bundeskanzleramt Österreich",
+  "nameKo": "오스트리아 연방총리실",
+  "type": "공공기관",
+  "country": "오스트리아",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.bundeskanzleramt.gv.at"
+   }
+  ]
+ },
+ {
+  "id": "ined",
+  "name": "Institut national d'études démographiques (INED)",
+  "nameKo": "프랑스 국립인구연구소",
+  "type": "학계·연구",
+  "country": "프랑스",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.ined.fr"
+   }
+  ]
+ },
+ {
+  "id": "iga-city",
+  "name": "伊賀市",
+  "nameKo": "이가시",
+  "type": "공공기관",
+  "country": "일본",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.city.iga.lg.jp"
+   }
+  ]
+ },
+ {
+  "id": "fixer",
+  "name": "株式会社FIXER",
+  "nameKo": "FIXER",
+  "type": "기업",
+  "country": "일본",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.fixer.co.jp"
+   }
+  ]
+ },
+ {
+  "id": "lazyants",
+  "name": "lazyants",
+  "type": "개인·커뮤니티",
+  "country": "국제",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://github.com/lazyants"
+   }
+  ]
  }
 ]

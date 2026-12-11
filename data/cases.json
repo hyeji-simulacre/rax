@@ -1097,7 +1097,7 @@
   "year": 2026,
   "format": "GitHub·오픈소스",
   "category": "OCR·고문서",
-  "summary": "2026년 2월 공개된 NDLOCR 경량판으로, GPU 없이 일반 PC(Windows·Mac·Linux)에서 빠르게 돌아가는 데스크톱 앱이다. 기존 NDLOCR이 약했던 영문과 손글씨도 실험적으로 지원하며 CC BY 4.0으로 배포된다.",
+  "summary": "2026년 2월 공개된 NDLOCR 경량판으로, GPU 없이 일반 PC(Windows·Mac·Linux)에서 빠르게 돌아가는 데스크톱 앱이다. 기존 NDLOCR이 약했던 영문과 손글씨도 실험적으로 지원하며 CC BY 4.0으로 배포된다. 2026년 11월 24일 공개된 2.0에서는 손글씨 인식이 크게 나아졌고, 영문·손글씨 정식 지원, 표의 HTML 구조화, 읽어주기용 Text DAISY 출력이 더해졌다.",
   "tags": [
    "경량 OCR",
    "CC BY 4.0",
@@ -5833,5 +5833,640 @@
    "기록관리협의회"
   ],
   "url": "https://www.kwnews.co.kr/article/20261130500299"
+ },
+ {
+  "id": "b63b6ca7a9",
+  "title": "어렵고 낯선 옛 문장도 번역·요약…'근대 역사 자료 AI 서비스'",
+  "org": "국사편찬위원회",
+  "orgIds": [
+   "nihk"
+  ],
+  "orgType": "공공기관",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2026,
+  "format": "사이트·서비스",
+  "category": "OCR·고문서",
+  "summary": "국사편찬위원회가 2026년 12월 7일 '근대 역사자료 AI 서비스' 누리집(ailab.history.go.kr)을 열었다. 1876~1945년 한문·국한문·일본어로 쓰인 근대 자료를 대상으로, 사진 속 옛 문장을 판독하는 OCR, 현대어 번역·요약, 한국 근대사 질문에 답하는 의미 검색을 제공한다. 위원회가 쌓아 온 원문·국역문·역사용어를 AI 학습에 썼고, 결과에 오류가 있을 수 있어 참고용이라고 안내한다.",
+  "tags": [
+   "근대사료",
+   "OCR",
+   "기계번역",
+   "의미 검색",
+   "공공AX"
+  ],
+  "url": "https://www.yna.co.kr/view/AKR20261207152600005"
+ },
+ {
+  "id": "4a6f3907c9",
+  "title": "나라지식정보, 30만 건 근대 사료 OCR 1등급 인증 NARA OCR v1.0 시스템 공개",
+  "org": "나라지식정보 / 리스트 / 국사편찬위원회",
+  "orgIds": [
+   "nara-knowledge-information",
+   "list-corp",
+   "nihk"
+  ],
+  "orgType": "기업",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "과기정통부 공공AX 프로젝트 '한국 근대 다문자 자료 활용 지원 AI 솔루션 개발 및 실증'의 시험 성과다. 국사편찬위원회의 근대 역사자료 원문 30만 건 이상을 바탕으로 만든 NARA OCR v1.0이 TTA GS인증 1등급을 받았고, 번역·요약 LLM은 BERTScore F1 97.97%, 하이브리드 RAG 검색은 Recall@5 86%(기준 80%)를 기록했다(각 평가자료 200건). 국사편찬위원회 '근대 역사자료 AI 서비스'를 만든 사업이다.",
+  "tags": [
+   "공공AX",
+   "OCR",
+   "RAG",
+   "근대사료",
+   "성능시험"
+  ],
+  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492847"
+ },
+ {
+  "id": "21f6d74b2b",
+  "title": "'AI 서울시 백과'에 물어보세요! 정책 자료 2.6만권 AI로 찾는다",
+  "org": "서울도서관",
+  "orgIds": [
+   "seoul-library"
+  ],
+  "orgType": "공공기관",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2026,
+  "format": "사이트·서비스",
+  "category": "검색·챗봇",
+  "summary": "서울도서관이 2026년 12월 8일부터 RAG 기반 AI 검색서비스 'AI 서울시 백과'를 시범 운영한다. 1952~2026년 발간된 서울시 공개자료 2만 6천여 권(약 280만 쪽)이 대상이며, 이미지 문서에도 문자인식을 적용해 표 속 수치까지 찾는다. 답변 문장마다 출처 번호와 원본 페이지·인용 구절을 보여 주고, 30개 언어를 지원하며 질문 속 개인정보는 자동으로 가린다.",
+  "tags": [
+   "RAG",
+   "행정간행물",
+   "출처 표시",
+   "지자체",
+   "다국어"
+  ],
+  "url": "https://mediahub.seoul.go.kr/archives/2020273"
+ },
+ {
+  "id": "7d701c5bd6",
+  "title": "행정안전부, AI가 정보공개청구 내용 요약하고 처리방향 제시까지 척척",
+  "org": "행정안전부",
+  "orgIds": [
+   "mois"
+  ],
+  "orgType": "공공기관",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2024,
+  "format": "기사·발표",
+  "category": "정보공개",
+  "summary": "행정안전부가 민간 LLM을 응용한 'AI 기반 정보공개 민원처리 지원모델'을 만들어 2024년 1월 범정부 데이터 분석시스템에 올렸다. 서초구·양천구·여주시의 정보공개 청구 데이터 약 4만 3천 건으로 만들었고, 청구 내용을 3분의 1 분량으로 요약하고 비슷한 과거 처리 내역과 관련 법령을 자동으로 찾아 준다. 2024년 사례라 지금 기술과는 차이가 있을 수 있다.",
+  "tags": [
+   "정보공개청구",
+   "LLM",
+   "요약",
+   "유사사례 검색",
+   "범정부"
+  ],
+  "url": "https://newsseoul.co.kr/news/view/1065589218476854"
+ },
+ {
+  "id": "d055aa39dc",
+  "title": "archive-bm-tools — 기록관리 담당자를 위한 Claude 스킬 45종",
+  "org": "송창기 (changgi)",
+  "orgIds": [
+   "changgi"
+  ],
+  "orgType": "개인·커뮤니티",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2026,
+  "format": "GitHub·오픈소스",
+  "category": "보존·관리 자동화",
+  "summary": "공공기관 기록관리 담당자의 반복 업무를 Claude Code로 처리하는 플러그인 모음이다. 생산현황 통보서 자동 작성, 이관 목록과 실물 대조, 비공개 재분류 대상 추출, PDF/A 적합성 확인 등 스킬 45종과 법정 보존기간 데이터 10,084행을 담았다. 스크립트가 점검·초안을 만들고 결정은 담당자가 하며, 비밀기록물은 AI가 접근하지 못하게 막는다. MCP 엔진과 체험 사이트를 함께 공개했다.",
+  "tags": [
+   "Claude",
+   "에이전트 스킬",
+   "MCP",
+   "생산현황 통보",
+   "보존기간"
+  ],
+  "url": "https://github.com/changgi/archive-bm-tools"
+ },
+ {
+  "id": "07a1bd6dac",
+  "title": "archive-tools",
+  "org": "송창기 (changgi)",
+  "orgIds": [
+   "changgi"
+  ],
+  "orgType": "개인·커뮤니티",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2026,
+  "format": "MCP·API",
+  "apiType": "MCP",
+  "category": "OCR·고문서",
+  "summary": "한국학중앙연구원 한국고문서자료관의 고문서를 AI로 판독·번역·해제해 전시·교육용 결과물로 만드는 Claude 플러그인과 원격 MCP 서버다. 문서 726건(소장처 131곳, 1403~2000년, 판독 한자 44,093자)의 결과를 CC BY 4.0으로 공개했고, MCP 도구 13종으로 검색·인용과 훼손된 글자 추정 후보를 제공한다. 편마다 출처·작업 이력·해시값을 기록해 AI 처리 과정을 남긴다.",
+  "tags": [
+   "고문서",
+   "MCP",
+   "Claude 플러그인",
+   "판독·번역",
+   "패러데이터"
+  ],
+  "url": "https://github.com/changgi/archive-tools"
+ },
+ {
+  "id": "06efde5695",
+  "title": "AI reads centuries-old handwriting to reveal Britain's vast historic shipping trade",
+  "titleKo": "AI가 수백 년 전 손글씨를 읽어 영국의 해상무역 역사를 밝히다",
+  "org": "University of Southampton",
+  "orgIds": [
+   "university-of-southampton"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "영국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "사우샘프턴대 연구진이 영국 국립기록원(큐)에 있는 1565년 이후의 손글씨 '항구 장부' 약 10만 쪽을 스캔하고, AI에 세관 관리들의 필체와 시대별 철자를 학습시켜 항해·선박·항구·화물 정보를 뽑아냈다. 이 데이터로 영국 해상무역을 보여 주는 인터랙티브 지도와 데이터베이스를 공개했다. 연구책임자는 사람의 검수가 필요했지만 AI 없이는 수년 걸렸을 작업을 크게 앞당겼다고 밝혔다.",
+  "tags": [
+   "손글씨 인식",
+   "항구 장부",
+   "영국 국립기록원",
+   "인터랙티브 지도"
+  ],
+  "url": "https://www.southampton.ac.uk/news/2026/10/ai-reads-centuriesold-handwriting-to-reveal-britains-vast-historic-shipping-trade.page"
+ },
+ {
+  "id": "df1c66b64a",
+  "title": "HHS tests AI in FOIA processing, launches 'radical transparency' website",
+  "titleKo": "미국 보건복지부, 정보공개청구 처리에 AI 시범 적용",
+  "org": "U.S. Department of Health and Human Services",
+  "orgIds": [
+   "us-hhs"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "정보공개",
+  "summary": "미국 보건복지부(HHS)가 정보공개청구(FOIA) 기록 처리에 AI를 시범 적용했다. 시스템은 중복 문서를 찾고 비공개 가림을 제안하며, 한 시험에서 13,089쪽을 8시간 4분 만에 처리해 148,813건을 가렸고 사람 재검토 기준 오류율은 5% 미만이었다. 같은 시기 기록 9만여 건을 AI로 검색하는 투명성 포털을 열었다.",
+  "tags": [
+   "FOIA",
+   "비공개 가림",
+   "정보공개",
+   "사전공개"
+  ],
+  "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/"
+ },
+ {
+  "id": "45e63e9efc",
+  "title": "atrium-photo-classification",
+  "titleKo": "ATRIUM 고고학 사진 아카이브 분류 도구",
+  "org": "Institute of Archaeology of the Czech Academy of Sciences, Brno",
+  "orgIds": [
+   "arub-cas"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "체코",
+  "year": 2026,
+  "format": "GitHub·오픈소스",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "체코 과학원 브르노 고고학연구소가 ATRIUM 프로젝트로 공개한 도구다. 고고학 사진 아카이브의 사진을 CLIP 임베딩과 분류기로 발굴현장·유물·항공사진·도면 등 8개 범주로 나누고 신뢰도를 붙이며, 공개 모델의 시험셋 정확도는 95.87%다. 실행할 때마다 도구 버전, 매개변수, 입력 파일 해시, 평가 지표를 RO-Crate로 기록해 AI 처리 과정을 패러데이터로 남긴다.",
+  "tags": [
+   "패러데이터",
+   "RO-Crate",
+   "CLIP",
+   "사진 아카이브",
+   "고고학"
+  ],
+  "url": "https://github.com/arubrno/atrium-photo-classification"
+ },
+ {
+  "id": "bd481fd9f0",
+  "title": "AI-powered metadata workflows at the ICAEW Digital Archive",
+  "titleKo": "ICAEW 디지털 아카이브의 AI 기반 메타데이터 작업 흐름",
+  "org": "Institute of Chartered Accountants in England and Wales (ICAEW)",
+  "orgIds": [
+   "icaew"
+  ],
+  "orgType": "기업",
+  "region": "해외",
+  "country": "영국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "ICAEW 디지털 아카이브가 Preservica에 최소 메타데이터로 쌓아 둔 기술(description) 적체를 줄이려고 LLM 기반 작성 흐름을 만들었다. 목록 작성 지침과 주제어 목록을 프롬프트에 담아 구조화된 메타데이터를 만들고, 웨비나는 WhisperX로 먼저 전사한다. 아키비스트가 결과를 검수하며, 설명 끝에 '(AI generated description)'을 붙여 AI가 만든 메타데이터임을 밝힌다.",
+  "tags": [
+   "패러데이터",
+   "LLM 메타데이터",
+   "Preservica",
+   "WhisperX",
+   "적체 해소"
+  ],
+  "url": "https://www.dpconline.org/blog/ai-powered-metadata-workflows-at-icaew-craig-mccarthy"
+ },
+ {
+  "id": "36fdff87a5",
+  "title": "Attribution Type: Artificial Intelligence (AI) / Machine Generated Label",
+  "titleKo": "NARA 카탈로그의 'AI·기계 생성' 표시",
+  "org": "U.S. National Archives and Records Administration (NARA)",
+  "orgIds": [
+   "nara-us"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "미국",
+  "year": 2024,
+  "format": "사이트·서비스",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "미국 국립기록관리청(NARA)의 카탈로그 데이터 지침은 NARA나 협력기관이 AI·머신러닝으로 만든 태그와 전사문에 'AI/기계 생성' 표시를 붙이도록 정한다. 이 표시는 실제 카탈로그의 기술과 디지털 객체에 붙어 기계 생성 콘텐츠를 구분해 보여 준다. 2024년 기준 지침이라 지금은 달라졌을 수 있다.",
+  "tags": [
+   "패러데이터",
+   "AI 생성 표시",
+   "NARA 카탈로그",
+   "기여 표시"
+  ],
+  "url": "https://www.archives.gov/research/catalog/lcdrg/elements/attribution-ai"
+ },
+ {
+  "id": "c7a28a2d05",
+  "title": "American University Library Policy on the Use of AI-Generated Descriptive Metadata",
+  "titleKo": "아메리칸대 도서관 AI 생성 기술 메타데이터 정책",
+  "org": "American University Library",
+  "orgIds": [
+   "american-university-library"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2025,
+  "format": "사이트·서비스",
+  "category": "정책·가이드",
+  "summary": "아메리칸대 도서관은 2025년 8월부터 JSTOR Seeklight로 디지털 컬렉션의 기술 메타데이터를 AI로 만드는 시범 운영을 하고 있다. AI가 만든 메타데이터가 들어간 레코드에는 'AI-Generated Metadata Statement' 필드로 출처를 밝히고, 개인정보와 데이터 등급 기준에 따라 AI에 맡길 컬렉션을 고른다.",
+  "tags": [
+   "패러데이터",
+   "JSTOR Seeklight",
+   "AI 생성 메타데이터",
+   "디지털 컬렉션"
+  ],
+  "url": "https://digitalcollections.american.edu/use-of-ai-generated-descriptive-metadata"
+ },
+ {
+  "id": "02390d9c54",
+  "title": "ohmsi-kit (Oral History Multi-Speaker Interpretation Kit)",
+  "titleKo": "구술사 다화자 전사 키트",
+  "org": "University of Idaho Library",
+  "orgIds": [
+   "university-of-idaho-library"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "GitHub·오픈소스",
+  "category": "음성·영상",
+  "summary": "아이다호대 도서관이 Whisper 음성인식과 SpeechBrain 화자 분리로 구술 녹음을 화자별·시간별 전사문(CSV)으로 만드는 오픈소스 키트를 공개했다. 녹음 품질에 따라 단계별로 일괄 처리하고, 로컬 편집 화면에서 들으며 고친다. 1970년대 수집된 라타 카운티 구술사 컬렉션(550시간 이상)을 전사하려고 만들었다.",
+  "tags": [
+   "Whisper",
+   "화자 분리",
+   "구술사",
+   "오픈소스"
+  ],
+  "url": "https://github.com/Scholarly-Projects/ohmsi-kit"
+ },
+ {
+  "id": "83050bfcf4",
+  "title": "Sustainable efficiency: How the University of Georgia transcribed 20,000 pages in two months",
+  "titleKo": "조지아대, 두 달 만에 손글씨 2만 쪽 전사",
+  "org": "Hargrett Rare Book and Manuscript Library, University of Georgia",
+  "orgIds": [
+   "uga-hargrett",
+   "read-coop"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "조지아대 하그렛 도서관이 노예화된 사람들의 이름을 기록에서 찾는 'Finding Their Names' 사업에 Transkribus를 썼다. 80여 개 컬렉션의 18~19세기 손글씨 문서 2만여 쪽을 2명이 두 달 안에 전사했고, 업로드·인식·내려받기를 자동화하는 스크립트를 함께 썼다. 업체(Transkribus) 블로그에 실린 사례다.",
+  "tags": [
+   "Transkribus",
+   "손글씨 인식",
+   "노예제 기록",
+   "특수 컬렉션"
+  ],
+  "url": "https://www.transkribus.org/blog/sustainable-efficiency-how-the-university-of-georgia-transcribed-20000-pages-in-two-months"
+ },
+ {
+  "id": "b72b87d44d",
+  "title": "Strategic AI integration: How Archion implemented the Transkribus API",
+  "titleKo": "독일 교회기록 포털 Archion, Transkribus API로 AI 판독 연동",
+  "org": "Kirchenbuchportal GmbH (Archion)",
+  "orgIds": [
+   "archion",
+   "read-coop"
+  ],
+  "orgType": "기업",
+  "region": "해외",
+  "country": "독일",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "독일 25개 이상 기록관의 교회 장부 20만여 권(이미지 3,200만여 장)을 제공하는 족보 연구 포털 Archion이 Transkribus API를 뷰어에 연동했다. 이용자가 요청하면 몇 분 안에 Kurrent 같은 옛 필기체의 판독문이 원본 이미지 위에 겹쳐 표시된다. 업체(Transkribus) 블로그에 실린 사례다.",
+  "tags": [
+   "Transkribus API",
+   "교회 장부",
+   "Kurrent",
+   "족보"
+  ],
+  "url": "https://www.transkribus.org/blog/strategic-ai-integration-archion-transkribus-api"
+ },
+ {
+  "id": "56ad4f951e",
+  "title": "INDRA: A New AI Tool for Exploring Tobacco, Fossil Fuel, and Chemical Industry Archives",
+  "titleKo": "INDRA: 산업 문서 아카이브 탐색용 AI 도구",
+  "org": "Stanford Health & Toxics Policy Lab",
+  "orgIds": [
+   "stanford-htp-lab"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "논문",
+  "category": "검색·챗봇",
+  "summary": "소송으로 공개된 담배·화학·화석연료 산업 내부 문서(UCSF Industry Documents Library, ToxicDocs 등)를 LLM으로 조사하는 연구 플랫폼을 소개한 논문이다. 이용자가 고른 문서 묶음 안에서만 답하게 하고, 기록 근거와 모델 자체 추론을 구분해 표시하며, 모든 답을 검증할 수 있게 출력 구조를 강제한다.",
+  "tags": [
+   "RAG",
+   "출처 표시",
+   "패러데이터",
+   "산업 문서"
+  ],
+  "url": "https://arxiv.org/abs/2609.11261"
+ },
+ {
+  "id": "6a0d488444",
+  "title": "jp-lit-mcp",
+  "titleKo": "일본 학술문헌·디지털아카이브 조사 MCP",
+  "org": "itarunnn",
+  "orgIds": [
+   "itarunnn"
+  ],
+  "orgType": "개인·커뮤니티",
+  "region": "해외",
+  "country": "일본",
+  "year": 2026,
+  "format": "MCP·API",
+  "apiType": "MCP",
+  "category": "검색·챗봇",
+  "summary": "일본 국립공문서관 디지털아카이브, 아시아역사자료센터(JACAR), 재팬서치, NDL 디지털컬렉션 전문검색, 국회 회의록, CiNii 등을 AI가 함께 검색하게 해 주는 MCP 서버와 조사용 스킬 묶음이다. 인용이 실제로 있는지 검증하는 스킬과 TEI·IIIF 보조 도구도 들어 있다. MIT 라이선스로 공개됐다.",
+  "tags": [
+   "MCP",
+   "국립공문서관",
+   "JACAR",
+   "재팬서치",
+   "인용 검증"
+  ],
+  "url": "https://github.com/itarunnn/jp-lit-mcp"
+ },
+ {
+  "id": "972260957d",
+  "title": "广东以AI技术赋能存量档案开放审核",
+  "titleKo": "광둥성, AI로 소장 기록 공개심사 가속",
+  "org": "广东省档案馆",
+  "orgIds": [
+   "guangdong-archives"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "중국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "공개·비식별",
+  "summary": "광둥성당안관이 쌓여 있던 기록의 공개심사를 'AI 지능 심사 + 사람 3심 재검토 + 기록관 품질검사' 방식으로 처리하고 있다. 2026년 4월까지 175만 8천 건을 AI로 심사하고 51만 6천 건을 사람이 재검토·품질검사했으며, 검수 합격률은 95% 이상이다. 첫 성과 데이터 9만 5천 건을 서비스에 연결했다.",
+  "tags": [
+   "공개심사",
+   "대량 처리",
+   "사람 검토",
+   "광둥"
+  ],
+  "url": "https://www.saac.gov.cn/daj/c100238/202604/ab781a41c02c43eb808a0b002ffdb99c.shtml"
+ },
+ {
+  "id": "74b1a59549",
+  "title": "北京朝阳区 人工智能赋能馆藏档案开放审核",
+  "titleKo": "베이징 차오양구, AI로 소장 기록 공개심사 지원",
+  "org": "北京市朝阳区档案馆",
+  "orgIds": [
+   "beijing-chaoyang-archives"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "중국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "공개·비식별",
+  "summary": "베이징 차오양구당안관이 국산 GPU 서버와 대모델을 바탕으로 AI 공개심사 시스템을 개발했다. 베이징시 공개 통제 지침과 민감어·규칙 사전을 넣었고, 사람이 심사한 기록 2만 1천 건으로 3단계 비교시험을 한 결과 사람 판단과의 일치율이 91.89%를 넘었다.",
+  "tags": [
+   "공개심사",
+   "대모델",
+   "사람 검토",
+   "베이징"
+  ],
+  "url": "https://www.saac.gov.cn/daj/c100163/202602/cb7a7ecae90649038df4fcc8def6919d.shtml"
+ },
+ {
+  "id": "87debeb798",
+  "title": "广东广州 数字档案智能筛密实现突破",
+  "titleKo": "광저우, 디지털 기록 비밀 선별 AI 도입",
+  "org": "广州市档案馆 / 广州大学",
+  "orgIds": [
+   "guangzhou-archives"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "중국",
+  "year": 2025,
+  "format": "기사·발표",
+  "category": "공개·비식별",
+  "summary": "광저우시당안관이 광저우대학 인공지능학원과 함께 디지털 기록에서 비밀 문서를 걸러 내는 '지능형 비밀 선별 시스템'을 개발해 쓰고 있다. 국산 연산 자원으로 돌아가며, 비밀 문서 재현율 99%, 비밀·비밀 아님 판별 정확도 97%를 냈고 시간당 약 2만 5천 화면을 처리한다.",
+  "tags": [
+   "비밀 선별",
+   "공개심사",
+   "국산 AI",
+   "광저우"
+  ],
+  "url": "https://www.saac.gov.cn/daj/c100238/202511/0c596f60a3d840ffb12507e14891f93e.shtml"
+ },
+ {
+  "id": "9bea92d3ff",
+  "title": "浙江舟山 AI文本大模型档案项目入选信创典型案例",
+  "titleKo": "저우산, AI 텍스트 대모델 기록관리 플랫폼",
+  "org": "舟山市档案馆",
+  "orgIds": [
+   "zhoushan-archives"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "중국",
+  "year": 2025,
+  "format": "기사·발표",
+  "category": "보존·관리 자동화",
+  "summary": "저장성 저우산시가 국산 AI 텍스트 대모델을 바탕으로 기록관리 통합 플랫폼을 만들어 시내 500여 개 기관에 지능형 기록관리 서비스를 제공한다. 전자 공문 온라인 이관부터 기록 관리까지 한 흐름으로 묶었고, 2024년 개통 이후 디지털 자원 800만여 건을 처리했다.",
+  "tags": [
+   "대모델",
+   "기록관리 플랫폼",
+   "국산화",
+   "저우산"
+  ],
+  "url": "https://www.saac.gov.cn/daj/c100203/202505/ff608cfdd3784cffa9633b3eebdd0052.shtml"
+ },
+ {
+  "id": "8751671cf0",
+  "title": "浙江温州鹿城区 应用DeepSeek技术开启档案智慧服务新篇章",
+  "titleKo": "원저우 루청구, DeepSeek로 기록 공개심사",
+  "org": "温州市鹿城区档案馆",
+  "orgIds": [
+   "wenzhou-lucheng-archives"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "중국",
+  "year": 2025,
+  "format": "기사·발표",
+  "category": "공개·비식별",
+  "summary": "원저우 루청구당안관이 DeepSeek를 내부에 설치해 공개심사와 열람 서비스에 쓰고 있다. 기록 1만여 건을 AI로 분류·심사해 정확도 91.2%를 냈고, 두 달 걸리던 공개심사를 2시간으로 줄였다고 밝혔다. 'AI 초심 → 사람 확인 → 시스템 자기학습' 구조로 운영한다.",
+  "tags": [
+   "DeepSeek",
+   "로컬 배포",
+   "공개심사",
+   "사람 검토"
+  ],
+  "url": "https://www.saac.gov.cn/daj/c100203/202504/8c4d69c28c96451386fa3d950c57bb17.shtml"
+ },
+ {
+  "id": "d5fb25f09d",
+  "title": "KI zieht in den elektronischen Akt ein",
+  "titleKo": "오스트리아 전자결재·기록 시스템(ELAK)에 AI 도입",
+  "org": "Bundeskanzleramt Österreich",
+  "orgIds": [
+   "austria-bka"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "오스트리아",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "검색·챗봇",
+  "summary": "오스트리아 연방정부가 연방행정 전자문서·기록 시스템 ELAK에 AI를 통합해 2026년 말까지 단계적으로 보급한다. ELAK 사용법 도움 채팅, 개별 문서철에 질문해 핵심 내용을 정리하는 채팅, 여러 문서를 찾고 요약하는 기능을 제공하며, 연방전산센터(BRZ)의 자체 AI 인프라에서 운영한다.",
+  "tags": [
+   "전자기록시스템",
+   "ELAK",
+   "문서철 요약",
+   "온프레미스"
+  ],
+  "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/09/ki-zieht-in-den-elektronischen-akt-ein.html"
+ },
+ {
+  "id": "4839c5c430",
+  "title": "Socface : 291 millions d'ancêtres à portée de clic",
+  "titleKo": "Socface, 인구조사 명부 인명 2억 9,100만 건 공개",
+  "org": "INED / Teklia / École d'économie de Paris",
+  "orgIds": [
+   "ined",
+   "teklia"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "프랑스",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "Socface는 1836~1936년 프랑스 인구조사 명부를 AI 손글씨 인식으로 읽어 인명 색인을 만든 사업이다. 2026년 3월 17일 기준 2억 9,100만 건이 FranceArchives에서 무료로 공개됐다. 개발 측은 철자 변이 등 오류가 섞여 있다고 밝혔다.",
+  "tags": [
+   "HTR",
+   "인구조사",
+   "인명 색인",
+   "FranceArchives",
+   "Teklia"
+  ],
+  "url": "https://www.rfgenealogie.com/infos/socface-291-millions-d-ancetres-a-portee-de-clic"
+ },
+ {
+  "id": "216d2e81e3",
+  "title": "FIXERが生成AIに黒塗り機能を標準搭載 伊賀市と共同開発",
+  "titleKo": "이가시·FIXER, 정보공개 문서 가림 처리 AI 공동 개발",
+  "org": "伊賀市 / 株式会社FIXER",
+  "orgIds": [
+   "iga-city",
+   "fixer"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "일본",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "정보공개",
+  "summary": "미에현 이가시와 FIXER가 정보공개 문서의 가림 처리(마스킹)를 돕는 기능을 함께 만들었다. AI가 개인정보 등 가릴 후보를 제시하고 최종 판단은 직원이 하며, 처리는 기관 내부 장비 안에서 끝난다. 2026년 9월부터 온프레미스 생성 AI 서비스의 기본 기능으로 제공되며, 이가시에서는 직원 약 1,000명이 생성 AI를 쓰고 있다.",
+  "tags": [
+   "정보공개",
+   "가림 처리",
+   "마스킹",
+   "온프레미스",
+   "지자체"
+  ],
+  "url": "https://voix.jp/biz/news-analysis/179162/"
+ },
+ {
+  "id": "752b7c17f4",
+  "title": "transkribus-mcp-server",
+  "org": "lazyants",
+  "orgIds": [
+   "lazyants"
+  ],
+  "orgType": "개인·커뮤니티",
+  "region": "해외",
+  "country": "국제",
+  "year": 2026,
+  "format": "MCP·API",
+  "apiType": "MCP",
+  "category": "OCR·고문서",
+  "summary": "Transkribus REST API를 AI에서 쓰게 해 주는 비공식 MCP 서버다. 컬렉션·문서 관리, 업로드, HTR·OCR 인식, 모델 관리까지 도구 300여 개를 제공하고, 클라이언트의 도구 수 제한에 맞춰 고를 수 있게 진입점을 나눴다.",
+  "tags": [
+   "MCP",
+   "Transkribus",
+   "HTR",
+   "자동화"
+  ],
+  "url": "https://github.com/lazyants/transkribus-mcp-server"
+ },
+ {
+  "id": "fb1a83ade2",
+  "title": "japan-parliament-mcp-server",
+  "titleKo": "일본 국회회의록 MCP 서버",
+  "org": "cyanheads",
+  "orgIds": [
+   "cyanheads"
+  ],
+  "orgType": "개인·커뮤니티",
+  "region": "해외",
+  "country": "일본",
+  "year": 2026,
+  "format": "MCP·API",
+  "apiType": "MCP",
+  "category": "검색·챗봇",
+  "summary": "국립국회도서관 국회회의록 검색 API로 1947년 이후 일본 국회 발언과 회의를 검색하고 원문을 읽는 MCP 서버다. API 약관에 맞춰 요청 간격을 3초 이상 두며, 원격 엔드포인트도 공개돼 있다.",
+  "tags": [
+   "MCP",
+   "국회회의록",
+   "의회기록",
+   "NDL"
+  ],
+  "url": "https://github.com/cyanheads/japan-parliament-mcp-server"
  }
 ]
