@@ -300,7 +300,7 @@
  "bb0e37143c": "thumbs/bb0e37143c.jpg",
  "bb39fc7816": {
   "fail": true,
-  "date": "2026-11-12",
+  "date": "2026-12-12",
   "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.acas.ac.cn/xwdt/gzdt/202405/t20240506_7174"
  },
  "bcf92f9da2": "thumbs/bcf92f9da2.jpg",
