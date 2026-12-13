@@ -1172,7 +1172,7 @@ body::before, body::after { max-width: 100%; }
 .cr-foot { margin: 16px 0 0; font: 400 12px/1.6 var(--ko); color: var(--ink-3); text-align: center; }
 .cr-foot a { color: inherit; }
 @media (max-width: 960px) {
-  .site-head.menu-open .links .nav-sep { width: auto; height: 1px; margin: 8px 0 0; background: none; }
+  .site-head.menu-open .links .nav-sep { width: 32px; height: 1px; margin: 10px auto 0; background: #d5d8dd; }
   .site-head.menu-open .links a.nav-credit { padding: 12px 4px 4px; font: 600 12px var(--en); letter-spacing: .14em; color: var(--ink-3); border-bottom: 0; }
   .site-head.menu-open .links #menuFeedback { border-bottom: 0; }
 }
