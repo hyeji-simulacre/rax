@@ -2852,5 +2852,17 @@
     "url": "https://www.civilwarphotosleuth.com/about"
    }
   ]
+ },
+ {
+  "id": "california-state-library",
+  "name": "California State Library",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.library.ca.gov"
+   }
+  ]
  }
 ]

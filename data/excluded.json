@@ -933,5 +933,15 @@
   "url": "https://socface.site.ined.fr/en/",
   "reason": "사업 소개 페이지라 결과가 없음: 같은 사업은 공개 성과를 다룬 기사 원문(rfgenealogie.com)으로 반영함",
   "date": "2026-12-12"
+ },
+ {
+  "url": "https://blog.tepapa.govt.nz/2026/02/03/can-ai-appraise-te-papas-public-records/",
+  "reason": "기사·발표: 시험 평가 경과. 약 3만 2천 건 중 1,000건 평가(3.5시간, 정확도 약 75%) 시험 후 '현재는 AI를 쓰지 않기로' 해 운영 사례가 아님",
+  "date": "2026-12-13"
+ },
+ {
+  "url": "https://www.capgemini.com/nl-nl/nieuws/client-stories/amsterdam-brengt-750-jaar-aan-geschiedenis-tot-leven-met-ai/",
+  "reason": "기사·발표: 업체(Capgemini) 홍보 사례로 공개 시기·운영 현황·이용 규모가 확인되지 않음. 기관 자체 발표를 찾으면 다시 검토",
+  "date": "2026-12-13"
  }
 ]
