@@ -6468,5 +6468,78 @@
    "NDL"
   ],
   "url": "https://github.com/cyanheads/japan-parliament-mcp-server"
+ },
+ {
+  "id": "9a2dd32025",
+  "title": "B.C. Government May Use AI to Redact Personal Information",
+  "titleKo": "BC주 정부, 정보공개 청구 처리에 AI 도입",
+  "org": "BC주 시민서비스부 (AOT Technologies)",
+  "orgIds": [
+   "bc-citizens-services",
+   "aot-technologies"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "캐나다",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "정보공개",
+  "summary": "캐나다 BC주 시민서비스부가 정보공개법(FOIPPA) 청구 처리에 AI를 쓰고 있다고 확인했다. 지금은 손글씨 문서 검토와 이름·주소·전화번호 같은 개인정보 가림에 시험 적용 중이며, 시스템은 AOT Technologies가 개발한다. 공개 협의 없이 도입했다는 전문가 우려도 함께 다룬다.",
+  "tags": [
+   "정보공개",
+   "FOI",
+   "가림 처리",
+   "개인정보",
+   "손글씨"
+  ],
+  "url": "https://thetyee.ca/News/2026/04/03/BC-Government-AI-Redact-Personal-Information/"
+ },
+ {
+  "id": "2e70670478",
+  "title": "Boston Public Library aims to increase access to a vast historic archive using AI",
+  "titleKo": "보스턴공공도서관, AI로 역사 정부문서 컬렉션 디지털화·검색 개선",
+  "org": "Boston Public Library (Harvard Law School Library Institutional Data Initiative)",
+  "orgIds": [
+   "boston-public-library",
+   "harvard-idi"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "미국",
+  "year": 2025,
+  "format": "기사·발표",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "보스턴공공도서관이 하버드 로스쿨 도서관 Institutional Data Initiative, OpenAI와 함께 1800년대 초부터의 정부문서(의회 보고서, 구술사 등)를 디지털화하고 문서별 메타데이터를 보강해 검색되게 하는 사업이다. 연말까지 5,000건을 디지털화하는 것이 1단계 목표이며, OpenAI는 스캔·관리 비용을 지원하되 데이터 독점권은 없다.",
+  "tags": [
+   "디지털화",
+   "메타데이터",
+   "정부문서",
+   "공공도서관",
+   "OpenAI"
+  ],
+  "url": "https://www.npr.org/2025/08/11/nx-s1-5471614/boston-public-library-harvard-ai"
+ },
+ {
+  "id": "75561898d9",
+  "title": "Civil War Photo Sleuth",
+  "titleKo": "남북전쟁 사진 인물 식별 플랫폼",
+  "org": "Virginia Tech Crowd Intelligence Lab",
+  "orgIds": [
+   "virginia-tech-crowd-intelligence-lab"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2018,
+  "format": "사이트·서비스",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "버지니아공대 Kurt Luther 연구팀이 만든 무료 웹 플랫폼으로, 얼굴 인식과 크라우드소싱을 결합해 남북전쟁 시기 신원 미상 인물 사진의 주인공을 찾는다. 사용자가 사진을 올리고 군복·계급 같은 단서를 태그하면 비슷한 얼굴의 식별된 사진을 찾아 준다. 미 의회도서관 소장 사진 식별에도 쓰였다.",
+  "tags": [
+   "얼굴 인식",
+   "사진기록",
+   "크라우드소싱",
+   "인물 식별"
+  ],
+  "url": "https://www.civilwarphotosleuth.com/"
  }
 ]

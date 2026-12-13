@@ -2792,5 +2792,65 @@
     "url": "https://github.com/lazyants"
    }
   ]
+ },
+ {
+  "id": "bc-citizens-services",
+  "name": "B.C. Ministry of Citizens' Services",
+  "type": "공공기관",
+  "country": "캐나다",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www2.gov.bc.ca/gov/content/governments/organizational-structure/ministries-organizations/ministries/citizens-services"
+   }
+  ]
+ },
+ {
+  "id": "aot-technologies",
+  "name": "AOT Technologies",
+  "type": "기업",
+  "country": "캐나다",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.aot-technologies.com/"
+   }
+  ]
+ },
+ {
+  "id": "boston-public-library",
+  "name": "Boston Public Library",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.bpl.org/"
+   }
+  ]
+ },
+ {
+  "id": "harvard-idi",
+  "name": "Harvard Law School Library Institutional Data Initiative",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://institutionaldatainitiative.org/"
+   }
+  ]
+ },
+ {
+  "id": "virginia-tech-crowd-intelligence-lab",
+  "name": "Virginia Tech Crowd Intelligence Lab",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.civilwarphotosleuth.com/about"
+   }
+  ]
  }
 ]
