@@ -34,6 +34,8 @@
       <a href="#archive">사례 아카이브</a>
       <a href="#makers">만든 사람·조직</a>
       <a href="#feedback" class="menu-only" id="menuFeedback">의견 보내기</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="#credit" class="nav-credit en" id="creditOpen" aria-haspopup="dialog">Credit</a>
     </nav>
     <div class="head-actions">
       <a class="glass-btn" href="#top" id="headAsk"><span class="ai-orb sm" aria-hidden="true"></span>AI 검색하기</a>
@@ -224,10 +226,11 @@
         <a id="footerSubmit" href="#submit">사례 제보</a>
         <a id="footerFeedback" href="#feedback">의견 보내기</a>
         <a href="https://github.com/hyeji-simulacre/rax" target="_blank" rel="noopener">GitHub</a>
+        <a id="footerCredit" href="#credit">Credit</a>
       </div>
     </div>
     <p class="foot-dev">
-      <span class="fd-by"><span class="en">created by</span> <b>혲이</b></span><i aria-hidden="true">|</i>
+      <span class="fd-by"><span class="en">created by</span> <a href="https://www.hyeji.cloud/" target="_blank" rel="noopener"><b>정혜지(혲이)</b></a></span><i aria-hidden="true">|</i>
       <span>AX로 기록관리의 혁신을 꿈꾸는 아키비스트. RAX를 만들고 매주 업데이트합니다.</span><i aria-hidden="true">|</i>
       <a href="mailto:arche.jhj@gmail.com">arche.jhj@gmail.com</a><i aria-hidden="true">|</i>
       <button type="button" id="coffeeOpen" class="en" aria-haspopup="dialog">Buy me a coffee</button>
@@ -278,6 +281,24 @@
       <h3>제보해 주셔서 고맙습니다</h3>
       <p class="muted">내용을 확인한 뒤 아카이브에 반영할게요.</p>
       <button class="glass-btn" type="button" id="submitAgain">하나 더 제보하기</button>
+    </div>
+  </dialog>
+
+  <dialog data-lenis-prevent id="creditDialog" class="detail credit-dialog" aria-labelledby="creditTitle">
+    <div class="credit-inner">
+      <button class="glass-btn icon close" type="button" id="creditClose" aria-label="닫기"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <p class="eyebrow en">Credit</p>
+      <h3 id="creditTitle">RAX를 만든 사람</h3>
+      <p class="cr-name"><b>정혜지</b> <span>(혲이)</span></p>
+      <p class="cr-bio">AX로 기록관리의 혁신을 꿈꾸는 아키비스트. 컨텍스트에이 대표. RAX를 기획·제작하고 매주 업데이트합니다.</p>
+      <ul class="cr-list">
+        <li><span class="en">Personal</span><a href="https://www.hyeji.cloud/" target="_blank" rel="noopener">hyeji.cloud</a></li>
+        <li><span class="en">Company</span><a href="https://contexta.co.kr/" target="_blank" rel="noopener">컨텍스트에이 (ContextA)</a></li>
+        <li><span class="en">Source</span><a href="https://github.com/hyeji-simulacre/rax" target="_blank" rel="noopener">github.com/hyeji-simulacre/rax</a></li>
+        <li><span class="en">Contact</span><a href="mailto:arche.jhj@gmail.com">arche.jhj@gmail.com</a></li>
+      </ul>
+      <button class="glass-btn" type="button" id="creditCoffee"><span class="en">Buy me a coffee</span></button>
+      <p class="cr-foot">© 2026 정혜지 · 데이터 <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ko" target="_blank" rel="license noopener">CC BY-NC 4.0</a> · <span class="en">Inspired by <a href="https://hollobit.github.io/PAX/" target="_blank" rel="noopener">PAX</a></span></p>
     </div>
   </dialog>
 

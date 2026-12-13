@@ -1150,3 +1150,29 @@ body::before, body::after { max-width: 100%; }
 .av-results .sem-ref { color: #5b6ee1; font-weight: 600; }
 .msg.bot .sem-tag { display: inline-block; margin: 0 0 6px 6px; font-size: 11.5px; font-weight: 600; color: #5b6ee1; }
 .av-list .av-head { flex-wrap: wrap; }
+
+/* Credit: 주 메뉴와 구분선으로 나눈 작은 회색 영문 항목 + 팝업 */
+.links { align-items: center; }
+.links .nav-sep { width: 1px; height: 14px; background: #c3c7ce; margin: 0 -8px; }
+.links a.nav-credit { font: 600 11px var(--en); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+.links a.nav-credit:hover { color: var(--ink); border-color: transparent; }
+.credit-dialog { width: min(420px, calc(100% - 32px)); }
+.credit-inner { position: relative; padding: 34px 28px 26px; }
+.credit-inner .eyebrow { margin: 0 0 6px; font: 600 11px var(--en); letter-spacing: .14em; text-transform: uppercase; color: var(--red); }
+.credit-inner h3 { margin: 0 0 18px; font: 700 21px var(--ko); letter-spacing: -.02em; }
+.cr-name { margin: 0; font: 400 17px var(--ko); }
+.cr-name b { font-weight: 700; } .cr-name span { color: var(--ink-3); }
+.cr-bio { margin: 6px 0 18px; font: 400 14px/1.6 var(--ko); color: var(--ink-3); word-break: keep-all; }
+.cr-list { list-style: none; margin: 0 0 20px; padding: 0; border-top: 1px solid var(--line); }
+.cr-list li { display: flex; gap: 12px; align-items: baseline; padding: 11px 0; border-bottom: 1px solid var(--line); }
+.cr-list li > span { flex: none; width: 72px; font: 600 11px var(--en); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.cr-list a { font: 500 14px var(--ko); color: var(--ink); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(15, 17, 21, .3); overflow-wrap: anywhere; }
+.cr-list a:hover { color: var(--red); text-decoration-color: currentColor; }
+#creditCoffee { width: 100%; justify-content: center; }
+.cr-foot { margin: 16px 0 0; font: 400 12px/1.6 var(--ko); color: var(--ink-3); text-align: center; }
+.cr-foot a { color: inherit; }
+@media (max-width: 960px) {
+  .site-head.menu-open .links .nav-sep { width: auto; height: 1px; margin: 8px 0 0; background: none; }
+  .site-head.menu-open .links a.nav-credit { padding: 12px 4px 4px; font: 600 12px var(--en); letter-spacing: .14em; color: var(--ink-3); border-bottom: 0; }
+  .site-head.menu-open .links #menuFeedback { border-bottom: 0; }
+}

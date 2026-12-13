@@ -929,6 +929,15 @@
     $("#coffeeOpen").addEventListener("click", () => $("#coffeeDialog").showModal());
     $("#coffeeClose").addEventListener("click", () => $("#coffeeDialog").close());
     $("#coffeeDialog").addEventListener("click", e => { if (e.target === $("#coffeeDialog")) $("#coffeeDialog").close(); });
+    // Credit: 머리말 메뉴 오른쪽(구분선 뒤)과 꼬리말에서 여는 만든 사람 정보
+    const cd = $("#creditDialog");
+    const openCredit = e => { e?.preventDefault(); setMenu(false); cd.showModal(); };
+    $("#creditOpen").addEventListener("click", openCredit);
+    $("#footerCredit").addEventListener("click", openCredit);
+    $("#creditClose").addEventListener("click", () => cd.close());
+    cd.addEventListener("click", e => { if (e.target === cd) cd.close(); });
+    $("#creditCoffee").addEventListener("click", () => { cd.close(); $("#coffeeDialog").showModal(); });
+    if (location.hash === "#credit") setTimeout(openCredit, 300);
   }
 
   // ---------- submit ----------
