@@ -215,7 +215,7 @@
       ...FACETS[2].values.map(o => [o, cases.filter(c => c.orgType === o)])];
     const cnt = k => cases.filter(c => D(c) === k).length;
     box.innerHTML = `
-      <div class="ai-card"><h3>AI 종류</h3><p class="sub">한 사례에 여러 종류가 쓰이면 각각 셉니다.</p>${bars(types, "aiTypes")}</div>
+      <div class="ai-card"><h3>AI 종류</h3><p class="sub">한 사례에 여러 모델이 쓰이면 각각 셉니다.</p>${bars(types, "aiTypes")}</div>
       <div class="ai-card"><h3>많이 쓰인 모델</h3><p class="sub">원문에 이름이 나온 경우만, 계열로 묶어 셉니다.</p>${bars(fams, "model")}
         <p class="foot">그 밖의 모델·도구를 쓴 사례 ${other}건 · 모델 이름은 사례를 열면 보여요</p></div>
       <div class="ai-card"><h3>모델을 밝혔나요?</h3><p class="sub">AI를 직접 쓴 사례 중 원문에 모델 이름이 나온 비율</p>
