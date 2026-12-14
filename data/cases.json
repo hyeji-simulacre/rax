@@ -24,7 +24,7 @@
    "OCR·손글씨 인식"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "0c2c3b428d",
@@ -486,8 +486,10 @@
   "aiTypes": [
    "기계번역"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "H2KE"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "67ce3c26ab",
@@ -571,8 +573,11 @@
   "aiTypes": [
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "DeBERTa-v3",
+   "SNU Thunder-DeID"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "54c309c4c0",
@@ -744,8 +749,11 @@
   "aiTypes": [
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Adlib Elevate",
+   "Iron Mountain InSight"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "706ac6d40e",
@@ -772,8 +780,12 @@
   "aiTypes": [
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Naive Bayes",
+   "Logistic Regression",
+   "Random Forest"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "c0d8da3023",
@@ -1008,7 +1020,7 @@
    "이미지·영상 분석"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "583ab66c12",
@@ -1095,8 +1107,10 @@
   "aiTypes": [
    "OCR·손글씨 인식"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Transkribus"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4d0773a9cb",
@@ -1245,8 +1259,15 @@
    "생성형 LLM",
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Mixtral 7B",
+   "Llama-3-8b",
+   "GPT-4o",
+   "Claude",
+   "Gemini",
+   "spaCy"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "83074f8390",
@@ -1304,8 +1325,10 @@
    "분류·기계학습",
    "이미지·영상 분석"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "AWS Rekognition"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "74f6b9076f",
@@ -3247,7 +3270,7 @@
    "음성 인식"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "f63ac1c4a8",
@@ -3338,8 +3361,10 @@
   "aiTypes": [
    "음성 인식"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Amazon Transcribe"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "9ffd304f1f",
@@ -3366,8 +3391,10 @@
   "aiTypes": [
    "음성 인식"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Whisper"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "a0a3282437",
@@ -3459,7 +3486,7 @@
    "이미지·영상 분석"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "ca513ed863",
@@ -3959,8 +3986,12 @@
    "임베딩·의미 검색",
    "생성형 LLM"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Cohere multilingual v3",
+   "Mistral",
+   "Claude"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "8335ab0e9d",
@@ -3986,11 +4017,10 @@
   ],
   "url": "https://moma.org/calendar/exhibitions/history/identifying-art",
   "aiTypes": [
-   "이미지·영상 분석",
-   "임베딩·의미 검색"
+   "이미지·영상 분석"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "7fe45fba45",
@@ -4136,7 +4166,7 @@
    "임베딩·의미 검색"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "23cabb331f",
@@ -4165,7 +4195,7 @@
    "임베딩·의미 검색"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "4ca8b53fb1",
@@ -4411,7 +4441,7 @@
    "음성 인식"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "63e6aabf2c",
@@ -4571,8 +4601,10 @@
    "OCR·손글씨 인식",
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Kraken"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "9d5a5938d0",
@@ -5118,8 +5150,14 @@
   "aiTypes": [
    "이미지·영상 분석"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "IBM Watson Visual Recognition",
+   "Google Cloud Vision",
+   "YOLO",
+   "Inception-v3",
+   "ResNet"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "e5c780aaa3",
@@ -5147,7 +5185,7 @@
    "임베딩·의미 검색"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "ebcf716047",
@@ -5243,7 +5281,7 @@
    "OCR·손글씨 인식"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "2d7ecfc24e",
@@ -5305,8 +5343,10 @@
    "OCR·손글씨 인식",
    "생성형 LLM"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "Gemini"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "621b6e2d1f",
@@ -5331,10 +5371,10 @@
   ],
   "url": "https://github.com/hosungseo/ai-readable-gazette-kr",
   "aiTypes": [
-   "기타"
+   "AI 연결·기반 데이터"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "da73eb2988",
@@ -5727,8 +5767,11 @@
   "aiTypes": [
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "BERT",
+   "DistilBERT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "2ead3b0f7e",
@@ -5939,7 +5982,7 @@
    "OCR·손글씨 인식"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "3a5da520ac",
@@ -6050,11 +6093,14 @@
   ],
   "url": "https://staatsbibliothek-berlin.de/en/about-the-library/projects/project-id-1060-2018",
   "aiTypes": [
-   "생성형 LLM",
+   "OCR·손글씨 인식",
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "BERT",
+   "Calamari"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "d1e4e41fa2",
@@ -6446,8 +6492,10 @@
   "aiTypes": [
    "분류·기계학습"
   ],
-  "models": [],
-  "modelDisclosure": "확인 못 함"
+  "models": [
+   "AI.Datalift"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "2a3f370ec3",
@@ -6923,7 +6971,7 @@
    "생성형 LLM"
   ],
   "models": [],
-  "modelDisclosure": "확인 못 함"
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "1abed2a4c2",
