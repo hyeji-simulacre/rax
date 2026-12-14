@@ -267,10 +267,12 @@
   }
 
   // ---------- 질문 제시어 · 안내 패널 ----------
+  const PROMPTS_MOBILE = 5; // 좁은 화면에서 처음 보이는 질문 수
   function renderPrompts() {
     $("#prompts").innerHTML = guides.map(g => {
       return `<button class="prompt" type="button" data-guide="${esc(g.id)}">${esc(g.q)}</button>`;
-    }).join("");
+    }).join("") + (guides.length > PROMPTS_MOBILE ? `<button class="prompt more" type="button" id="promptsMore" aria-expanded="false">질문 ${guides.length - PROMPTS_MOBILE}개 더 보기</button>` : "");
+    $("#promptsMore")?.addEventListener("click", e => { $("#prompts").classList.add("open"); e.currentTarget.setAttribute("aria-expanded", "true"); });
   }
 
   // 제시어로 걸린 필터는 새 질문을 쓰면 함께 풀어 준다 (직접 고른 필터는 그대로 둔다)

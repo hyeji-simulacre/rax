@@ -354,7 +354,7 @@ button.glass-btn { border-style: solid; }
 @media (max-width: 960px) {
   .cat-grid { grid-template-columns: repeat(2, 1fr); }
   .av-tabs { display: flex; }
-  .av-grid { grid-template-columns: 1fr; }
+  .av-grid { grid-template-columns: minmax(0, 1fr); }
   .av-grid > [data-pane]:not(.on) { display: none; }
   .av-chat { position: static; min-height: 0; }
   .av-thread { max-height: none; }
@@ -1175,4 +1175,14 @@ body::before, body::after { max-width: 100%; }
   .site-head.menu-open .links .nav-sep { width: 32px; height: 1px; margin: 10px auto 0; background: #d5d8dd; }
   .site-head.menu-open .links a.nav-credit { padding: 12px 4px 4px; font: 600 12px var(--en); letter-spacing: .14em; color: var(--ink-3); border-bottom: 0; }
   .site-head.menu-open .links #menuFeedback { border-bottom: 0; }
+}
+
+/* 좁은 화면 질문 제시어: 옆으로 밀지 않고 아래로 줄바꿈, 처음엔 5개만 */
+.prompts .prompt.more { display: none; }
+@media (max-width: 640px) {
+  .prompts { flex-wrap: wrap; overflow: visible; justify-content: center; margin: 0; padding: 0; gap: 8px; }
+  .prompt { flex: 0 1 auto; max-width: 100%; }
+  .prompts:not(.open) .prompt:nth-child(n+6):not(.more) { display: none; }
+  .prompts .prompt.more { display: inline-flex; background: none; box-shadow: none; border: 1px dashed rgba(15, 17, 21, .2); color: var(--ink-3); }
+  .prompts.open .prompt.more { display: none; }
 }
