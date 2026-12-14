@@ -31,7 +31,7 @@ const endpoint = process.env.RAX_ENDPOINT
   || (readFileSync("assets/app.js", "utf8").match(/SUBMIT_ENDPOINT\s*=\s*"([^"]+)"/) || [])[1];
 if (!endpoint) { console.log("Apps Script 주소가 없어 건너뜁니다."); process.exit(0); }
 
-export const textOf = c => [c.title, c.titleKo, c.org, c.category, c.format, c.country, c.summary, (c.tags || []).join(", ")]
+export const textOf = c => [c.title, c.titleKo, c.org, c.category, c.format, c.country, c.summary, (c.tags || []).join(", "), (c.aiTypes || []).join(", "), (c.models || []).join(", ")]
   .filter(Boolean).join("\n");
 
 const cases = JSON.parse(readFileSync("data/cases.json", "utf8"));

@@ -35,7 +35,22 @@
     { field: "country", label: "국가", values: [] }, // 데이터를 읽은 뒤 사례가 많은 나라 순으로 채운다
     { field: "format", label: "형식", values: ["MCP·API", "GitHub·오픈소스", "사이트·서비스", "논문", "보고서", "기사·발표"] },
     { field: "orgType", label: "주체", values: ["공공기관", "기업", "학계·연구", "개인·커뮤니티"] },
+    { field: "aiTypes", label: "AI 종류", values: [] }, // 아래 AI_TYPES
+    { field: "model", label: "모델", values: [] },     // 데이터를 읽은 뒤 많이 쓰인 순으로 채운다
   ];
+  // AI 종류와 모델: 사례의 aiTypes·models(원문에 명시된 이름)에서 온다
+  const AI_TYPES = ["생성형 LLM", "OCR·손글씨 인식", "음성 인식", "이미지·영상 분석", "임베딩·의미 검색", "분류·기계학습", "기계번역", "AI 연결·기반 데이터"];
+  FACETS[3].values = AI_TYPES;
+  const OTHER_MODEL = "그 밖의 모델";
+  // 모델 이름을 계열로 묶는다 (통계와 필터용). 원래 이름은 사례에 그대로 보인다
+  const FAMILIES = [
+    ["GPT·OpenAI", /^(chat)?gpt|openai|text-embedding-(3|ada)/i], ["Claude", /claude/i], ["Gemini", /gemini|embeddinggemma/i],
+    ["Llama", /llama/i], ["Mistral", /mistral|pixtral/i], ["Qwen", /qwen/i], ["DeepSeek", /deepseek/i],
+    ["Whisper", /whisper/i], ["Transkribus", /transkribus|pylaia|htr\+/i], ["Tesseract", /tesseract/i], ["Kraken", /kraken/i],
+    ["NDLOCR", /^ndl/i], ["BERT 계열", /bert/i], ["CLIP", /clip/i],
+  ];
+  const familyOf = m => (FAMILIES.find(([, re]) => re.test(m)) || [OTHER_MODEL])[0];
+  const is = (it, f, v) => Array.isArray(it[f]) ? it[f].includes(v) : it[f] === v;
 
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -176,6 +191,46 @@
     ].map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("");
   }
 
+  // ---------- AI 모델 통계: 종류 · 많이 쓰인 모델 · 모델 공개 비율. 막대를 누르면 그 조건으로 사례를 본다 ----------
+  function renderAIStats() {
+    const box = $("#aiStats"); if (!box) return;
+    const n = cases.length;
+    const bars = (rows, field) => {
+      const max = Math.max(...rows.map(r => r[1]), 1);
+      return `<ul class="ai-bars">${rows.map(([k, v]) => `<li><button type="button" data-aif="${field}" data-val="${esc(k)}" title="${esc(k)} ${v}건 · 눌러서 사례 보기">
+        <span class="k">${esc(k)}</span><span class="track"><i style="width:${(v / max * 100).toFixed(1)}%"></i></span><span class="v">${v}</span></button></li>`).join("")}</ul>`;
+    };
+    const types = AI_TYPES.filter(t => t !== "AI 연결·기반 데이터").map(t => [t, cases.filter(c => (c.aiTypes || []).includes(t)).length]).sort((a, b) => b[1] - a[1]);
+    const fams = FACETS[4].values.filter(f => f !== OTHER_MODEL).map(f => [f, cases.filter(c => c.model.includes(f)).length]).filter(r => r[1] > 1).slice(0, 10);
+    const other = cases.filter(c => c.model.length && c.model.every(f => f === OTHER_MODEL || !fams.some(r => r[0] === f))).length;
+    // 공개 비율: AI를 직접 쓴 사례 중 원문을 확인한 것(명시 + 밝히지 않음)만 분모로
+    const D = c => c.modelDisclosure;
+    const share = (label, pool) => {
+      const named = pool.filter(c => D(c) === "명시").length, hidden = pool.filter(c => D(c) === "밝히지 않음").length, t = named + hidden;
+      if (!t) return "";
+      const p = Math.round(named / t * 100);
+      return `<li><span class="k">${esc(label)}</span><span class="stack" title="${esc(label)}: 명시 ${named}건 · 밝히지 않음 ${hidden}건"><i class="a" style="width:${p}%"></i><i class="b" style="width:${100 - p}%"></i></span><span class="v"><b>${p}%</b> <small>${named}/${t}</small></span></li>`;
+    };
+    const groups = [["전체", cases], ["국내", cases.filter(c => c.region === "국내")], ["해외", cases.filter(c => c.region === "해외")],
+      ...FACETS[2].values.map(o => [o, cases.filter(c => c.orgType === o)])];
+    const cnt = k => cases.filter(c => D(c) === k).length;
+    box.innerHTML = `
+      <div class="ai-card"><h3>AI 종류</h3><p class="sub">한 사례에 여러 종류가 쓰이면 각각 셉니다.</p>${bars(types, "aiTypes")}</div>
+      <div class="ai-card"><h3>많이 쓰인 모델</h3><p class="sub">원문에 이름이 나온 경우만, 계열로 묶어 셉니다.</p>${bars(fams, "model")}
+        <p class="foot">그 밖의 모델·도구를 쓴 사례 ${other}건 · 모델 이름은 사례를 열면 보여요</p></div>
+      <div class="ai-card"><h3>모델을 밝혔나요?</h3><p class="sub">AI를 직접 쓴 사례 중 원문에 모델 이름이 나온 비율</p>
+        <p class="legend"><span><i class="a"></i>명시</span><span><i class="b"></i>밝히지 않음</span></p>
+        <ul class="ai-share">${groups.map(([l, p]) => share(l, p)).join("")}</ul>
+        <p class="foot">원문을 열 수 없던 ${cnt("확인 못 함")}건, AI를 직접 쓰지 않는 데이터·API·정책 ${cnt("해당 없음")}건은 빼고 셉니다. 전체 ${n}건.</p></div>`;
+    box.onclick = e => {
+      const b = e.target.closest("[data-aif]"); if (!b) return;
+      leaveGuide(); state.cat = null; for (const f of FACETS) state[f.field] = null;
+      state.q = ""; $("#q").value = "";
+      state[b.dataset.aif] = b.dataset.val;
+      update(); goTo("#arBody");
+    };
+  }
+
   function renderCategories() {
     $("#catGrid").innerHTML = CATS.map(c => {
       const n = cases.filter(x => x.category === c.key).length;
@@ -197,7 +252,7 @@
   function optionsOf(g) {
     const pool = filtered({ ignore: g.field });
     const key = g.field === "cat" ? "category" : g.field;
-    return g.values.map(v => [v, pool.filter(x => x[key] === v).length]);
+    return g.values.map(v => [v, pool.filter(x => is(x, key, v)).length]);
   }
   const chev = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
   function renderChips() {
@@ -244,7 +299,7 @@
     const pool = cases.filter(it => {
       if (state.org && !(it.orgIds || []).includes(state.org)) return false;
       if (ignore !== "cat" && state.cat && it.category !== state.cat) return false;
-      for (const f of FACETS) if (ignore !== f.field && state[f.field] && it[f.field] !== state[f.field]) return false;
+      for (const f of FACETS) if (ignore !== f.field && state[f.field] && !is(it, f.field, state[f.field])) return false;
       it._score = toks.length ? scoreOf(it, toks) : 0;
       return true;
     });
@@ -351,6 +406,7 @@
         <div class="body">
           <h3>${esc(titleOf(it))}</h3>
           <div class="by"><span>by ${byLink(it)}</span><span class="where">${esc(it.country)}${it.year ? ` · ${it.year}` : ""}</span></div>
+          ${(it.models || []).length ? `<p class="mdl" title="원문에 나온 AI 모델·도구">${esc(it.models.slice(0, 3).join(" · "))}${it.models.length > 3 ? ` 외 ${it.models.length - 3}` : ""}</p>` : ""}
         </div>
       </article>`;
   }
@@ -644,13 +700,21 @@
         <span class="rel-text"><em>${esc(c.category)}</em><b>${esc(titleOf(c))}</b><small>${esc(shortOrg(makersOf(c)[0]?.name || c.org))}${c.year ? ` · ${c.year}` : ""}</small></span>
       </button></li>`).join("")}</ul>`;
   }
+  // 상세: AI 종류 · 원문에 나온 모델 (없으면 공개 여부)
+  function aiMetaHTML(it) {
+    const types = (it.aiTypes || []).filter(t => t !== "AI 연결·기반 데이터");
+    const ms = it.models || [];
+    const note = ms.length ? "" : it.modelDisclosure === "밝히지 않음" ? "모델 이름 밝히지 않음" : it.modelDisclosure === "확인 못 함" ? "모델 확인 못 함" : "";
+    if (!types.length && !ms.length && !note) return "";
+    return `<span class="ai-meta">${types.map(t => `<span class="pill ai">${esc(t)}</span>`).join("")}${ms.map(m => `<span class="pill mdl">${esc(m)}</span>`).join("")}${note ? `<span class="pill nd">${note}</span>` : ""}</span>`;
+  }
   function openDetail(id, { push = true } = {}) {
     const it = cases.find(c => c.id === id); if (!it) return;
     const img = imageFor(it), dc = $("#dCover");
     dc.hidden = !img;
     dc.innerHTML = img ? `<img src="${esc(img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.hidden=true">` : "";
     $("#dMeta").innerHTML = [it.category, it.format, it.apiType, it.orgType, it.country, it.year]
-      .filter(Boolean).map(v => `<span class="pill">${esc(v)}</span>`).join("");
+      .filter(Boolean).map(v => `<span class="pill">${esc(v)}</span>`).join("") + aiMetaHTML(it);
     $("#dTitle").textContent = titleOf(it);
     $("#dSub").textContent = [it.titleKo ? it.title : null, it.org].filter(Boolean).join(" — ");
     $("#dSummary").textContent = it.summary;
@@ -687,12 +751,12 @@
   const caseFromHash = () => { const m = /^#case=(.+)$/.exec(location.hash); return m ? decodeURIComponent(m[1]) : null; };
 
   // ---------- 카테고리 페이지 (전체 화면, 주소 #cat=이름) ----------
-  const cp = { cat: null, q: "", country: null, format: null, orgType: null, sort: "added" };
+  const cp = { cat: null, q: "", country: null, format: null, orgType: null, aiTypes: null, model: null, sort: "added" };
   function cpList({ ignore } = {}) {
     const toks = tokenize(cp.q);
     return cases.filter(it => {
       if (it.category !== cp.cat) return false;
-      for (const f of FACETS) if (ignore !== f.field && cp[f.field] && it[f.field] !== cp[f.field]) return false;
+      for (const f of FACETS) if (ignore !== f.field && cp[f.field] && !is(it, f.field, cp[f.field])) return false;
       if (toks.length) { it._score = scoreOf(it, toks); return it._score > 0; }
       return true;
     });
@@ -706,7 +770,7 @@
     // 상세 조건: 지역 · 형식 · 주체. 고를 수 있는 것만, 건수와 함께
     $("#cpFilters").innerHTML = FACETS.map(f => {
       const pool = cpList({ ignore: f.field });
-      const opts = f.values.map(v => [v, pool.filter(x => x[f.field] === v).length]).filter(([v, n]) => n || cp[f.field] === v);
+      const opts = f.values.map(v => [v, pool.filter(x => is(x, f.field, v)).length]).filter(([v, n]) => n || cp[f.field] === v);
       if (!opts.length) return "";
       return `<div class="cp-row"><span class="cp-label">${esc(f.label)}</span><div class="cp-opts">
         <button class="chip" type="button" data-cpf="${f.field}" data-val="" aria-pressed="${!cp[f.field]}">전체</button>
@@ -722,7 +786,7 @@
   }
   function openCat(key, { push = true } = {}) {
     if (!CAT[key]) return;
-    Object.assign(cp, { cat: key, q: "", country: null, format: null, orgType: null });
+    Object.assign(cp, { cat: key, q: "", country: null, format: null, orgType: null, aiTypes: null, model: null });
     $("#cpQ").value = "";
     renderCat();
     showView("cat");
@@ -868,7 +932,7 @@
     document.addEventListener("click", e => {
       const a = e.target.closest('a[href^="#"]'); if (!a || inView || a.id === "headAsk") return;
       const href = a.getAttribute("href");
-      if (!/^#(top|categories|archive|makers|feature)$/.test(href)) return;
+      if (!/^#(top|categories|ai|archive|makers|feature)$/.test(href)) return;
       e.preventDefault(); e.stopPropagation();
       goTo(href === "#top" ? 0 : href);
     }, true);
@@ -997,7 +1061,7 @@
   async function init() {
     // 처음 열 때는 늘 맨 위에서 시작한다 (예전에 남은 #categories 같은 주소, 새로고침 시 스크롤 복원 무시)
     if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-    if (/^#(top|categories|archive|makers|feature)$/.test(location.hash)) {
+    if (/^#(top|categories|ai|archive|makers|feature)$/.test(location.hash)) {
       history.replaceState(null, "", location.pathname + location.search);
       scrollTo(0, 0);
     }
@@ -1013,7 +1077,8 @@
         _i: i,
         ...c,
         _title: [c.title, c.titleKo].join(" ").toLowerCase(),
-        _tags: (c.tags || []).join(" ").toLowerCase(),
+        model: [...new Set((c.models || []).map(familyOf))],
+        _tags: [...(c.tags || []), ...(c.models || []), ...(c.aiTypes || []), ...new Set((c.models || []).map(familyOf))].join(" ").toLowerCase(),
         _hay: [c.title, c.titleKo, c.org, c.country, c.category, c.format, c.orgType, c.apiType, c.summary, ...(c.tags || [])].join(" ").toLowerCase(),
       }));
       guides = gres && gres.ok ? await gres.json() : [];
@@ -1023,7 +1088,9 @@
     }
     const byCount = {}; for (const c of cases) byCount[c.country] = (byCount[c.country] || 0) + 1;
     FACETS[0].values = Object.keys(byCount).sort((a, b) => (a === "국제") - (b === "국제") || byCount[b] - byCount[a] || a.localeCompare(b, "ko"));
-    renderStats(); renderCategories(); renderPrompts(); renderMakers();
+    const byModel = {}; for (const c of cases) for (const m of c.model) byModel[m] = (byModel[m] || 0) + 1;
+    FACETS[4].values = Object.keys(byModel).sort((a, b) => (a === OTHER_MODEL) - (b === OTHER_MODEL) || byModel[b] - byModel[a] || a.localeCompare(b));
+    renderStats(); renderCategories(); renderAIStats(); renderPrompts(); renderMakers();
     const gp = new URLSearchParams(location.search).get("guide");
     update();
     // 공유 링크(?q=, ?region= 등)는 처음 한 번만 읽고 주소창은 깨끗하게 비운다

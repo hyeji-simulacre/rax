@@ -19,7 +19,12 @@
    "학습데이터",
    "국가R&D"
   ],
-  "url": "https://theme.archives.go.kr/next/pages/new_newsletter/2017/html/vol_108/sub02_2.html"
+  "url": "https://theme.archives.go.kr/next/pages/new_newsletter/2017/html/vol_108/sub02_2.html",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "0c2c3b428d",
@@ -42,7 +47,14 @@
    "타자체인식",
    "보안"
   ],
-  "url": "https://www.unicornfactory.co.kr/article/2025120809532129862"
+  "url": "https://www.unicornfactory.co.kr/article/2025120809532129862",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "텍스트스코프 스튜디오"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4240b2f4dc",
@@ -64,7 +76,14 @@
    "공공문서",
    "TTA"
   ],
-  "url": "https://m.etnews.com/20230214000270"
+  "url": "https://m.etnews.com/20230214000270",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "텍스트스코프 스튜디오"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "d40aaa3994",
@@ -86,7 +105,14 @@
    "음성인식",
    "초기연구"
   ],
-  "url": "https://jksarm.accesson.kr/v.17/4/225/1388"
+  "url": "https://jksarm.accesson.kr/v.17/4/225/1388",
+  "aiTypes": [
+   "분류·기계학습",
+   "이미지·영상 분석",
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "b347964ef6",
@@ -108,7 +134,13 @@
    "챗봇",
    "기록정보서비스"
   ],
-  "url": "https://jksarm.accesson.kr/v.18/4/149/1421"
+  "url": "https://jksarm.accesson.kr/v.18/4/149/1421",
+  "aiTypes": [
+   "임베딩·의미 검색",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "a56bee5be0",
@@ -132,7 +164,12 @@
    "솔루션",
    "국가기록원"
   ],
-  "url": "https://jksarm.accesson.kr/v.21/4/101/10058"
+  "url": "https://jksarm.accesson.kr/v.21/4/101/10058",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "a88d30cf2e",
@@ -155,7 +192,12 @@
    "1인기록관",
    "업무자동화"
   ],
-  "url": "https://accesson.kr/jksarm/v.23/4/179/33856"
+  "url": "https://accesson.kr/jksarm/v.23/4/179/33856",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "bcf92f9da2",
@@ -178,7 +220,12 @@
    "정보공개청구",
    "질문분류"
   ],
-  "url": "https://www.accesson.kr/jksarm/v.25/3/259/57117"
+  "url": "https://www.accesson.kr/jksarm/v.25/3/259/57117",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "db2adea7a6",
@@ -201,7 +248,13 @@
    "정보공개",
    "기록연구사"
   ],
-  "url": "https://www.accesson.kr/jksarm/v.26/1/59/58652"
+  "url": "https://www.accesson.kr/jksarm/v.26/1/59/58652",
+  "aiTypes": [
+   "분류·기계학습",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "b469d6877e",
@@ -224,7 +277,13 @@
    "문화유산",
    "연구기록물"
   ],
-  "url": "https://www.accesson.kr/jksarm/v.24/3/145/44799"
+  "url": "https://www.accesson.kr/jksarm/v.24/3/145/44799",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "e815529df1",
@@ -246,7 +305,12 @@
    "원문정보공개",
    "기계학습"
   ],
-  "url": "https://www.accesson.kr/jksarm/v.17/1/51/1355"
+  "url": "https://www.accesson.kr/jksarm/v.17/1/51/1355",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "26abf03846",
@@ -268,7 +332,14 @@
    "BRM",
    "서울시"
   ],
-  "url": "https://kosim.accesson.kr/v.34/4/321/910"
+  "url": "https://kosim.accesson.kr/v.34/4/321/910",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "ETRI 엑소브레인"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "289044de88",
@@ -290,7 +361,14 @@
    "NMT",
    "고전한문"
   ],
-  "url": "https://m.etnews.com/20180416000283"
+  "url": "https://m.etnews.com/20180416000283",
+  "aiTypes": [
+   "기계번역"
+  ],
+  "models": [
+   "시스트란 NMT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "a4f167f01b",
@@ -312,7 +390,12 @@
    "기계번역",
    "NAACL"
   ],
-  "url": "https://dhnews.co.kr/news/view/179522996700240"
+  "url": "https://dhnews.co.kr/news/view/179522996700240",
+  "aiTypes": [
+   "기계번역"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "4ffa1dae25",
@@ -335,7 +418,15 @@
    "데이터셋",
    "조선왕조실록"
   ],
-  "url": "https://koasas.kaist.ac.kr/handle/10203/299408"
+  "url": "https://koasas.kaist.ac.kr/handle/10203/299408",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "mBERT",
+   "AnchiBERT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "b416958508",
@@ -360,7 +451,16 @@
    "기계번역",
    "웹플랫폼"
   ],
-  "url": "https://www.arxiv.org/pdf/2501.11951"
+  "url": "https://www.arxiv.org/pdf/2501.11951",
+  "aiTypes": [
+   "분류·기계학습",
+   "생성형 LLM"
+  ],
+  "models": [
+   "SikuRoBERTa",
+   "Qwen2-7B"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "5eb2998126",
@@ -382,7 +482,12 @@
    "영문번역",
    "NMT"
   ],
-  "url": "https://koasas.kaist.ac.kr/handle/10203/309552"
+  "url": "https://koasas.kaist.ac.kr/handle/10203/309552",
+  "aiTypes": [
+   "기계번역"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "67ce3c26ab",
@@ -405,7 +510,15 @@
    "승정원일기",
    "HuggingFace"
   ],
-  "url": "https://huggingface.co/Nara-Lab/models"
+  "url": "https://huggingface.co/Nara-Lab/models",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "History_NER",
+   "History_LM"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "f6b7cca92a",
@@ -427,7 +540,12 @@
    "초서",
    "자동번역"
   ],
-  "url": "https://www.kbmaeil.com/article/202212260351271"
+  "url": "https://www.kbmaeil.com/article/202212260351271",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "9d3c620ae0",
@@ -449,7 +567,12 @@
    "개인정보",
    "NER"
   ],
-  "url": "https://cse.snu.ac.kr/community/news/1192"
+  "url": "https://cse.snu.ac.kr/community/news/1192",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "54c309c4c0",
@@ -471,7 +594,12 @@
    "NLP",
    "상용솔루션"
   ],
-  "url": "https://byline.network/2022/08/0802-2/"
+  "url": "https://byline.network/2022/08/0802-2/",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "ad615a4cf3",
@@ -493,7 +621,12 @@
    "서순정렬",
    "한자"
   ],
-  "url": "https://ksp.etri.re.kr/ksp/article/read?id=66332"
+  "url": "https://ksp.etri.re.kr/ksp/article/read?id=66332",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "3cccc30a98",
@@ -516,7 +649,18 @@
    "개인정보 가림",
    "FOIA"
   ],
-  "url": "https://www.archives.gov/data/ai-inventory"
+  "url": "https://www.archives.gov/data/ai-inventory",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색",
+   "분류·기계학습"
+  ],
+  "models": [
+   "Gemini",
+   "Azure OpenAI",
+   "Vertex AI"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4e8ddd41c0",
@@ -540,7 +684,12 @@
    "외교전문",
    "FOIA"
   ],
-  "url": "https://transforming-classification.blogs.archives.gov/wp-content/uploads/sites/10/2024/07/State-AI-Pilot-Results-June-24-2024.pdf"
+  "url": "https://transforming-classification.blogs.archives.gov/wp-content/uploads/sites/10/2024/07/State-AI-Pilot-Results-June-24-2024.pdf",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "7ab63db407",
@@ -563,7 +712,12 @@
    "기록관리",
    "인간 검증"
   ],
-  "url": "https://fedscoop.com/how-the-state-department-used-ai-and-machine-learning-to-revolutionize-records-management/"
+  "url": "https://fedscoop.com/how-the-state-department-used-ai-and-machine-learning-to-revolutionize-records-management/",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "32defe3f5e",
@@ -586,7 +740,12 @@
    "벤더 비교",
    "TNA"
   ],
-  "url": "https://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/research-collaboration/using-ai-for-digital-selection-in-government/"
+  "url": "https://www.nationalarchives.gov.uk/information-management/manage-information/preserving-digital-records/research-collaboration/using-ai-for-digital-selection-in-government/",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "706ac6d40e",
@@ -609,7 +768,12 @@
    "벤치마크",
    "TNA"
   ],
-  "url": "https://www.nationalarchives.gov.uk/about/our-research-and-academic-collaboration/our-research-projects/open-access-research-from-our-staff/alexa-is-this-a-historical-record/"
+  "url": "https://www.nationalarchives.gov.uk/about/our-research-and-academic-collaboration/our-research-projects/open-access-research-from-our-staff/alexa-is-this-a-historical-record/",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "c0d8da3023",
@@ -633,7 +797,10 @@
    "책임 있는 AI",
    "패러데이터"
   ],
-  "url": "https://naa.gov.au/about-us/who-we-are/accountability-and-reporting/artificial-intelligence-ai-transparency-statement"
+  "url": "https://naa.gov.au/about-us/who-we-are/accountability-and-reporting/artificial-intelligence-ai-transparency-statement",
+  "aiTypes": [],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "9725f5b55c",
@@ -656,7 +823,12 @@
    "빅토리아주",
    "연구보고서"
   ],
-  "url": "https://prov.vic.gov.au/sites/default/files/files/documents/AI_Research_Paper_October_2023.pdf"
+  "url": "https://prov.vic.gov.au/sites/default/files/files/documents/AI_Research_Paper_October_2023.pdf",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "add3c3a197",
@@ -679,7 +851,12 @@
    "기록관리 요건",
    "호주"
   ],
-  "url": "https://prov.vic.gov.au/sites/default/files/files/documents/ai_tech_and_recordkeeping_policy_v1_2024.pdf"
+  "url": "https://prov.vic.gov.au/sites/default/files/files/documents/ai_tech_and_recordkeeping_policy_v1_2024.pdf",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "f521b4d8aa",
@@ -702,7 +879,10 @@
    "지침",
    "뉴질랜드"
   ],
-  "url": "https://www.archives.govt.nz/manage-information/how-to-manage-your-information/implementation/artificial-intelligence-and-public-records"
+  "url": "https://www.archives.govt.nz/manage-information/how-to-manage-your-information/implementation/artificial-intelligence-and-public-records",
+  "aiTypes": [],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "f9ed303bd5",
@@ -726,7 +906,14 @@
    "원주민 기록",
    "전문검색"
   ],
-  "url": "https://crkn-rcdr.ca/en/crkn-and-library-and-archives-canada-partner-improve-access-digitized-handwritten-materials"
+  "url": "https://crkn-rcdr.ca/en/crkn-and-library-and-archives-canada-partner-improve-access-digitized-handwritten-materials",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "56ab381339",
@@ -750,7 +937,15 @@
    "Transkribus",
    "네덜란드어 고문서"
   ],
-  "url": "https://blog.transkribus.org/en/national-archives-releases-first-version-of-a-dutch-handwriting-model"
+  "url": "https://blog.transkribus.org/en/national-archives-releases-first-version-of-a-dutch-handwriting-model",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus",
+   "NAN/NHA_GT_M3+"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "a0f2c79656",
@@ -774,7 +969,16 @@
    "오픈데이터",
    "Zenodo"
   ],
-  "url": "https://zenodo.org/records/4638495"
+  "url": "https://zenodo.org/records/4638495",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus",
+   "HTR+",
+   "PyLaia"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "00cf29b536",
@@ -799,7 +1003,12 @@
    "에스토니아",
    "패러데이터"
   ],
-  "url": "https://vra2022.sched.com/event/rDXz/photographic-glass-plates-and-birthdates-secrets-to-optimizing-ai-generated-metadata-accuracy-with-the-national-archives-of-estonia"
+  "url": "https://vra2022.sched.com/event/rDXz/photographic-glass-plates-and-birthdates-secrets-to-optimizing-ai-generated-metadata-accuracy-with-the-national-archives-of-estonia",
+  "aiTypes": [
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "583ab66c12",
@@ -822,7 +1031,12 @@
    "데이터셋",
    "에스토니아"
   ],
-  "url": "https://rahvusarhiiv-readme.static.hf.space/README.md"
+  "url": "https://rahvusarhiiv-readme.static.hf.space/README.md",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "522081bd02",
@@ -847,7 +1061,13 @@
    "발트 3국",
    "EU 프로젝트"
   ],
-  "url": "https://www.xamk.fi/en/project/archxai/"
+  "url": "https://www.xamk.fi/en/project/archxai/",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "8d6bfd1c3f",
@@ -871,7 +1091,12 @@
    "스웨덴어",
    "Transkribus"
   ],
-  "url": "https://website-alpha.transkribus.org/blog/national-archives-finland-takes-first-steps-towards-handwritten-text-recognition"
+  "url": "https://website-alpha.transkribus.org/blog/national-archives-finland-takes-first-steps-towards-handwritten-text-recognition",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "4d0773a9cb",
@@ -894,7 +1119,12 @@
    "HTR",
    "덴마크"
   ],
-  "url": "https://huggingface.co/RA-Data-Science"
+  "url": "https://huggingface.co/RA-Data-Science",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "c4db9d7602",
@@ -917,7 +1147,16 @@
    "스웨덴어",
    "파이프라인"
   ],
-  "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/swedish-national-archives-releases-os-htrocr"
+  "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/swedish-national-archives-releases-os-htrocr",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Swedish Lion Libre",
+   "TrOCR",
+   "HTRFlow"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "0173d92777",
@@ -941,7 +1180,14 @@
    "Europeana",
    "풍부화"
   ],
-  "url": "https://www.beeldengeluid.nl/en/research/projects/europeana-translate"
+  "url": "https://www.beeldengeluid.nl/en/research/projects/europeana-translate",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "Pangeanic MT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "fa476e9d09",
@@ -964,7 +1210,14 @@
    "모델 학습",
    "고문서"
   ],
-  "url": "https://www.transkribus.org/about"
+  "url": "https://www.transkribus.org/about",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4b47a2734a",
@@ -987,7 +1240,13 @@
    "human-in-the-loop",
    "LC Labs"
   ],
-  "url": "https://labs.loc.gov/work/experiments/ECD"
+  "url": "https://labs.loc.gov/work/experiments/ECD",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "83074f8390",
@@ -1010,7 +1269,14 @@
    "모델 카드",
    "소장품"
   ],
-  "url": "https://riojournal.com/article_preview.php?id=113334"
+  "url": "https://riojournal.com/article_preview.php?id=113334",
+  "aiTypes": [
+   "분류·기계학습",
+   "생성형 LLM",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "6cd8b2bfa7",
@@ -1033,7 +1299,13 @@
    "기록 기술",
    "Jisc"
   ],
-  "url": "https://archiveshub.ac.uk/labs/machinelearning.html"
+  "url": "https://archiveshub.ac.uk/labs/machinelearning.html",
+  "aiTypes": [
+   "분류·기계학습",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "74f6b9076f",
@@ -1058,7 +1330,13 @@
    "국제 공동연구",
    "기록학 원칙"
   ],
-  "url": "https://uu.se/en/department/alm/research/research-projects/ongoing-projects/interpares-trust-ai"
+  "url": "https://uu.se/en/department/alm/research/research-projects/ongoing-projects/interpares-trust-ai",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "0dfc4b382c",
@@ -1081,7 +1359,14 @@
    "오픈소스",
    "전문검색"
   ],
-  "url": "https://github.com/ndl-lab/ndlocr_cli"
+  "url": "https://github.com/ndl-lab/ndlocr_cli",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "NDLOCR"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "dedc4e9456",
@@ -1104,7 +1389,16 @@
    "데스크톱 앱",
    "국립국회도서관"
   ],
-  "url": "https://github.com/ndl-lab/ndlocr-lite"
+  "url": "https://github.com/ndl-lab/ndlocr-lite",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "NDLOCR-Lite",
+   "DEIMv2",
+   "DINOv3 distilled ViT-Tiny"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "db1c26d627",
@@ -1127,7 +1421,13 @@
    "카렌트어웨어니스",
    "OCR"
   ],
-  "url": "https://current.ndl.go.jp/e2891"
+  "url": "https://current.ndl.go.jp/e2891",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "10709e7875",
@@ -1151,7 +1451,17 @@
    "근세 문서",
    "리뷰"
   ],
-  "url": "https://digitalorientalist.com/2026/02/24/overview-of-ndl%E5%8F%A4%E5%85%B8%E7%B1%8Docr-the-key-to-early-modern-japanese-archives"
+  "url": "https://digitalorientalist.com/2026/02/24/overview-of-ndl%E5%8F%A4%E5%85%B8%E7%B1%8Docr-the-key-to-early-modern-japanese-archives",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "NDL Kotenseki OCR",
+   "NDL Kotenseki OCR-Lite",
+   "AI Kuzushiji OCR",
+   "Komonjo Camera"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "b5f8da6298",
@@ -1174,7 +1484,14 @@
    "폐기·이관 심사",
    "개인정보 가림"
   ],
-  "url": "https://udn.com/news/story/7238/9556992"
+  "url": "https://udn.com/news/story/7238/9556992",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "4539d7aade",
@@ -1197,7 +1514,12 @@
    "시범사업",
    "중국"
   ],
-  "url": "https://www.secrss.com/articles/89974"
+  "url": "https://www.secrss.com/articles/89974",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "523cc51c15",
@@ -1220,7 +1542,12 @@
    "Microsoft 365",
    "기록관리"
   ],
-  "url": "https://learn.microsoft.com/purview/trainable-classifiers-get-started-with"
+  "url": "https://learn.microsoft.com/purview/trainable-classifiers-get-started-with",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "5f479cf051",
@@ -1243,7 +1570,15 @@
    "적체 해소",
    "벤더"
   ],
-  "url": "https://preservica.com/resources/blogs-and-news/preservica-takes-ai-for-digital-preservation-to-the-next-level-with-powerful-new-ai-editions"
+  "url": "https://preservica.com/resources/blogs-and-news/preservica-takes-ai-for-digital-preservation-to-the-next-level-with-powerful-new-ai-editions",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "음성 인식",
+   "분류·기계학습",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "6ca8b45f0b",
@@ -1266,7 +1601,13 @@
    "출처 인용",
    "법률"
   ],
-  "url": "https://imanage.com/resources/resource-center/news/ask-imanage-delivers-an-ai-powered-search-experience-with-trusted-answers-across-firm-knowledge/"
+  "url": "https://imanage.com/resources/resource-center/news/ask-imanage-delivers-an-ai-powered-search-experience-with-trusted-answers-across-firm-knowledge/",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "61f646bee5",
@@ -1289,7 +1630,14 @@
    "비라틴 문자",
    "ALTO"
   ],
-  "url": "https://github.com/mittagessen/kraken"
+  "url": "https://github.com/mittagessen/kraken",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Kraken"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "44de5df076",
@@ -1313,7 +1661,14 @@
    "kraken",
    "다문자"
   ],
-  "url": "https://gitlab.inria.fr/scripta/escriptorium"
+  "url": "https://gitlab.inria.fr/scripta/escriptorium",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Kraken"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "aa177765fb",
@@ -1336,7 +1691,13 @@
    "기록 실무",
    "AI 윤리"
   ],
-  "url": "https://www.ica.org/new-resource-ai-and-archival-practice-on-line-tutorials/"
+  "url": "https://www.ica.org/new-resource-ai-and-archival-practice-on-line-tutorials/",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "7ec4c84fd0",
@@ -1359,7 +1720,13 @@
    "WIPO",
    "입장문"
   ],
-  "url": "https://www.wipo.int/documents/d/frontier-technologies/docs-en-artificial-intelligence-call-for-comments-org_international_council_on_archives.pdf"
+  "url": "https://www.wipo.int/documents/d/frontier-technologies/docs-en-artificial-intelligence-call-for-comments-org_international_council_on_archives.pdf",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "54d1c6b477",
@@ -1382,7 +1749,12 @@
    "가치 선언",
    "역량"
   ],
-  "url": "https://www2.archivists.org/governance/handbook/section8/groups/AI-Task-Force"
+  "url": "https://www2.archivists.org/governance/handbook/section8/groups/AI-Task-Force",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "666d10e30c",
@@ -1405,7 +1777,13 @@
    "자동화",
    "학술지"
   ],
-  "url": "https://www.emerald.com/rmj/article/35/2/109/1264232/Artificial-intelligence-and-records-management-in"
+  "url": "https://www.emerald.com/rmj/article/35/2/109/1264232/Artificial-intelligence-and-records-management-in",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "564a6a2803",
@@ -1428,7 +1806,16 @@
    "벤치마크",
    "기록관리"
   ],
-  "url": "https://arxiv.org/abs/2307.14852v1"
+  "url": "https://arxiv.org/abs/2307.14852v1",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "ArcGPT",
+   "BatGPT",
+   "BERT-wwm-ext"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "d5e688a7b9",
@@ -1451,7 +1838,14 @@
    "이용자 연구",
    "iConference"
   ],
-  "url": "https://www.ideals.illinois.edu/items/129992"
+  "url": "https://www.ideals.illinois.edu/items/129992",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "ArcGPT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "7cce13ff5d",
@@ -1474,7 +1868,14 @@
    "AI 기법",
    "검색 효율"
   ],
-  "url": "https://arxiv.org/abs/2410.09086"
+  "url": "https://arxiv.org/abs/2410.09086",
+  "aiTypes": [
+   "분류·기계학습",
+   "생성형 LLM",
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "8c57cdc585",
@@ -1497,7 +1898,14 @@
    "자동화",
    "JOCCH"
   ],
-  "url": "https://arxiv.org/pdf/2105.01117"
+  "url": "https://arxiv.org/pdf/2105.01117",
+  "aiTypes": [
+   "분류·기계학습",
+   "생성형 LLM",
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "1c889fac41",
@@ -1521,7 +1929,17 @@
    "메타데이터 생성",
    "연합 최적화"
   ],
-  "url": "https://arxiv.org/abs/2504.05711v2"
+  "url": "https://arxiv.org/abs/2504.05711v2",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "Grok 3",
+   "GPT-4-turbo",
+   "DeepSeek-V3",
+   "Gemini 2.0 Flash"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "aa6153e39a",
@@ -1544,7 +1962,14 @@
    "메타데이터",
    "WARC"
   ],
-  "url": "https://arxiv.org/html/2411.05409v3"
+  "url": "https://arxiv.org/html/2411.05409v3",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "GPT-4o"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "3250ce7b21",
@@ -1567,7 +1992,12 @@
    "평가",
    "Atlanti"
   ],
-  "url": "https://journal.almamater.si/index.php/Atlanti/article/view/395"
+  "url": "https://journal.almamater.si/index.php/Atlanti/article/view/395",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "8d7bbc92c1",
@@ -1591,7 +2021,12 @@
    "전사",
    "메타데이터"
   ],
-  "url": "https://www.archives.gov/research/catalog/help/api"
+  "url": "https://www.archives.gov/research/catalog/help/api",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "8a8a813e3c",
@@ -1615,7 +2050,12 @@
    "JSON-LD",
    "메타데이터"
   ],
-  "url": "https://pro.dp.la/developers/api-codex"
+  "url": "https://pro.dp.la/developers/api-codex",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "93132d19c2",
@@ -1639,7 +2079,12 @@
    "디지털컬렉션",
    "IIIF"
   ],
-  "url": "https://www.loc.gov/apis/json-and-yaml/"
+  "url": "https://www.loc.gov/apis/json-and-yaml/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "69b578550f",
@@ -1663,7 +2108,12 @@
    "소장품",
    "오픈액세스"
   ],
-  "url": "https://www.si.edu/openaccess/devtools"
+  "url": "https://www.si.edu/openaccess/devtools",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "0d2fcc3957",
@@ -1687,7 +2137,12 @@
    "목록검색",
    "OGL"
   ],
-  "url": "https://www.nationalarchives.gov.uk/help/discovery-for-developers-about-the-application-programming-interface-api/"
+  "url": "https://www.nationalarchives.gov.uk/help/discovery-for-developers-about-the-application-programming-interface-api/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "69dcedf912",
@@ -1711,7 +2166,12 @@
    "구조화데이터",
    "라이선스"
   ],
-  "url": "https://caselaw.nationalarchives.gov.uk/the-find-case-law-api"
+  "url": "https://caselaw.nationalarchives.gov.uk/the-find-case-law-api",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "c67dd53f29",
@@ -1735,7 +2195,12 @@
    "다국어",
    "집합검색"
   ],
-  "url": "https://apis.europeana.eu"
+  "url": "https://apis.europeana.eu",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "1904ca4291",
@@ -1759,7 +2224,12 @@
    "OCR텍스트",
    "도서관"
   ],
-  "url": "https://trove.nla.gov.au/about/create-something/using-api"
+  "url": "https://trove.nla.gov.au/about/create-something/using-api",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "6bf0715750",
@@ -1783,7 +2253,12 @@
    "PapersPast",
    "오픈데이터"
   ],
-  "url": "https://digitalnz.org/developers"
+  "url": "https://digitalnz.org/developers",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "cfb1b15712",
@@ -1807,7 +2282,15 @@
    "업로드",
    "전문검색"
   ],
-  "url": "https://archive.org/developers/"
+  "url": "https://archive.org/developers/",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [
+   "Tesseract"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "b9027b544f",
@@ -1832,7 +2315,12 @@
    "전거연계",
    "LOD"
   ],
-  "url": "https://query.wikidata.org/"
+  "url": "https://query.wikidata.org/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "00910d5e94",
@@ -1856,7 +2344,12 @@
    "고문서",
    "표준"
   ],
-  "url": "https://iiif.io/api/"
+  "url": "https://iiif.io/api/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "9c3539934d",
@@ -1879,7 +2372,12 @@
    "RSS",
    "공공데이터포털"
   ],
-  "url": "https://www.archives.go.kr/next/newsearch/openAPI01.do"
+  "url": "https://www.archives.go.kr/next/newsearch/openAPI01.do",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "ad7bd01974",
@@ -1902,7 +2400,12 @@
    "메타데이터",
    "오픈API"
   ],
-  "url": "https://www.data.go.kr/dataset/15000153/openapi.do"
+  "url": "https://www.data.go.kr/dataset/15000153/openapi.do",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "1666f62567",
@@ -1925,7 +2428,12 @@
    "KOLIS-NET",
    "목록"
   ],
-  "url": "https://www.nl.go.kr/NL/contents/N31101030400.do"
+  "url": "https://www.nl.go.kr/NL/contents/N31101030400.do",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "8d89b07bdc",
@@ -1949,7 +2457,12 @@
    "추천",
    "공공도서관"
   ],
-  "url": "https://www.data4library.kr/"
+  "url": "https://www.data4library.kr/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "afaf3c9ad4",
@@ -1972,7 +2485,12 @@
    "법령판례",
    "오픈API"
   ],
-  "url": "https://law.nanet.go.kr/pdf/OPENAPI_v1.1.pdf"
+  "url": "https://law.nanet.go.kr/pdf/OPENAPI_v1.1.pdf",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "7329aec211",
@@ -1995,7 +2513,12 @@
    "XML",
    "목록조회"
   ],
-  "url": "https://www.khs.go.kr/html/HtmlPage.do?pg=%2Fpublicinfo%2Fpbinfo3_0201.jsp&mn=NS_04_04_03"
+  "url": "https://www.khs.go.kr/html/HtmlPage.do?pg=%2Fpublicinfo%2Fpbinfo3_0201.jsp&mn=NS_04_04_03",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "1ab8ced277",
@@ -2018,7 +2541,12 @@
    "XML",
    "디지털인문학"
   ],
-  "url": "https://www.data.go.kr/biz/dcat/metadata/15153233.do"
+  "url": "https://www.data.go.kr/biz/dcat/metadata/15153233.do",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "f07cb214cf",
@@ -2042,7 +2570,17 @@
    "MCP",
    "시맨틱검색"
   ],
-  "url": "https://github.com/54yyyu/zotero-mcp"
+  "url": "https://github.com/54yyyu/zotero-mcp",
+  "aiTypes": [
+   "임베딩·의미 검색",
+   "생성형 LLM"
+  ],
+  "models": [
+   "Sentence-BERT",
+   "OpenAI embeddings",
+   "Gemini embeddings"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "8123e9fe26",
@@ -2066,7 +2604,12 @@
    "MCP",
    "BibTeX"
   ],
-  "url": "https://github.com/blazickjp/arxiv-mcp-server"
+  "url": "https://github.com/blazickjp/arxiv-mcp-server",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "f8fa3ce1cc",
@@ -2090,7 +2633,12 @@
    "전거",
    "지식그래프"
   ],
-  "url": "https://github.com/wmde/WikidataMCP"
+  "url": "https://github.com/wmde/WikidataMCP",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "3da7a6762b",
@@ -2114,7 +2662,12 @@
    "SPARQL",
    "오픈소스"
   ],
-  "url": "https://github.com/zzaebok/mcp-wikidata"
+  "url": "https://github.com/zzaebok/mcp-wikidata",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "d5cbffd928",
@@ -2138,7 +2691,12 @@
    "MCP",
    "보존"
   ],
-  "url": "https://github.com/Mearman/mcp-wayback-machine"
+  "url": "https://github.com/Mearman/mcp-wayback-machine",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "b90ae3b8c4",
@@ -2162,7 +2720,12 @@
    "MCP",
    "메타데이터"
   ],
-  "url": "https://github.com/cyanheads/internet-archive-mcp-server"
+  "url": "https://github.com/cyanheads/internet-archive-mcp-server",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "e94d59f80d",
@@ -2186,7 +2749,12 @@
    "MCP",
    "서지"
   ],
-  "url": "https://github.com/8enSmith/mcp-open-library"
+  "url": "https://github.com/8enSmith/mcp-open-library",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "28b74b06e0",
@@ -2210,7 +2778,12 @@
    "디지털컬렉션",
    "검색"
   ],
-  "url": "https://github.com/wmo4buva/loc-mcp-server"
+  "url": "https://github.com/wmo4buva/loc-mcp-server",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "f2566911bd",
@@ -2234,7 +2807,12 @@
    "AI목록작업",
    "링크드데이터"
   ],
-  "url": "https://github.com/msuicaut/lc-vocabularies-mcp"
+  "url": "https://github.com/msuicaut/lc-vocabularies-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "883f4cf0c7",
@@ -2258,7 +2836,12 @@
    "전사본",
    "계층탐색"
   ],
-  "url": "https://github.com/ianderso/nara-catalog-mcp"
+  "url": "https://github.com/ianderso/nara-catalog-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "0e3733ed08",
@@ -2282,7 +2865,12 @@
    "MCP",
    "계보"
   ],
-  "url": "https://github.com/ianderso/tna-discovery-mcp"
+  "url": "https://github.com/ianderso/tna-discovery-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "501ad8e04d",
@@ -2306,7 +2894,12 @@
    "OAI-PMH",
    "HTR"
   ],
-  "url": "https://github.com/AI-Riksarkivet/ra-mcp"
+  "url": "https://github.com/AI-Riksarkivet/ra-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "7545dc787e",
@@ -2330,7 +2923,12 @@
    "MCP",
    "오픈액세스"
   ],
-  "url": "https://github.com/molanojustin/smithsonian-mcp"
+  "url": "https://github.com/molanojustin/smithsonian-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "d223ea4d54",
@@ -2354,7 +2952,12 @@
    "박물관",
    "MCP"
   ],
-  "url": "https://github.com/cfpramod/open-museum-mcp"
+  "url": "https://github.com/cfpramod/open-museum-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "39b3f2125f",
@@ -2378,7 +2981,12 @@
    "MCP",
    "문화유산"
   ],
-  "url": "https://github.com/Kryzo/mcp-europeana"
+  "url": "https://github.com/Kryzo/mcp-europeana",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "90c2d9d844",
@@ -2402,7 +3010,12 @@
    "고문서",
    "이미지"
   ],
-  "url": "https://github.com/code4history/IIIF_MCP"
+  "url": "https://github.com/code4history/IIIF_MCP",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "1a2b1bf0fd",
@@ -2426,7 +3039,12 @@
    "MCP",
    "디지털인문학"
   ],
-  "url": "https://github.com/nakamura196/omeka-s-mcp-sample"
+  "url": "https://github.com/nakamura196/omeka-s-mcp-sample",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "dba29cbb03",
@@ -2450,7 +3068,12 @@
    "오픈API",
    "국내"
   ],
-  "url": "https://github.com/Koomook/data-go-mcp-servers"
+  "url": "https://github.com/Koomook/data-go-mcp-servers",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "4fd594cc14",
@@ -2474,7 +3097,12 @@
    "도서검색",
    "국내"
   ],
-  "url": "https://github.com/isnow890/data4library-mcp"
+  "url": "https://github.com/isnow890/data4library-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "f40ee41370",
@@ -2498,7 +3126,12 @@
    "자료검색",
    "실측검증"
   ],
-  "url": "https://github.com/rubatoyd/na-openapi-mcp"
+  "url": "https://github.com/rubatoyd/na-openapi-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "9934c33f8c",
@@ -2522,7 +3155,12 @@
    "MCP",
    "열린국회정보"
   ],
-  "url": "https://github.com/hollobit/assembly-api-mcp"
+  "url": "https://github.com/hollobit/assembly-api-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "d4555d39be",
@@ -2546,7 +3184,12 @@
    "MCP",
    "출처제시"
   ],
-  "url": "https://github.com/YoungjuSeo/nk-history-timeline"
+  "url": "https://github.com/YoungjuSeo/nk-history-timeline",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "eb7c1e92ba",
@@ -2569,7 +3212,14 @@
    "사람 검수 결합",
    "대학도서관"
   ],
-  "url": "https://libraries.indiana.edu/audiovisual-metadata-platform"
+  "url": "https://libraries.indiana.edu/audiovisual-metadata-platform",
+  "aiTypes": [
+   "음성 인식",
+   "분류·기계학습",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "74804363ff",
@@ -2592,7 +3242,12 @@
    "연구자 검색",
    "개인정보"
   ],
-  "url": "https://archiefstats.beeldengeluid.nl/speech-recognition"
+  "url": "https://archiefstats.beeldengeluid.nl/speech-recognition",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "f63ac1c4a8",
@@ -2615,7 +3270,16 @@
    "로컬 처리",
    "인터뷰 전사"
   ],
-  "url": "https://github.com/kaixxx/noScribe"
+  "url": "https://github.com/kaixxx/noScribe",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper",
+   "faster-whisper",
+   "pyannote"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "0a9b4e937f",
@@ -2638,7 +3302,16 @@
    "화자분리",
    "연구용 도구"
   ],
-  "url": "https://github.com/JuergenFleiss/aTrain"
+  "url": "https://github.com/JuergenFleiss/aTrain",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper",
+   "faster-whisper",
+   "pyannote"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "8b62fc5c88",
@@ -2661,7 +3334,12 @@
    "자동 전사",
    "개념검증"
   ],
-  "url": "https://labs.loc.gov/work/experiments/speech-text-viewer"
+  "url": "https://labs.loc.gov/work/experiments/speech-text-viewer",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "9ffd304f1f",
@@ -2684,7 +3362,12 @@
    "초벌 전사",
    "교육 활용"
   ],
-  "url": "https://library.web.baylor.edu/news/story/2023/buioh-support-st-marys-university-tx-instructor-finds-voice-whirlwind"
+  "url": "https://library.web.baylor.edu/news/story/2023/buioh-support-st-marys-university-tx-instructor-finds-voice-whirlwind",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "a0a3282437",
@@ -2707,7 +3390,14 @@
    "대학 HPC",
    "수업 활용"
   ],
-  "url": "https://www.rit.edu/news/artificial-intelligence-aids-cultural-heritage-researchers-documenting-and-teaching-oral"
+  "url": "https://www.rit.edu/news/artificial-intelligence-aids-cultural-heritage-researchers-documenting-and-teaching-oral",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "63ebf9a346",
@@ -2732,7 +3422,14 @@
    "Whisper",
    "가이드"
   ],
-  "url": "https://arxiv.org/abs/2405.02333v1"
+  "url": "https://arxiv.org/abs/2405.02333v1",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "38ac89b0dd",
@@ -2755,7 +3452,14 @@
    "메타데이터 보강",
    "윤리"
   ],
-  "url": "https://publishing.escholarship.umassmed.edu/jeslib/article/id/805"
+  "url": "https://publishing.escholarship.umassmed.edu/jeslib/article/id/805",
+  "aiTypes": [
+   "음성 인식",
+   "생성형 LLM",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "ca513ed863",
@@ -2778,7 +3482,17 @@
    "방송 아카이브",
    "공동 온톨로지"
   ],
-  "url": "https://meemoo.be/en/projects/shared-ai-metadata-enrichment-for-the-media-sector"
+  "url": "https://meemoo.be/en/projects/shared-ai-metadata-enrichment-for-the-media-sector",
+  "aiTypes": [
+   "음성 인식",
+   "분류·기계학습",
+   "이미지·영상 분석"
+  ],
+  "models": [
+   "Speechmatics",
+   "TextRazor"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "31fb1e30f0",
@@ -2801,7 +3515,15 @@
    "발화 분석",
    "INA"
   ],
-  "url": "https://www.journalismai.info/blog/mapping-10-years-of-french-broadcast-news-how-ina-uses-ai-to-make-media-coverage-visible"
+  "url": "https://www.journalismai.info/blog/mapping-10-years-of-french-broadcast-news-how-ina-uses-ai-to-make-media-coverage-visible",
+  "aiTypes": [
+   "음성 인식",
+   "분류·기계학습"
+  ],
+  "models": [
+   "INA Speech Segmenter"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "6f2e824689",
@@ -2824,7 +3546,14 @@
    "AI 도입",
    "핀란드"
   ],
-  "url": "https://hstalks.com/article/8597/next-steps-after-artificial-intelligence-pilot-pro/"
+  "url": "https://hstalks.com/article/8597/next-steps-after-artificial-intelligence-pilot-pro/",
+  "aiTypes": [
+   "분류·기계학습",
+   "음성 인식",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "cc18c20253",
@@ -2847,7 +3576,13 @@
    "주제 태깅",
    "라디오 아카이브"
   ],
-  "url": "https://www.isca-archive.org/slam_2013/davies13_slam.html"
+  "url": "https://www.isca-archive.org/slam_2013/davies13_slam.html",
+  "aiTypes": [
+   "음성 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "3d804ceada",
@@ -2869,7 +3604,14 @@
    "멀티모달 검색",
    "KBS"
   ],
-  "url": "https://isplus.com/article/view/isp202607300022"
+  "url": "https://isplus.com/article/view/isp202607300022",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "임베딩·의미 검색",
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "d06808d299",
@@ -2892,7 +3634,16 @@
    "오픈소스",
    "보안"
   ],
-  "url": "https://www.accesson.kr/jksarm/v.25/3/243/57125"
+  "url": "https://www.accesson.kr/jksarm/v.25/3/243/57125",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper",
+   "faster-whisper",
+   "Whisper large-v3-turbo"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "576bddd6a6",
@@ -2915,7 +3666,15 @@
    "키워드 부스팅",
    "마을기록"
   ],
-  "url": "https://www.accesson.kr/kbiblia/v.36/4/109/58015"
+  "url": "https://www.accesson.kr/kbiblia/v.36/4/109/58015",
+  "aiTypes": [
+   "음성 인식",
+   "생성형 LLM"
+  ],
+  "models": [
+   "Naver CLOVA Speech"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4aebc165e4",
@@ -2938,7 +3697,14 @@
    "Finto AI",
    "실운영"
   ],
-  "url": "https://lists.w3.org/Archives/Public/public-esw-thes/2020May/0000.html"
+  "url": "https://lists.w3.org/Archives/Public/public-esw-thes/2020May/0000.html",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "Annif"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "9593127d9f",
@@ -2961,7 +3727,14 @@
    "DDC",
    "실운영"
   ],
-  "url": "https://liberquarterly.eu/article/view/19422"
+  "url": "https://liberquarterly.eu/article/view/19422",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "Annif"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "8549f24ce8",
@@ -2984,7 +3757,15 @@
    "EconBiz",
    "실운영"
   ],
-  "url": "https://www.zbw.eu/en/about-us/knowledge-organisation/automation-of-subject-indexing-using-methods-from-artificial-intelligence"
+  "url": "https://www.zbw.eu/en/about-us/knowledge-organisation/automation-of-subject-indexing-using-methods-from-artificial-intelligence",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "Annif",
+   "stwfsa"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "cd9450ba84",
@@ -3007,7 +3788,12 @@
    "Trove",
    "실운영"
   ],
-  "url": "https://www.library.gov.au/research/access-collection/using-oral-history-collection"
+  "url": "https://www.library.gov.au/research/access-collection/using-oral-history-collection",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "fc08b628e9",
@@ -3030,7 +3816,12 @@
    "크라우드소싱",
    "실운영"
   ],
-  "url": "https://www.cio.com/article/205609/cio50-2018-26-50-robin-phua-state-library-of-new-south-wales.html"
+  "url": "https://www.cio.com/article/205609/cio50-2018-26-50-robin-phua-state-library-of-new-south-wales.html",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "278b90712e",
@@ -3053,7 +3844,15 @@
    "운영평가",
    "실운영"
   ],
-  "url": "https://www.research-collection.ethz.ch/entities/publication/3e852b4a-7682-4234-8663-e1573002cb0d"
+  "url": "https://www.research-collection.ethz.ch/entities/publication/3e852b4a-7682-4234-8663-e1573002cb0d",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "생성형 LLM"
+  ],
+  "models": [
+   "Clarifai"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "0940451683",
@@ -3077,7 +3876,16 @@
    "기계번역",
    "실운영"
   ],
-  "url": "https://blog.gdeltproject.org/a-transformative-new-chapter-translating-the-entire-quarter-century-tv-news-archive-through-gemini-for-just-54k-all-channels-now-translated/"
+  "url": "https://blog.gdeltproject.org/a-transformative-new-chapter-translating-the-entire-quarter-century-tv-news-archive-through-gemini-for-just-54k-all-channels-now-translated/",
+  "aiTypes": [
+   "음성 인식",
+   "생성형 LLM"
+  ],
+  "models": [
+   "Google Chirp",
+   "Gemini 2.5 Flash"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "7366941de0",
@@ -3100,7 +3908,30 @@
    "공개API",
    "실운영"
   ],
-  "url": "https://ai.harvardartmuseums.org/about"
+  "url": "https://ai.harvardartmuseums.org/about",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "생성형 LLM",
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Amazon Nova",
+   "Amazon Rekognition",
+   "Clarifai",
+   "Imagga",
+   "Gemini",
+   "Google Cloud Vision",
+   "Microsoft Cognitive Services",
+   "OpenAI GPT",
+   "Claude",
+   "Llama",
+   "Pixtral",
+   "Kimi",
+   "NVIDIA Nemotron",
+   "Qwen",
+   "Palmyra"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "6824c0811a",
@@ -3123,7 +3954,13 @@
    "검색도구",
    "ArchivesSpace"
   ],
-  "url": "https://groups.google.com/g/ai4lam/c/Sia34M6Q8gQ"
+  "url": "https://groups.google.com/g/ai4lam/c/Sia34M6Q8gQ",
+  "aiTypes": [
+   "임베딩·의미 검색",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "8335ab0e9d",
@@ -3147,7 +3984,13 @@
    "소장품연계",
    "실운영"
   ],
-  "url": "https://moma.org/calendar/exhibitions/history/identifying-art"
+  "url": "https://moma.org/calendar/exhibitions/history/identifying-art",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "7fe45fba45",
@@ -3163,14 +4006,20 @@
   "year": 2024,
   "format": "기사·발표",
   "category": "검색·챗봇",
-  "summary": "레이크스뮤지엄은 2024년 11월 새 온라인 컬렉션에 AI 기반 'Art Explorer'를 넣었다. 관람객이 자유롭게 질문하면 CLIP 기반 검색으로 관련 작품을 찾아준다. 이후 선택한 작품과 비슷한 작품을 찾는 Visual Search 기능도 소장품 검색에 추가됐다.",
+  "summary": "레이크스뮤지엄은 2024년 11월 새 온라인 컬렉션에 AI 기반 'Art Explorer'를 넣었다. 관람객이 자유롭게 질문하면 AI 검색으로 관련 작품을 찾아준다. 이후 선택한 작품과 비슷한 작품을 찾는 Visual Search 기능도 소장품 검색에 추가됐다.",
   "tags": [
    "소장품검색",
    "CLIP",
    "시각검색",
    "실운영"
   ],
-  "url": "https://theartnewspaper.com/2024/11/29/rijksmuseum-takes-first-steps-in-ai-to-help-make-connections-in-800000-strong-collection"
+  "url": "https://theartnewspaper.com/2024/11/29/rijksmuseum-takes-first-steps-in-ai-to-help-make-connections-in-800000-strong-collection",
+  "aiTypes": [
+   "임베딩·의미 검색",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "581290d680",
@@ -3193,7 +4042,13 @@
    "홀로코스트기록",
    "실운영"
   ],
-  "url": "https://arolsen-archives.org/en/news/digital-memorial-to-the-victims-of-nazism-ai-helps-reconstruct-individual-fates"
+  "url": "https://arolsen-archives.org/en/news/digital-memorial-to-the-victims-of-nazism-ai-helps-reconstruct-individual-fates",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "fec6d30adc",
@@ -3216,7 +4071,12 @@
    "족보기록",
    "대규모"
   ],
-  "url": "https://familylocket.com/ai-powered-full-text-search-of-handwritten-text-at-familysearch"
+  "url": "https://familylocket.com/ai-powered-full-text-search-of-handwritten-text-at-familysearch",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "0127e3dca3",
@@ -3239,7 +4099,15 @@
    "검색서비스",
    "실운영"
   ],
-  "url": "https://riksarkivet.se/inlagg/riksarkivet-gor-en-miljon-handskrivna-dokument-sokbara"
+  "url": "https://riksarkivet.se/inlagg/riksarkivet-gor-en-miljon-handskrivna-dokument-sokbara",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Swedish Lion",
+   "HTRFlow"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "854831d12a",
@@ -3262,7 +4130,13 @@
    "박물관",
    "AI탐색"
   ],
-  "url": "https://abcnews.com/US/wireStory/smithsonian-ai-connect-artifacts-american-revolution-136966980"
+  "url": "https://abcnews.com/US/wireStory/smithsonian-ai-connect-artifacts-american-revolution-136966980",
+  "aiTypes": [
+   "분류·기계학습",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "23cabb331f",
@@ -3285,7 +4159,13 @@
    "공공기록",
    "실운영"
   ],
-  "url": "https://www.techrepublic.com/article/news-national-archives-museum-ai/"
+  "url": "https://www.techrepublic.com/article/news-national-archives-museum-ai/",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "4ca8b53fb1",
@@ -3308,7 +4188,14 @@
    "대량전사",
    "Code4Lib"
   ],
-  "url": "https://2025.code4lib.org/talks/whisper-at-high-volumes-how-to-transcribe-an-archive"
+  "url": "https://2025.code4lib.org/talks/whisper-at-high-volumes-how-to-transcribe-an-archive",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "c04e21bc48",
@@ -3331,7 +4218,15 @@
    "내부업무도구",
    "실운영"
   ],
-  "url": "https://www.bnf.fr/sites/default/files/2022-05/Poster_Gallica_Snoop.pdf"
+  "url": "https://www.bnf.fr/sites/default/files/2022-05/Poster_Gallica_Snoop.pdf",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "Snoop"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "0d37007db0",
@@ -3355,7 +4250,12 @@
    "문서변환",
    "오픈소스"
   ],
-  "url": "https://github.com/chrisryugj/kordoc"
+  "url": "https://github.com/chrisryugj/kordoc",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "b66c6480e4",
@@ -3379,7 +4279,17 @@
    "필기체 전사",
    "자동 분류"
   ],
-  "url": "https://open.canada.ca/data/dataset/fcbc0200-79ba-4fa4-94a6-00e32facea6b"
+  "url": "https://open.canada.ca/data/dataset/fcbc0200-79ba-4fa4-94a6-00e32facea6b",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "분류·기계학습",
+   "생성형 LLM"
+  ],
+  "models": [
+   "Transkribus",
+   "Amazon Textract"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "61a2594813",
@@ -3403,7 +4313,16 @@
    "Mistral",
    "실운영"
   ],
-  "url": "https://historicalarchives.europarl.europa.eu/files/live/sites/historicalarchive/files/03_PUBLICATIONS/05_Annual-Report-of-the-Archive/01_Documents/annual-report-2025-en.pdf"
+  "url": "https://historicalarchives.europarl.europa.eu/files/live/sites/historicalarchive/files/03_PUBLICATIONS/05_Annual-Report-of-the-Archive/01_Documents/annual-report-2025-en.pdf",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색",
+   "분류·기계학습"
+  ],
+  "models": [
+   "Mistral"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "0ab6a55549",
@@ -3426,7 +4345,12 @@
    "OpenAPI",
    "서울열린데이터광장"
   ],
-  "url": "https://data.seoul.go.kr/dataList/OA-15321/S/1/datasetView.do"
+  "url": "https://data.seoul.go.kr/dataList/OA-15321/S/1/datasetView.do",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "adbe2387d0",
@@ -3451,7 +4375,15 @@
    "시각적 검색도구",
    "패러데이터"
   ],
-  "url": "https://link.springer.com/article/10.1007/s00146-025-02238-5"
+  "url": "https://link.springer.com/article/10.1007/s00146-025-02238-5",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "ChatGPT-4"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4d13ec4b44",
@@ -3474,7 +4406,12 @@
    "대량전사",
    "호주영어"
   ],
-  "url": "https://www.nfsa.gov.au/research/bowerbird"
+  "url": "https://www.nfsa.gov.au/research/bowerbird",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "63e6aabf2c",
@@ -3497,7 +4434,15 @@
    "오픈소스",
    "디지털컬렉션"
   ],
-  "url": "https://arxiv.org/html/2507.00961v1"
+  "url": "https://arxiv.org/html/2507.00961v1",
+  "aiTypes": [
+   "임베딩·의미 검색",
+   "이미지·영상 분석"
+  ],
+  "models": [
+   "CLIP"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "54d7de09bc",
@@ -3521,7 +4466,15 @@
    "메타데이터 생성",
    "오픈소스"
   ],
-  "url": "https://clams.ai/home/"
+  "url": "https://clams.ai/home/",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "음성 인식",
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "fb021cd533",
@@ -3544,7 +4497,21 @@
    "목록자동화",
    "CENL"
   ],
-  "url": "https://www.cenl.org/wp-content/uploads/2026/01/ArtificialIntelligenceMeetsCulturalHeritage.pdf"
+  "url": "https://www.cenl.org/wp-content/uploads/2026/01/ArtificialIntelligenceMeetsCulturalHeritage.pdf",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [
+   "GPT-4o",
+   "GPT-4o mini",
+   "Transkribus",
+   "Tesseract",
+   "ABBYY FineReader",
+   "Kraken"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "83414178da",
@@ -3568,7 +4535,13 @@
    "EAD",
    "개체명인식"
   ],
-  "url": "https://www.archives-nationales.culture.gouv.fr/innovation-et-recherche/simara-convertir-en-donnees-les-inventaires-manuscrits-avec-laide-de-lia"
+  "url": "https://www.archives-nationales.culture.gouv.fr/innovation-et-recherche/simara-convertir-en-donnees-les-inventaires-manuscrits-avec-laide-de-lia",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "60e935d3a7",
@@ -3593,7 +4566,13 @@
    "eScriptorium",
    "정답데이터"
   ],
-  "url": "https://lectaurep.hypotheses.org"
+  "url": "https://lectaurep.hypotheses.org",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "9d5a5938d0",
@@ -3617,7 +4596,12 @@
    "Gallica",
    "전거데이터"
   ],
-  "url": "https://api.bnf.fr/fr"
+  "url": "https://api.bnf.fr/fr",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "3844509a25",
@@ -3640,7 +4624,12 @@
    "OpenAPI",
    "의안"
   ],
-  "url": "https://open.assembly.go.kr/portal/openapi/main.do"
+  "url": "https://open.assembly.go.kr/portal/openapi/main.do",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "65ade1623d",
@@ -3663,7 +4652,14 @@
    "카탈로그",
    "실운영"
   ],
-  "url": "https://narations.blogs.archives.gov/2019/09/09/new-search-feature-optical-character-recognition-ocr/"
+  "url": "https://narations.blogs.archives.gov/2019/09/09/new-search-feature-optical-character-recognition-ocr/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Tesseract"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "9f76ba3619",
@@ -3686,7 +4682,13 @@
    "성별분석",
    "오픈소스"
   ],
-  "url": "https://github.com/ina-foss/inaSpeechSegmenter"
+  "url": "https://github.com/ina-foss/inaSpeechSegmenter",
+  "aiTypes": [
+   "음성 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "b0be7a2b33",
@@ -3709,7 +4711,23 @@
    "패러데이터",
    "사례연구"
   ],
-  "url": "https://interparestrustai.org/assets/public/dissemination/CU05_TheroleofAIforrecordsmanagement_Findingsfromcasestudies_FINAL_v2.pdf"
+  "url": "https://interparestrustai.org/assets/public/dissemination/CU05_TheroleofAIforrecordsmanagement_Findingsfromcasestudies_FINAL_v2.pdf",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [
+   "GPT-4o",
+   "GPT-4.1",
+   "GPT-4o mini",
+   "Llama 3-8B",
+   "Mistral Small",
+   "Gemini 1.5 Flash",
+   "BART",
+   "RoBERTa",
+   "Microsoft Copilot"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "0e5d5e7590",
@@ -3731,7 +4749,14 @@
    "객체인식",
    "지자체"
   ],
-  "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09384833"
+  "url": "https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE09384833",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "ac36e86ddf",
@@ -3754,7 +4779,13 @@
    "분류·기술",
    "국가기록원"
   ],
-  "url": "https://archives.go.kr/next/newdata/researchReportDetail.do?seq=98398"
+  "url": "https://archives.go.kr/next/newdata/researchReportDetail.do?seq=98398",
+  "aiTypes": [
+   "분류·기계학습",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "ac7133c1c2",
@@ -3777,7 +4808,12 @@
    "전문검색",
    "국립도서관"
   ],
-  "url": "https://nafath.mada.org.qa/nafath-article/arabic-optical-character-recognition-ocr-technology-at-qatar-national-library/"
+  "url": "https://nafath.mada.org.qa/nafath-article/arabic-optical-character-recognition-ocr-technology-at-qatar-national-library/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "0828a2aea7",
@@ -3801,7 +4837,13 @@
    "디지털보존",
    "TNA"
   ],
-  "url": "https://www.archangel.ac.uk/"
+  "url": "https://www.archangel.ac.uk/",
+  "aiTypes": [
+   "분류·기계학습",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "3723036e1c",
@@ -3823,7 +4865,15 @@
    "LangChain",
    "사례연구"
   ],
-  "url": "https://accesson.kr/jksarm/v.24/2/89/42778"
+  "url": "https://accesson.kr/jksarm/v.24/2/89/42778",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "GPT-3.5 Turbo",
+   "GPT-4"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "f7a4b6792d",
@@ -3845,7 +4895,14 @@
    "기록기술",
    "메타데이터 추출"
   ],
-  "url": "https://accesson.kr/jksarm/v.24/2/65/42782"
+  "url": "https://accesson.kr/jksarm/v.24/2/65/42782",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "BERT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4985f2cb32",
@@ -3868,7 +4925,13 @@
    "개방형수장고",
    "미술관"
   ],
-  "url": "https://creative.sogang.ac.kr/mmca/"
+  "url": "https://creative.sogang.ac.kr/mmca/",
+  "aiTypes": [
+   "생성형 LLM",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "f9923009d5",
@@ -3891,7 +4954,17 @@
    "객체탐지",
    "LC Labs"
   ],
-  "url": "https://labs.loc.gov/work/experiments/newspaper-navigator/"
+  "url": "https://labs.loc.gov/work/experiments/newspaper-navigator/",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "Faster R-CNN",
+   "Detectron2",
+   "ResNet-50"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "60794c3060",
@@ -3914,7 +4987,15 @@
    "ALTO",
    "오픈소스"
   ],
-  "url": "https://github.com/natliblux/nautilusocr"
+  "url": "https://github.com/natliblux/nautilusocr",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [
+   "Kraken"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "bb0e37143c",
@@ -3937,7 +5018,18 @@
    "스웨덴어",
    "국립도서관"
   ],
-  "url": "https://huggingface.co/KBLab"
+  "url": "https://huggingface.co/KBLab",
+  "aiTypes": [
+   "음성 인식",
+   "임베딩·의미 검색",
+   "분류·기계학습"
+  ],
+  "models": [
+   "KB-BERT",
+   "Sentence-BERT",
+   "KB-Whisper"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "b122fcdf91",
@@ -3960,7 +5052,16 @@
    "중복탐지",
    "태깅"
   ],
-  "url": "https://kilthub.cmu.edu/articles/preprint/CAMPI_Computer-Aided_Metadata_Generation_for_Photo_archives_Initiative/12791807"
+  "url": "https://kilthub.cmu.edu/articles/preprint/CAMPI_Computer-Aided_Metadata_Generation_for_Photo_archives_Initiative/12791807",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "InceptionV3",
+   "Google Cloud Vision"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "dd2ef75ef7",
@@ -3983,7 +5084,14 @@
    "성평등",
    "오픈소스"
   ],
-  "url": "https://github.com/ina-foss/inaFaceAnalyzer"
+  "url": "https://github.com/ina-foss/inaFaceAnalyzer",
+  "aiTypes": [
+   "이미지·영상 분석"
+  ],
+  "models": [
+   "ResNet-50"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "531ffd7ada",
@@ -4006,7 +5114,12 @@
    "이미지인식",
    "IIIF"
   ],
-  "url": "http://web.archive.org/web/20250519024424/https://gallicapix.bnf.fr/rest?run=findIllustrations-form.xq"
+  "url": "http://web.archive.org/web/20250519024424/https://gallicapix.bnf.fr/rest?run=findIllustrations-form.xq",
+  "aiTypes": [
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "e5c780aaa3",
@@ -4029,7 +5142,12 @@
    "국립도서관",
    "실운영"
   ],
-  "url": "https://www.nb.no/maken/"
+  "url": "https://www.nb.no/maken/",
+  "aiTypes": [
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "ebcf716047",
@@ -4052,7 +5170,17 @@
    "GLAM",
    "머신러닝"
   ],
-  "url": "https://huggingface.co/biglam"
+  "url": "https://huggingface.co/biglam",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [
+   "DETR",
+   "YOLO"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "269134bd07",
@@ -4075,7 +5203,19 @@
    "음성인식",
    "국립도서관"
   ],
-  "url": "https://huggingface.co/NbAiLab"
+  "url": "https://huggingface.co/NbAiLab",
+  "aiTypes": [
+   "생성형 LLM",
+   "음성 인식",
+   "임베딩·의미 검색",
+   "분류·기계학습"
+  ],
+  "models": [
+   "NB-BERT",
+   "NB-Whisper",
+   "Borealis"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "4c2b0fc45c",
@@ -4098,7 +5238,12 @@
    "바티칸",
    "TensorFlow"
   ],
-  "url": "https://www.youtube.com/watch?v=8khPUtwaVaw"
+  "url": "https://www.youtube.com/watch?v=8khPUtwaVaw",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "2d7ecfc24e",
@@ -4121,7 +5266,18 @@
    "퍼블릭도메인",
    "허깅페이스"
   ],
-  "url": "https://huggingface.co/PleIAs"
+  "url": "https://huggingface.co/PleIAs",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [
+   "OCRonos",
+   "Pleias-RAG",
+   "Baguettotron",
+   "Monad"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "1602843b78",
@@ -4144,7 +5300,13 @@
    "공개기록",
    "데이터저널리즘"
   ],
-  "url": "https://www.zeit.de/wissen/2026-04/nsdap-mitgliederkartei-karteikarten-familienmitglieder-suche"
+  "url": "https://www.zeit.de/wissen/2026-04/nsdap-mitgliederkartei-karteikarten-familienmitglieder-suche",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "621b6e2d1f",
@@ -4167,7 +5329,12 @@
    "마크다운",
    "공공기록"
   ],
-  "url": "https://github.com/hosungseo/ai-readable-gazette-kr"
+  "url": "https://github.com/hosungseo/ai-readable-gazette-kr",
+  "aiTypes": [
+   "기타"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "da73eb2988",
@@ -4190,7 +5357,12 @@
    "현용기록",
    "공공기관"
   ],
-  "url": "https://accesson.kr/jksarm/v.19/4/221/1465"
+  "url": "https://accesson.kr/jksarm/v.19/4/221/1465",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "4c1bc38f8e",
@@ -4214,7 +5386,12 @@
    "의미검색",
    "출처분석"
   ],
-  "url": "https://github.com/kintopp/rijksmuseum-mcp-plus"
+  "url": "https://github.com/kintopp/rijksmuseum-mcp-plus",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "0f7358e855",
@@ -4238,7 +5415,15 @@
    "도상분류",
    "목록작성"
   ],
-  "url": "https://github.com/kintopp/rijksmuseum-iconclass-mcp"
+  "url": "https://github.com/kintopp/rijksmuseum-iconclass-mcp",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "EmbeddingGemma 2"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "bd90165c13",
@@ -4261,7 +5446,14 @@
    "소장자료",
    "시제품"
   ],
-  "url": "https://github.com/gukuma/VisboeckGPT"
+  "url": "https://github.com/gukuma/VisboeckGPT",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "ChatGPT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "42a9002140",
@@ -4285,7 +5477,14 @@
    "실운영",
    "패러데이터"
   ],
-  "url": "https://www.gov.uk/algorithmic-transparency-records/cabinet-office-automated-digital-document-review"
+  "url": "https://www.gov.uk/algorithmic-transparency-records/cabinet-office-automated-digital-document-review",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "AI.Datalift"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "3b3a113272",
@@ -4308,7 +5507,18 @@
    "수사기록",
    "딥리서치"
   ],
-  "url": "https://www.ml6.eu/en/blog/how-we-deployed-ai-agents-to-navigate-one-of-europes-largest-criminal-investigations"
+  "url": "https://www.ml6.eu/en/blog/how-we-deployed-ai-agents-to-navigate-one-of-europes-largest-criminal-investigations",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식",
+   "임베딩·의미 검색",
+   "분류·기계학습"
+  ],
+  "models": [
+   "Gemini",
+   "Vertex AI Search"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "f4d4670274",
@@ -4331,7 +5541,15 @@
    "RAG",
    "오픈소스"
   ],
-  "url": "https://github.com/harvard-lil/warc-gpt"
+  "url": "https://github.com/harvard-lil/warc-gpt",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "OpenAI GPT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "074f25bb88",
@@ -4354,7 +5572,16 @@
    "Archive-It",
    "Code4Lib"
   ],
-  "url": "https://journal.code4lib.org/articles/18555"
+  "url": "https://journal.code4lib.org/articles/18555",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "GPT-4",
+   "intfloat/e5-large-v2"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "ceb9894f8a",
@@ -4377,7 +5604,15 @@
    "도서관검색",
    "실운영"
   ],
-  "url": "https://newsletter.dancohen.org/archive/the-librarys-new-entryway/"
+  "url": "https://newsletter.dancohen.org/archive/the-librarys-new-entryway/",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "Claude"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "89ba99964f",
@@ -4400,7 +5635,16 @@
    "텍스트분류",
    "테스트컬렉션"
   ],
-  "url": "https://arxiv.org/abs/2011.07203"
+  "url": "https://arxiv.org/abs/2011.07203",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [
+   "Logistic Regression",
+   "SVM",
+   "CRF"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "d207e17e7c",
@@ -4423,7 +5667,12 @@
    "기록관리",
    "포커스그룹"
   ],
-  "url": "https://dl.acm.org/doi/10.1145/3485846"
+  "url": "https://dl.acm.org/doi/10.1145/3485846",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "f36eda1798",
@@ -4446,7 +5695,12 @@
    "이관",
    "TNA"
   ],
-  "url": "https://theses.gla.ac.uk/41076/"
+  "url": "https://theses.gla.ac.uk/41076/",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "d072116444",
@@ -4469,7 +5723,12 @@
    "검색평가",
    "ECIR"
   ],
-  "url": "https://link.springer.com/chapter/10.1007/978-3-030-99739-7_25"
+  "url": "https://link.springer.com/chapter/10.1007/978-3-030-99739-7_25",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "2ead3b0f7e",
@@ -4492,7 +5751,16 @@
    "AI에이전트",
    "MCP"
   ],
-  "url": "https://github.com/folio-labs/edge-ai"
+  "url": "https://github.com/folio-labs/edge-ai",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "GPT-3.5 Turbo",
+   "Claude",
+   "Gemini"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "0dbd215376",
@@ -4515,7 +5783,14 @@
    "방송아카이브",
    "AAPB"
   ],
-  "url": "https://github.com/WGBH-MLA/transcript_processing_scripts"
+  "url": "https://github.com/WGBH-MLA/transcript_processing_scripts",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "d8a32035a4",
@@ -4538,7 +5813,13 @@
    "LLM",
    "Fantastic Futures"
   ],
-  "url": "https://www.conftool.org/fantastic-futures-2025/index.php?page=browseSessions&form_session=16&presentations=show#paperID231"
+  "url": "https://www.conftool.org/fantastic-futures-2025/index.php?page=browseSessions&form_session=16&presentations=show#paperID231",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "5a33a0636e",
@@ -4561,7 +5842,13 @@
    "참고봉사",
    "Fantastic Futures"
   ],
-  "url": "https://www.conftool.org/fantastic-futures-2025/index.php?page=browseSessions&form_session=6&presentations=show#paperID183"
+  "url": "https://www.conftool.org/fantastic-futures-2025/index.php?page=browseSessions&form_session=6&presentations=show#paperID183",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "2055cf77b6",
@@ -4584,7 +5871,15 @@
    "다국어",
    "실운영"
   ],
-  "url": "https://chat.eluxemburgensia.lu/info"
+  "url": "https://chat.eluxemburgensia.lu/info",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "ChatGPT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "e0844102ec",
@@ -4608,7 +5903,14 @@
    "Gallica",
    "크라우드소싱"
   ],
-  "url": "https://collabscore.cnam.fr/"
+  "url": "https://collabscore.cnam.fr/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "DMOS-PI"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "44abf7a6d3",
@@ -4632,7 +5934,12 @@
    "중세기록",
    "전문검색"
   ],
-  "url": "https://himanis.hypotheses.org/"
+  "url": "https://himanis.hypotheses.org/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "3a5da520ac",
@@ -4656,7 +5963,12 @@
    "지식그래프",
    "공증기록"
   ],
-  "url": "https://sparna-git.github.io/sparnatural-demonstrateur-an/"
+  "url": "https://sparna-git.github.io/sparnatural-demonstrateur-an/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "b50eed1453",
@@ -4679,7 +5991,13 @@
    "LLM",
    "데이터셋"
   ],
-  "url": "https://github.com/sciknoworg/tib-sid"
+  "url": "https://github.com/sciknoworg/tib-sid",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "3e5396bfbd",
@@ -4702,7 +6020,12 @@
    "워크플로",
    "오픈소스"
   ],
-  "url": "https://ocr-d.de/en/about"
+  "url": "https://ocr-d.de/en/about",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "1f429469b7",
@@ -4725,7 +6048,13 @@
    "개체명인식",
    "오픈소스"
   ],
-  "url": "https://staatsbibliothek-berlin.de/en/about-the-library/projects/project-id-1060-2018"
+  "url": "https://staatsbibliothek-berlin.de/en/about-the-library/projects/project-id-1060-2018",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "d1e4e41fa2",
@@ -4748,7 +6077,15 @@
    "IIIF",
    "고전적"
   ],
-  "url": "https://codh.rois.ac.jp/kuronet/"
+  "url": "https://codh.rois.ac.jp/kuronet/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "KuroNet",
+   "RURI"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "1303019f6d",
@@ -4772,7 +6109,14 @@
    "고전적",
    "CC BY-SA"
   ],
-  "url": "https://codh.rois.ac.jp/char-shape/"
+  "url": "https://codh.rois.ac.jp/char-shape/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "KuroNet"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "33317d7e25",
@@ -4795,7 +6139,14 @@
    "TensorFlow",
    "오픈소스"
   ],
-  "url": "https://github.com/Calamari-OCR/calamari"
+  "url": "https://github.com/Calamari-OCR/calamari",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Calamari"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "783f777c8f",
@@ -4818,7 +6169,19 @@
    "산업문서",
    "멀티모달"
   ],
-  "url": "https://arxiv.org/abs/2511.09914"
+  "url": "https://arxiv.org/abs/2511.09914",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식",
+   "임베딩·의미 검색",
+   "이미지·영상 분석"
+  ],
+  "models": [
+   "GPT-4o",
+   "Mistral-7B-Instruct-v0.2",
+   "Sentence-BERT"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "1313b6f49c",
@@ -4840,7 +6203,12 @@
    "국가기록원",
    "실운영"
   ],
-  "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148959966"
+  "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148959966",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "5a8cfd1f09",
@@ -4864,7 +6232,12 @@
    "디지털아카이브",
    "메타데이터"
   ],
-  "url": "https://jpsearch.go.jp/static/developer/"
+  "url": "https://jpsearch.go.jp/static/developer/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "a20857ee5d",
@@ -4887,7 +6260,14 @@
    "지식질의응답",
    "중국"
   ],
-  "url": "http://society.people.com.cn/n1/2025/0609/c1008-40497262.html"
+  "url": "http://society.people.com.cn/n1/2025/0609/c1008-40497262.html",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "兰台菁华大模型"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "e0a7881b76",
@@ -4910,7 +6290,13 @@
    "OCR",
    "실운영"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100247/202505/409856cdd3a44a47b422e890831d6a85.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100247/202505/409856cdd3a44a47b422e890831d6a85.shtml",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "b154f0560e",
@@ -4933,7 +6319,15 @@
    "지식그래프",
    "중국"
   ],
-  "url": "https://www.saac.gov.cn/daj/szdagjsdxal/202504/0a6c72c47c0c4d89945cc7c53efab2b2.shtml"
+  "url": "https://www.saac.gov.cn/daj/szdagjsdxal/202504/0a6c72c47c0c4d89945cc7c53efab2b2.shtml",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "음성 인식",
+   "이미지·영상 분석",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "fbdbc3fb29",
@@ -4957,7 +6351,14 @@
    "지식그래프",
    "중국"
   ],
-  "url": "https://www.shda.gov.cn/dayw/ywjs/202602/t20260224_76444.html"
+  "url": "https://www.shda.gov.cn/dayw/ywjs/202602/t20260224_76444.html",
+  "aiTypes": [
+   "생성형 LLM",
+   "이미지·영상 분석",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "1a68a89044",
@@ -4980,7 +6381,14 @@
    "디지털트윈",
    "DeepSeek"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100207/202507/bf64f6ab737040adbb736ccaa7e9650b.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100207/202507/bf64f6ab737040adbb736ccaa7e9650b.shtml",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "DeepSeek"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "8fa58ffe06",
@@ -5003,7 +6411,13 @@
    "지식베이스",
    "중국"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100202/202211/2c0b0698765c46df9ae33355867d81b0.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100202/202211/2c0b0698765c46df9ae33355867d81b0.shtml",
+  "aiTypes": [
+   "분류·기계학습",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "da799be993",
@@ -5028,7 +6442,12 @@
    "Elasticsearch",
    "실운영"
   ],
-  "url": "https://link.springer.com/article/10.1007/s00146-025-02221-0"
+  "url": "https://link.springer.com/article/10.1007/s00146-025-02221-0",
+  "aiTypes": [
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "2a3f370ec3",
@@ -5050,7 +6469,12 @@
    "학습데이터",
    "국가기록원"
   ],
-  "url": "https://www.archives.go.kr/next/newdata/researchReportDetail.do?seq=98383&page=2"
+  "url": "https://www.archives.go.kr/next/newdata/researchReportDetail.do?seq=98383&page=2",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "b4a8252b60",
@@ -5073,7 +6497,14 @@
    "Textract",
    "실운영"
   ],
-  "url": "https://1950census.archives.gov/"
+  "url": "https://1950census.archives.gov/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Amazon Textract"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "f4a58f05e2",
@@ -5097,7 +6528,12 @@
    "해외기록",
    "AI에이전트"
   ],
-  "url": "https://github.com/changgi/korea-archive-mcp"
+  "url": "https://github.com/changgi/korea-archive-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "5c36b934db",
@@ -5120,7 +6556,15 @@
    "표기변형검색",
    "RiC-O"
   ],
-  "url": "https://github.com/changgi/korea-archive-marketplace"
+  "url": "https://github.com/changgi/korea-archive-marketplace",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Claude"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "59fe74cfb2",
@@ -5143,7 +6587,12 @@
    "자동수집",
    "공공문서"
   ],
-  "url": "https://github.com/changgi/open-go-kr-archive"
+  "url": "https://github.com/changgi/open-go-kr-archive",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "acfd3e8ae3",
@@ -5166,7 +6615,17 @@
    "자막",
    "다국어"
   ],
-  "url": "https://github.com/changgi/archives-restore-kr"
+  "url": "https://github.com/changgi/archives-restore-kr",
+  "aiTypes": [
+   "음성 인식",
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [
+   "Whisper large-v3",
+   "Tesseract"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "044c56bcb4",
@@ -5189,7 +6648,18 @@
    "체코",
    "시범 서비스"
   ],
-  "url": "https://pametnovin.cz/"
+  "url": "https://pametnovin.cz/",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "GPT-4o",
+   "GPT-4o mini",
+   "GPT-4.1",
+   "text-embedding-3-small"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "9803fb7633",
@@ -5212,7 +6682,14 @@
    "정보구조",
    "택소노미"
   ],
-  "url": "https://meta-archives.xyz/2026busan/"
+  "url": "https://meta-archives.xyz/2026busan/",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "GPT-4o"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "35e4adb9dd",
@@ -5235,7 +6712,12 @@
    "오픈소스",
    "시제품"
   ],
-  "url": "https://cliox.org/"
+  "url": "https://cliox.org/",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "edb9f842d2",
@@ -5258,7 +6740,16 @@
    "링컨",
    "사료"
   ],
-  "url": "https://honestabes.info/fireside-chats/"
+  "url": "https://honestabes.info/fireside-chats/",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "GPT-4",
+   "text-embedding-ada-002"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "c1c186293a",
@@ -5282,7 +6773,13 @@
    "대화형 탐색",
    "TheirStory"
   ],
-  "url": "https://uconn.theirstory.io/discover"
+  "url": "https://uconn.theirstory.io/discover",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "998e68d433",
@@ -5306,7 +6803,13 @@
    "오픈소스",
    "TheirStory"
   ],
-  "url": "https://fossda.theirstory.io/discover"
+  "url": "https://fossda.theirstory.io/discover",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "dad418ad5b",
@@ -5329,7 +6832,12 @@
    "FAQ",
    "레퍼런스"
   ],
-  "url": "https://www.archives.go.jp/news/20260326.html"
+  "url": "https://www.archives.go.jp/news/20260326.html",
+  "aiTypes": [
+   "기타"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "529c7920fb",
@@ -5353,7 +6861,12 @@
    "쿠렌트",
    "전문검색"
   ],
-  "url": "https://www.bundesarchiv.de/presse-und-medien/pressemitteilung/kolonialakten-dank-kuenstlicher-intelligenz-jetzt-vollstaendig-durchsuchbar/"
+  "url": "https://www.bundesarchiv.de/presse-und-medien/pressemitteilung/kolonialakten-dank-kuenstlicher-intelligenz-jetzt-vollstaendig-durchsuchbar/",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "70b2223c36",
@@ -5376,7 +6889,13 @@
    "폐교",
    "교육청 기록관"
   ],
-  "url": "https://office.jbedu.kr/v4/hosts/jbnwe/M01/jbnwe/images/archive/namwon-archive/"
+  "url": "https://office.jbedu.kr/v4/hosts/jbnwe/M01/jbnwe/images/archive/namwon-archive/",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "88ec70f8ef",
@@ -5399,7 +6918,12 @@
    "시각화",
    "통폐합"
   ],
-  "url": "https://office.jbedu.kr/v4/hosts/jbnwe/M01/jbnwe/images/archive/namwon-genealogy/"
+  "url": "https://office.jbedu.kr/v4/hosts/jbnwe/M01/jbnwe/images/archive/namwon-genealogy/",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "확인 못 함"
  },
  {
   "id": "1abed2a4c2",
@@ -5424,7 +6948,12 @@
    "전거레코드",
    "학교 연혁"
   ],
-  "url": "https://yukyeongz.github.io/sparql/demo/"
+  "url": "https://yukyeongz.github.io/sparql/demo/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "7149447b38",
@@ -5449,7 +6978,12 @@
    "연결 데이터",
    "홀로코스트"
   ],
-  "url": "https://ehri-kg.ehri-project.eu/"
+  "url": "https://ehri-kg.ehri-project.eu/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "4c9a84e9a7",
@@ -5474,7 +7008,12 @@
    "API 규격",
    "패러데이터"
   ],
-  "url": "https://openric.org/"
+  "url": "https://openric.org/",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "3e96e4d6bd",
@@ -5498,7 +7037,12 @@
    "매핑",
    "시제품"
   ],
-  "url": "https://www.artefactual.com/post/mnemian-what-s-mnew"
+  "url": "https://www.artefactual.com/post/mnemian-what-s-mnew",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "40ee969877",
@@ -5520,7 +7064,12 @@
    "프랑스 국립기록원",
    "기록 기술"
   ],
-  "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309102"
+  "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309102",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "e9429ca7b9",
@@ -5543,7 +7092,12 @@
    "JSON-LD",
    "SHACL"
   ],
-  "url": "https://doi.org/10.14404/JKSARM.2026.26.3.047"
+  "url": "https://doi.org/10.14404/JKSARM.2026.26.3.047",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "c0daab66dd",
@@ -5568,7 +7122,15 @@
    "온톨로지 정렬",
    "스웨덴 국립기록원"
   ],
-  "url": "https://www.semantic-web-journal.net/content/using-llms-semantic-alignment-study-archival-metadata-description"
+  "url": "https://www.semantic-web-journal.net/content/using-llms-semantic-alignment-study-archival-metadata-description",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "GPT-4o",
+   "GPT-4.5"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "bb39fc7816",
@@ -5592,7 +7154,12 @@
    "디지털 당안관",
    "중국"
   ],
-  "url": "https://www.acas.ac.cn/xwdt/gzdt/202405/t20240506_7174877.html"
+  "url": "https://www.acas.ac.cn/xwdt/gzdt/202405/t20240506_7174877.html",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "da70393a9b",
@@ -5616,7 +7183,13 @@
    "전문 검색",
    "식물학 기록"
   ],
-  "url": "https://www.huntbotanical.org/news/show.php?id=319"
+  "url": "https://www.huntbotanical.org/news/show.php?id=319",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "99284cffe5",
@@ -5640,7 +7213,12 @@
    "중국",
    "쓰촨성"
   ],
-  "url": "https://cbgc.scol.com.cn/news/7658062"
+  "url": "https://cbgc.scol.com.cn/news/7658062",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "6481092497",
@@ -5665,7 +7243,15 @@
    "기록정보 검색",
    "국가기록원"
   ],
-  "url": "https://news.mtn.co.kr/article/2026111209184975421"
+  "url": "https://news.mtn.co.kr/article/2026111209184975421",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "LUXIA"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "408535205e",
@@ -5690,7 +7276,14 @@
    "대통령도서관",
    "벡터 검색"
   ],
-  "url": "https://glama.ai/mcp/servers/@Arke-Institute/arke-mcp-server"
+  "url": "https://glama.ai/mcp/servers/@Arke-Institute/arke-mcp-server",
+  "aiTypes": [
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "OpenAI embeddings"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "ca3eba2298",
@@ -5714,7 +7307,17 @@
    "의미 검색",
    "일본"
   ],
-  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/14/news052.html"
+  "url": "https://atmarkit.itmedia.co.jp/ait/articles/2608/14/news052.html",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색",
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "OCI Enterprise AI",
+   "Oracle Autonomous AI Database"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "68d1a8de50",
@@ -5738,7 +7341,14 @@
    "회의록",
    "미국"
   ],
-  "url": "https://www.wcbu.org/local-news/2026-03-11/tazewell-county-clerks-office-adds-ai-search-enhancement-to-analyze-handwritten-details-in-historic-documents"
+  "url": "https://www.wcbu.org/local-news/2026-03-11/tazewell-county-clerks-office-adds-ai-search-enhancement-to-analyze-handwritten-details-in-historic-documents",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "ArcaSearch"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "300d50fcf1",
@@ -5763,7 +7373,12 @@
    "AI 전사",
    "Whisper"
   ],
-  "url": "https://blog.americanarchive.org/2026/09/11/provenance-metadata-for-slop-control-with-transcripts-and-other-digital-objects/"
+  "url": "https://blog.americanarchive.org/2026/09/11/provenance-metadata-for-slop-control-with-transcripts-and-other-digital-objects/",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "dd6dc9a373",
@@ -5787,7 +7402,12 @@
    "디지털화",
    "출처"
   ],
-  "url": "https://arxiv.org/abs/2505.13276"
+  "url": "https://arxiv.org/abs/2505.13276",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "376b66ea5f",
@@ -5810,7 +7430,10 @@
    "InterPARES",
    "설명 책임"
   ],
-  "url": "https://dl.acm.org/doi/10.1145/3594728"
+  "url": "https://dl.acm.org/doi/10.1145/3594728",
+  "aiTypes": [],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "9c073d483c",
@@ -5832,7 +7455,12 @@
    "지방기록관",
    "기록관리협의회"
   ],
-  "url": "https://www.kwnews.co.kr/article/20261130500299"
+  "url": "https://www.kwnews.co.kr/article/20261130500299",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "b63b6ca7a9",
@@ -5855,7 +7483,14 @@
    "의미 검색",
    "공공AX"
   ],
-  "url": "https://www.yna.co.kr/view/AKR20261207152600005"
+  "url": "https://www.yna.co.kr/view/AKR20261207152600005",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "4a6f3907c9",
@@ -5880,7 +7515,18 @@
    "근대사료",
    "성능시험"
   ],
-  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492847"
+  "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=492847",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "NARA OCR v1.0",
+   "NA-LLM",
+   "MESWiser RAGX v1.0"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "21f6d74b2b",
@@ -5903,7 +7549,14 @@
    "지자체",
    "다국어"
   ],
-  "url": "https://mediahub.seoul.go.kr/archives/2020273"
+  "url": "https://mediahub.seoul.go.kr/archives/2020273",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색",
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "7d701c5bd6",
@@ -5926,7 +7579,13 @@
    "유사사례 검색",
    "범정부"
   ],
-  "url": "https://newsseoul.co.kr/news/view/1065589218476854"
+  "url": "https://newsseoul.co.kr/news/view/1065589218476854",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "d055aa39dc",
@@ -5949,7 +7608,14 @@
    "생산현황 통보",
    "보존기간"
   ],
-  "url": "https://github.com/changgi/archive-bm-tools"
+  "url": "https://github.com/changgi/archive-bm-tools",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "Claude"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "07a1bd6dac",
@@ -5973,7 +7639,15 @@
    "판독·번역",
    "패러데이터"
   ],
-  "url": "https://github.com/changgi/archive-tools"
+  "url": "https://github.com/changgi/archive-tools",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Claude"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "06efde5695",
@@ -5996,7 +7670,12 @@
    "영국 국립기록원",
    "인터랙티브 지도"
   ],
-  "url": "https://www.southampton.ac.uk/news/2026/10/ai-reads-centuriesold-handwriting-to-reveal-britains-vast-historic-shipping-trade.page"
+  "url": "https://www.southampton.ac.uk/news/2026/10/ai-reads-centuriesold-handwriting-to-reveal-britains-vast-historic-shipping-trade.page",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "df1c66b64a",
@@ -6019,7 +7698,13 @@
    "정보공개",
    "사전공개"
   ],
-  "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/"
+  "url": "https://www.nextgov.com/artificial-intelligence/2026/11/hhs-tests-ai-foia-processing-launches-radical-transparency-website/417465/",
+  "aiTypes": [
+   "분류·기계학습",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "45e63e9efc",
@@ -6043,7 +7728,17 @@
    "사진 아카이브",
    "고고학"
   ],
-  "url": "https://github.com/arubrno/atrium-photo-classification"
+  "url": "https://github.com/arubrno/atrium-photo-classification",
+  "aiTypes": [
+   "이미지·영상 분석",
+   "임베딩·의미 검색",
+   "분류·기계학습"
+  ],
+  "models": [
+   "CLIP",
+   "open_clip PE-Core-L-14-336"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "bd481fd9f0",
@@ -6067,7 +7762,16 @@
    "WhisperX",
    "적체 해소"
   ],
-  "url": "https://www.dpconline.org/blog/ai-powered-metadata-workflows-at-icaew-craig-mccarthy"
+  "url": "https://www.dpconline.org/blog/ai-powered-metadata-workflows-at-icaew-craig-mccarthy",
+  "aiTypes": [
+   "생성형 LLM",
+   "음성 인식"
+  ],
+  "models": [
+   "OpenAI GPT",
+   "WhisperX"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "36fdff87a5",
@@ -6090,7 +7794,10 @@
    "NARA 카탈로그",
    "기여 표시"
   ],
-  "url": "https://www.archives.gov/research/catalog/lcdrg/elements/attribution-ai"
+  "url": "https://www.archives.gov/research/catalog/lcdrg/elements/attribution-ai",
+  "aiTypes": [],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "c7a28a2d05",
@@ -6113,7 +7820,16 @@
    "AI 생성 메타데이터",
    "디지털 컬렉션"
   ],
-  "url": "https://digitalcollections.american.edu/use-of-ai-generated-descriptive-metadata"
+  "url": "https://digitalcollections.american.edu/use-of-ai-generated-descriptive-metadata",
+  "aiTypes": [
+   "생성형 LLM",
+   "이미지·영상 분석",
+   "음성 인식"
+  ],
+  "models": [
+   "JSTOR Seeklight"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "02390d9c54",
@@ -6136,7 +7852,17 @@
    "구술사",
    "오픈소스"
   ],
-  "url": "https://github.com/Scholarly-Projects/ohmsi-kit"
+  "url": "https://github.com/Scholarly-Projects/ohmsi-kit",
+  "aiTypes": [
+   "음성 인식"
+  ],
+  "models": [
+   "Whisper",
+   "SpeechBrain",
+   "Whisper medium.en",
+   "Whisper large-v2"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "83050bfcf4",
@@ -6160,7 +7886,14 @@
    "노예제 기록",
    "특수 컬렉션"
   ],
-  "url": "https://www.transkribus.org/blog/sustainable-efficiency-how-the-university-of-georgia-transcribed-20000-pages-in-two-months"
+  "url": "https://www.transkribus.org/blog/sustainable-efficiency-how-the-university-of-georgia-transcribed-20000-pages-in-two-months",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "b72b87d44d",
@@ -6184,7 +7917,14 @@
    "Kurrent",
    "족보"
   ],
-  "url": "https://www.transkribus.org/blog/strategic-ai-integration-archion-transkribus-api"
+  "url": "https://www.transkribus.org/blog/strategic-ai-integration-archion-transkribus-api",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "56ad4f951e",
@@ -6207,7 +7947,16 @@
    "패러데이터",
    "산업 문서"
   ],
-  "url": "https://arxiv.org/abs/2609.11261"
+  "url": "https://arxiv.org/abs/2609.11261",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "Claude",
+   "BGE-M3"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "6a0d488444",
@@ -6232,7 +7981,12 @@
    "재팬서치",
    "인용 검증"
   ],
-  "url": "https://github.com/itarunnn/jp-lit-mcp"
+  "url": "https://github.com/itarunnn/jp-lit-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "972260957d",
@@ -6255,7 +8009,13 @@
    "사람 검토",
    "광둥"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100238/202604/ab781a41c02c43eb808a0b002ffdb99c.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100238/202604/ab781a41c02c43eb808a0b002ffdb99c.shtml",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "74b1a59549",
@@ -6278,7 +8038,12 @@
    "사람 검토",
    "베이징"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100163/202602/cb7a7ecae90649038df4fcc8def6919d.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100163/202602/cb7a7ecae90649038df4fcc8def6919d.shtml",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "87debeb798",
@@ -6301,7 +8066,12 @@
    "국산 AI",
    "광저우"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100238/202511/0c596f60a3d840ffb12507e14891f93e.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100238/202511/0c596f60a3d840ffb12507e14891f93e.shtml",
+  "aiTypes": [
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "9bea92d3ff",
@@ -6324,7 +8094,12 @@
    "국산화",
    "저우산"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100203/202505/ff608cfdd3784cffa9633b3eebdd0052.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100203/202505/ff608cfdd3784cffa9633b3eebdd0052.shtml",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "8751671cf0",
@@ -6347,7 +8122,16 @@
    "공개심사",
    "사람 검토"
   ],
-  "url": "https://www.saac.gov.cn/daj/c100203/202504/8c4d69c28c96451386fa3d950c57bb17.shtml"
+  "url": "https://www.saac.gov.cn/daj/c100203/202504/8c4d69c28c96451386fa3d950c57bb17.shtml",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "DeepSeek"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "d5fb25f09d",
@@ -6370,7 +8154,12 @@
    "문서철 요약",
    "온프레미스"
   ],
-  "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/09/ki-zieht-in-den-elektronischen-akt-ein.html"
+  "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/09/ki-zieht-in-den-elektronischen-akt-ein.html",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "4839c5c430",
@@ -6395,7 +8184,12 @@
    "FranceArchives",
    "Teklia"
   ],
-  "url": "https://www.rfgenealogie.com/infos/socface-291-millions-d-ancetres-a-portee-de-clic"
+  "url": "https://www.rfgenealogie.com/infos/socface-291-millions-d-ancetres-a-portee-de-clic",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "216d2e81e3",
@@ -6420,7 +8214,14 @@
    "온프레미스",
    "지자체"
   ],
-  "url": "https://voix.jp/biz/news-analysis/179162/"
+  "url": "https://voix.jp/biz/news-analysis/179162/",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [
+   "Sovereign GaiXer"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "752b7c17f4",
@@ -6443,7 +8244,14 @@
    "HTR",
    "자동화"
   ],
-  "url": "https://github.com/lazyants/transkribus-mcp-server"
+  "url": "https://github.com/lazyants/transkribus-mcp-server",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "fb1a83ade2",
@@ -6467,7 +8275,12 @@
    "의회기록",
    "NDL"
   ],
-  "url": "https://github.com/cyanheads/japan-parliament-mcp-server"
+  "url": "https://github.com/cyanheads/japan-parliament-mcp-server",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  },
  {
   "id": "9a2dd32025",
@@ -6492,7 +8305,15 @@
    "개인정보",
    "손글씨"
   ],
-  "url": "https://thetyee.ca/News/2026/04/03/BC-Government-AI-Redact-Personal-Information/"
+  "url": "https://thetyee.ca/News/2026/04/03/BC-Government-AI-Redact-Personal-Information/",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [
+   "Azure AI"
+  ],
+  "modelDisclosure": "명시"
  },
  {
   "id": "2e70670478",
@@ -6517,7 +8338,13 @@
    "공공도서관",
    "OpenAI"
   ],
-  "url": "https://www.npr.org/2025/08/11/nx-s1-5471614/boston-public-library-harvard-ai"
+  "url": "https://www.npr.org/2025/08/11/nx-s1-5471614/boston-public-library-harvard-ai",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "75561898d9",
@@ -6540,7 +8367,12 @@
    "크라우드소싱",
    "인물 식별"
   ],
-  "url": "https://www.civilwarphotosleuth.com/"
+  "url": "https://www.civilwarphotosleuth.com/",
+  "aiTypes": [
+   "이미지·영상 분석"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "b1ecf3b640",
@@ -6564,7 +8396,12 @@
    "Libris",
    "도서관"
   ],
-  "url": "https://www.uu.se/bibliotek/nyheter/arkiv/2026-04-22-handskriven-katalog-blir-digital---350-000-nya-bestandsuppgifter-i-libris"
+  "url": "https://www.uu.se/bibliotek/nyheter/arkiv/2026-04-22-handskriven-katalog-blir-digital---350-000-nya-bestandsuppgifter-i-libris",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  },
  {
   "id": "615ae69096",
@@ -6588,6 +8425,11 @@
    "사서 제작 도구",
    "생성형 AI"
   ],
-  "url": "https://www.library.ca.gov/about/press-releases/ai-tool-presentation/"
+  "url": "https://www.library.ca.gov/about/press-releases/ai-tool-presentation/",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
  }
 ]

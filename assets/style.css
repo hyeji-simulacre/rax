@@ -1186,3 +1186,34 @@ body::before, body::after { max-width: 100%; }
   .prompts .prompt.more { display: inline-flex; background: none; box-shadow: none; border: 1px dashed rgba(15, 17, 21, .2); color: var(--ink-3); }
   .prompts.open .prompt.more { display: none; }
 }
+
+/* AI 모델 통계 */
+.ai-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.ai-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px 22px 18px; }
+.ai-card h3 { margin: 0; font: 700 17px var(--ko); letter-spacing: -.02em; }
+.ai-card .sub { margin: 4px 0 16px; font: 400 13px/1.5 var(--ko); color: var(--ink-3); word-break: keep-all; }
+.ai-card .foot { margin: 14px 0 0; font: 400 12px/1.5 var(--ko); color: var(--ink-3); word-break: keep-all; }
+.ai-bars, .ai-share { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.ai-bars button { display: grid; grid-template-columns: 112px minmax(0, 1fr) 30px; align-items: center; gap: 10px; width: 100%; padding: 5px 6px; margin: 0 -6px; border: 0; border-radius: 8px; background: none; font: 500 13px var(--ko); color: var(--ink); text-align: left; cursor: pointer; box-sizing: content-box; }
+.ai-bars button:hover { background: rgba(15, 17, 21, .04); }
+.ai-bars button:hover .track i { background: var(--red); }
+.ai-bars .k, .ai-share .k { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ai-bars .track { height: 8px; }
+.ai-bars .track i { display: block; height: 100%; min-width: 4px; background: #0f1115; border-radius: 0 4px 4px 0; transition: background .15s; }
+.ai-bars .v, .ai-share .v { font: 600 13px var(--en); text-align: right; font-variant-numeric: tabular-nums; }
+.ai-share li { display: grid; grid-template-columns: 84px minmax(0, 1fr) 74px; align-items: center; gap: 10px; padding: 5px 0; font: 500 13px var(--ko); }
+.ai-share .stack { display: flex; gap: 2px; height: 10px; }
+.ai-share .stack i { display: block; height: 100%; }
+.ai-share .stack i.a { background: #0f1115; border-radius: 4px 0 0 4px; }
+.ai-share .stack i.b { background: #d5d8dd; border-radius: 0 4px 4px 0; }
+.ai-share .v small { font-weight: 400; color: var(--ink-3); }
+.ai-card .legend { display: flex; gap: 14px; margin: -6px 0 10px; font: 500 12px var(--ko); color: var(--ink-2); }
+.ai-card .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
+.ai-card .legend i.a { background: #0f1115; } .ai-card .legend i.b { background: #d5d8dd; }
+.card .mdl { margin: 8px 0 0; font: 500 12px var(--en); color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ai-meta { display: contents; }
+.pill.ai { background: #eef0fb; color: #3b4cc0; }
+.pill.mdl { background: #0f1115; color: #fff; }
+.pill.nd { background: none; border: 1px dashed rgba(15, 17, 21, .2); color: var(--ink-3); }
+@media (max-width: 960px) { .ai-stats { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .ai-bars button { grid-template-columns: 100px minmax(0, 1fr) 28px; } }

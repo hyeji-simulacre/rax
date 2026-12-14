@@ -12,6 +12,9 @@ ENUMS = {
     "category": {"분류·평가", "공개·비식별", "정보공개", "OCR·고문서", "메타데이터·기술·패러데이터",
                  "검색·챗봇", "음성·영상", "보존·관리 자동화", "정책·가이드"},
 }
+AI_TYPES = {"생성형 LLM", "OCR·손글씨 인식", "음성 인식", "이미지·영상 분석", "임베딩·의미 검색", "분류·기계학습",
+            "기계번역", "AI 연결·기반 데이터", "기타"}
+DISCLOSURE = {"명시", "밝히지 않음", "확인 못 함", "해당 없음"}
 REQUIRED = ["id", "title", "org", "region", "country", "orgType", "format", "category", "summary", "url"]
 
 ORG_TYPES = ENUMS["orgType"]
@@ -75,6 +78,20 @@ for i, c in enumerate(cases):
         errors.append(f"{where}: 중복 url")
     ids.add(c.get("id"))
     urls.add(c.get("url"))
+    # AI 종류·모델 (원문에 명시된 모델만)
+    if "aiTypes" in c:
+        if not isinstance(c["aiTypes"], list) or any(t not in AI_TYPES for t in c["aiTypes"]):
+            errors.append(f"{where}: aiTypes 허용되지 않은 값 {c.get('aiTypes')}")
+    if "models" in c and (not isinstance(c["models"], list) or not all(isinstance(m, str) and m.strip() for m in c["models"])):
+        errors.append(f"{where}: models는 문자열 배열이어야 함")
+    if "modelDisclosure" in c:
+        d = c["modelDisclosure"]
+        if d not in DISCLOSURE:
+            errors.append(f"{where}: modelDisclosure='{d}' 허용되지 않은 값")
+        elif (d == "명시") != bool(c.get("models")):
+            errors.append(f"{where}: models가 있으면 '명시', 없으면 다른 값이어야 함")
+    else:
+        warnings.append(f"{where}: aiTypes·models·modelDisclosure 없음")
     oids = c.get("orgIds")
     if not isinstance(oids, list) or not oids:
         errors.append(f"{where}: 'orgIds' 누락(1개 이상 필요)")
