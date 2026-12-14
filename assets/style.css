@@ -1217,3 +1217,10 @@ body::before, body::after { max-width: 100%; }
 .pill.nd { background: none; border: 1px dashed rgba(15, 17, 21, .2); color: var(--ink-3); }
 @media (max-width: 960px) { .ai-stats { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 640px) { .ai-bars button { grid-template-columns: 100px minmax(0, 1fr) 28px; } }
+
+/* 방문자 수 */
+.visits { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 14px; padding: 5px 12px 5px 10px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,.6); font: 500 12.5px var(--ko); color: var(--ink-2); }
+.visits[hidden] { display: none; }
+.visits b { font-weight: 700; color: #0f1115; font-variant-numeric: tabular-nums; }
+.visits span { opacity: .45; margin: 0 2px; }
+.visits i { width: 7px; height: 7px; border-radius: 50%; background: #2fbf71; box-shadow: 0 0 0 3px rgba(47,191,113,.18); }

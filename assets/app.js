@@ -4,6 +4,27 @@
   const SUBMIT_ENDPOINT = "https://script.google.com/macros/s/AKfycbxX87E9EWyTEdpv6V-K8oH5MqfjljS5fP9HmDvJAiGsq0aijcNDjbk-xUhej3NH5-_JYw/exec";
   const ISSUE_URL = "https://github.com/hyeji-simulacre/rax/issues/new?template=case.yml";
 
+  // 방문자 수: 가입이 필요 없는 무료 카운터(Abacus)를 쓴다.
+  // 같은 브라우저는 하루에 한 번만 센다(한국 시간 기준). 실패하면 숫자를 숨긴다.
+  const VISIT_API = "https://abacus.jasoncameron.dev", VISIT_NS = "hyeji-simulacre-rax";
+  async function loadVisits() {
+    const box = document.getElementById("visits"); if (!box) return;
+    const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    let seen = false; try { seen = localStorage.getItem("rax-visit") === day; } catch (e) {}
+    const op = seen ? "get" : "hit";
+    try {
+      const get = k => fetch(`${VISIT_API}/${op}/${VISIT_NS}/${k}`).then(r => r.ok ? r.json() : (op === "get" ? { value: 0 } : Promise.reject()));
+      const [t, a] = await Promise.all([get("day-" + day), get("total-visitors")]);
+      if (typeof a.value !== "number") return;
+      if (!seen) { try { localStorage.setItem("rax-visit", day); } catch (e) {} }
+      const f = n => Number(n || 0).toLocaleString("ko-KR");
+      document.getElementById("visitToday").textContent = f(t.value);
+      document.getElementById("visitTotal").textContent = f(a.value);
+      box.hidden = false;
+    } catch (e) {}
+  }
+  loadVisits();
+
   // 카테고리: 색상 두 개(그라데이션)와 라인 아이콘
   const CATS = [
     { key: "분류·평가", en: "Classification & Appraisal", c: ["#5c1716", "#7e201f"],
