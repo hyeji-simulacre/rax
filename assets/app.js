@@ -917,6 +917,13 @@
     window.addEventListener("popstate", () => {
       route();
     });
+    // 모바일 메뉴의 링크를 누르면 메뉴를 먼저 닫는다.
+    // 아래 이동 처리기가 이벤트 전파를 멈추므로, 그보다 먼저(캡처 단계) 등록해야 한다.
+    document.addEventListener("click", e => {
+      if (!e.target.closest("#siteNav a")) return;
+      const h = $(".site-head"), mb = $("#menuBtn");
+      h.classList.remove("menu-open"); mb.setAttribute("aria-expanded", "false"); mb.setAttribute("aria-label", "메뉴 열기");
+    }, true);
     // 서브페이지에서 머리말·꼬리말의 #링크를 누르면 처음 화면으로 돌아가 그 위치로 간다
     document.addEventListener("click", e => {
       const a = e.target.closest('a[href^="#"], a.logo'); if (!a || !inView) return;
