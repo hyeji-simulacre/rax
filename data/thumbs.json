@@ -2,7 +2,7 @@
  "00910d5e94": "thumbs/00910d5e94.jpg",
  "00cf29b536": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "0127e3dca3": "thumbs/0127e3dca3.jpg",
@@ -26,14 +26,14 @@
  "0f7358e855": "thumbs/0f7358e855.jpg",
  "10709e7875": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "1303019f6d": "thumbs/1303019f6d.jpg",
  "1313b6f49c": "thumbs/1313b6f49c.jpg",
  "1602843b78": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "1666f62567": "thumbs/1666f62567.jpg",
@@ -42,8 +42,8 @@
  "1a68a89044": "thumbs/1a68a89044.jpg",
  "1ab8ced277": {
   "fail": true,
-  "date": "2026-11-15",
-  "reason": "not html: application/xml;charset=UTF-8"
+  "date": "2026-12-15",
+  "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.data.go.kr/biz/dcat/metadata/15153233.do\","
  },
  "1abed2a4c2": "thumbs/1abed2a4c2.jpg",
  "1c889fac41": "thumbs/1c889fac41.jpg",
@@ -53,16 +53,12 @@
  "21f6d74b2b": "thumbs/21f6d74b2b.jpg",
  "23cabb331f": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "267d2bf9b3": "thumbs/267d2bf9b3.jpg",
  "269134bd07": "thumbs/269134bd07.jpg",
- "26abf03846": {
-  "fail": true,
-  "date": "2026-11-15",
-  "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://kosim.accesson.kr/v.34/4/321/910\", waiting unt"
- },
+ "26abf03846": "thumbs/26abf03846.jpg",
  "278b90712e": "thumbs/278b90712e.jpg",
  "289044de88": "thumbs/289044de88.jpg",
  "28b74b06e0": "thumbs/28b74b06e0.jpg",
@@ -115,7 +111,7 @@
  "4a6f3907c9": "thumbs/4a6f3907c9.jpg",
  "4aebc165e4": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "4b47a2734a": "thumbs/4b47a2734a.jpg",
@@ -126,7 +122,7 @@
  "4d0773a9cb": "thumbs/4d0773a9cb.jpg",
  "4d13ec4b44": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "4fd594cc14": "thumbs/4fd594cc14.jpg",
@@ -137,8 +133,8 @@
  "529c7920fb": "thumbs/529c7920fb.jpg",
  "531ffd7ada": {
   "fail": true,
-  "date": "2026-11-15",
-  "reason": "status 429"
+  "date": "2026-12-15",
+  "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"http://web.archive.org/web/20250519024424/https://gall"
  },
  "547dfb87ec": "thumbs/547dfb87ec.jpg",
  "54c309c4c0": "thumbs/54c309c4c0.jpg",
@@ -169,7 +165,7 @@
  "65ade1623d": "thumbs/65ade1623d.jpg",
  "666d10e30c": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "67ce3c26ab": "thumbs/67ce3c26ab.jpg",
@@ -178,27 +174,23 @@
  "6992716891": "thumbs/6992716891.jpg",
  "69b578550f": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "69dcedf912": "thumbs/69dcedf912.jpg",
  "6a0d488444": "thumbs/6a0d488444.jpg",
- "6bf0715750": {
-  "fail": true,
-  "date": "2026-11-15",
-  "reason": "status 403"
- },
+ "6bf0715750": "thumbs/6bf0715750.jpg",
  "6ca8b45f0b": "thumbs/6ca8b45f0b.jpg",
  "6cd8b2bfa7": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://archiveshub.ac.uk/labs/machinelearning.html\", "
  },
  "6f2e824689": "thumbs/6f2e824689.jpg",
  "706ac6d40e": {
   "fail": true,
-  "date": "2026-11-15",
-  "reason": "status 404"
+  "date": "2026-12-15",
+  "reason": "status 500"
  },
  "70b2223c36": "thumbs/70b2223c36.jpg",
  "7149447b38": "thumbs/7149447b38.jpg",
@@ -208,8 +200,8 @@
  "74b1a59549": "thumbs/74b1a59549.jpg",
  "74f6b9076f": {
   "fail": true,
-  "date": "2026-11-15",
-  "reason": "status 404"
+  "date": "2026-12-15",
+  "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://uu.se/en/department/alm/research/research-proj"
  },
  "752b7c17f4": "thumbs/752b7c17f4.jpg",
  "7545dc787e": "thumbs/7545dc787e.jpg",
@@ -224,7 +216,7 @@
  "83074f8390": "thumbs/83074f8390.jpg",
  "8335ab0e9d": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "83414178da": "thumbs/83414178da.jpg",
@@ -240,7 +232,7 @@
  "8b62fc5c88": "thumbs/8b62fc5c88.jpg",
  "8c57cdc585": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "page.goto: net::ERR_ABORTED at https://arxiv.org/pdf/2105.01117\nCall log:\n  - navigating to \"https://arxiv.org/pdf/2105."
  },
  "8d6bfd1c3f": "thumbs/8d6bfd1c3f.jpg",
@@ -269,7 +261,7 @@
  "9f76ba3619": "thumbs/9f76ba3619.jpg",
  "9ffd304f1f": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "a0a3282437": "thumbs/a0a3282437.jpg",
@@ -294,7 +286,7 @@
  "b347964ef6": "thumbs/b347964ef6.jpg",
  "b416958508": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "page.goto: net::ERR_ABORTED at https://www.arxiv.org/pdf/2501.11951\nCall log:\n  - navigating to \"https://www.arxiv.org/p"
  },
  "b469d6877e": "thumbs/b469d6877e.jpg",
@@ -317,7 +309,7 @@
  "bd90165c13": "thumbs/bd90165c13.jpg",
  "c0d8da3023": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://naa.gov.au/about-us/who-we-are/accountability-and-reporting/artifici"
  },
  "c0daab66dd": "thumbs/c0daab66dd.jpg",
@@ -343,7 +335,7 @@
  "d1e4e41fa2": "thumbs/d1e4e41fa2.jpg",
  "d207e17e7c": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "status 403"
  },
  "d223ea4d54": "thumbs/d223ea4d54.jpg",
@@ -354,11 +346,7 @@
  "d5fb25f09d": "thumbs/d5fb25f09d.jpg",
  "d8a32035a4": "thumbs/d8a32035a4.jpg",
  "da70393a9b": "thumbs/da70393a9b.jpg",
- "da73eb2988": {
-  "fail": true,
-  "date": "2026-11-15",
-  "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://accesson.kr/jksarm/v.19/4/221/1465\", waiting u"
- },
+ "da73eb2988": "thumbs/da73eb2988.jpg",
  "da799be993": "thumbs/da799be993.jpg",
  "dad418ad5b": "thumbs/dad418ad5b.jpg",
  "daf63afdbc": "thumbs/daf63afdbc.jpg",
@@ -399,7 +387,7 @@
  "fb771af6b9": "thumbs/fb771af6b9.jpg",
  "fbdbc3fb29": {
   "fail": true,
-  "date": "2026-11-15",
+  "date": "2026-12-15",
   "reason": "page.goto: Timeout 25000ms exceeded.\nCall log:\n  - navigating to \"https://www.shda.gov.cn/dayw/ywjs/202602/t20260224_764"
  },
  "fc08b628e9": "thumbs/fc08b628e9.jpg",
