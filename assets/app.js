@@ -11,14 +11,19 @@
     const box = document.getElementById("visits"); if (!box) return;
     const day = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
     let seen = false; try { seen = localStorage.getItem("rax-visit") === day; } catch (e) {}
-    const op = seen ? "get" : "hit";
+    const call = (op, k) => fetch(`${VISIT_API}/${op}/${VISIT_NS}/${k}`).then(r => r.ok ? r.json() : (op === "get" ? { value: 0 } : Promise.reject()));
     try {
-      const get = k => fetch(`${VISIT_API}/${op}/${VISIT_NS}/${k}`).then(r => r.ok ? r.json() : (op === "get" ? { value: 0 } : Promise.reject()));
-      const [t, a] = await Promise.all([get("day-" + day), get("total-visitors")]);
+      // 전체를 먼저 세고, 성공했을 때만 오늘을 센다. 둘 중 하나만 늘어나 '오늘'이 '전체'보다 커지는 일을 막는다.
+      let a, t;
+      if (seen) [a, t] = await Promise.all([call("get", "total-visitors"), call("get", "day-" + day)]);
+      else {
+        a = await call("hit", "total-visitors");
+        try { localStorage.setItem("rax-visit", day); } catch (e) {}
+        t = await call("hit", "day-" + day).catch(() => call("get", "day-" + day));
+      }
       if (typeof a.value !== "number") return;
-      if (!seen) { try { localStorage.setItem("rax-visit", day); } catch (e) {} }
       const f = n => Number(n || 0).toLocaleString("ko-KR");
-      document.getElementById("visitToday").textContent = f(t.value);
+      document.getElementById("visitToday").textContent = f(Math.min(t.value || 0, a.value));
       document.getElementById("visitTotal").textContent = f(a.value);
       box.hidden = false;
     } catch (e) {}
