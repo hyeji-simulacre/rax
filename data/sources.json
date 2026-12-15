@@ -1,0 +1,2286 @@
+[
+ {
+  "id": "8d7bbc92c1",
+  "name": "National Archives Catalog API",
+  "org": "U.S. National Archives and Records Administration",
+  "orgIds": [
+   "nara-us"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.archives.gov/research/catalog/help/api",
+  "serviceUrl": "https://catalog.archives.gov/",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "NARA 이용약관 동의, 앱에 비보증 고지 문구 표시 의무, 키당 월 1만 건 기본 한도",
+  "summary": "NARA 카탈로그의 기록 기술, 전거 레코드, 디지털 객체 메타데이터, OCR 추출 텍스트, 이용자 태그·전사를 JSON으로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "8d7bbc92c1"
+  ],
+  "notes": "API로 전체 데이터를 긁어 가는 행위는 금지되어 있고 전량은 AWS Registry of Open Data의 NARA 카탈로그 데이터셋을 쓰라고 안내해요. 12개월 미사용 키는 비활성화돼요."
+ },
+ {
+  "id": "8a8a813e3c",
+  "name": "DPLA API",
+  "org": "Digital Public Library of America",
+  "orgIds": [
+   "dpla"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://pro.dp.la/developers/api-codex",
+  "serviceUrl": "https://dp.la/",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "미국 도서관·기록관·박물관 소장 자료의 통합 메타데이터를 조회하는 API예요.",
+  "status": "미확인",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "8a8a813e3c"
+  ],
+  "notes": "공식 페이지가 자동 확인에서 열리지 않아 운영 상태를 확인하지 못했어요. GitHub README(dpla/api)는 API Codex로 안내만 하고 키·형식 정보가 없어요."
+ },
+ {
+  "id": "899465d29c",
+  "name": "loc.gov JSON/YAML API",
+  "org": "Library of Congress",
+  "orgIds": [
+   "library-of-congress"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.loc.gov/apis/json-and-yaml/",
+  "serviceUrl": "https://www.loc.gov/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON",
+   "YAML"
+  ],
+  "terms": "",
+  "summary": "loc.gov의 디지털 소장 자료 항목, 컬렉션, 이미지, 메타데이터를 JSON 또는 YAML로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "93132d19c2"
+  ],
+  "notes": "요청 속도 제한이 있고 검색 결과는 10만 번째 항목 이후로 페이지를 넘길 수 없어요. 도서관 목록(카탈로그) 레코드는 포함되지 않아요."
+ },
+ {
+  "id": "69b578550f",
+  "name": "Smithsonian Open Access API",
+  "org": "Smithsonian Institution",
+  "orgIds": [
+   "smithsonian"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관",
+   "문화유산"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://www.si.edu/openaccess/devtools",
+  "serviceUrl": "https://collections.si.edu/",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "",
+  "summary": "스미스소니언 소장품 메타데이터를 API로 조회하고, 1,100만 건 넘는 메타데이터를 줄 단위 JSON 파일로 내려받을 수 있어요.",
+  "status": "미확인",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "69b578550f"
+  ],
+  "notes": "공식 페이지가 자동 확인에서 열리지 않아 운영 상태를 확인하지 못했어요. 키 요건은 edan.si.edu/openaccess/apidocs, 대량 파일은 GitHub README(Smithsonian/OpenAccess)에서 확인했어요."
+ },
+ {
+  "id": "813b05ff8a",
+  "name": "Discovery API",
+  "org": "The National Archives (UK)",
+  "orgIds": [
+   "tna-uk"
+  ],
+  "country": "영국",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.nationalarchives.gov.uk/help/discovery-for-developers-about-the-application-programming-interface-api/",
+  "serviceUrl": "https://discovery.nationalarchives.gov.uk/",
+  "auth": "승인 필요",
+  "dataFormat": [
+   "XML",
+   "JSON"
+  ],
+  "terms": "대부분 Open Government Licence, 제3자 저작물·기록 이미지는 별도, 하루 3,000건·초당 1건 권장, 반환 내용 캐시·저장 금지",
+  "summary": "Discovery 카탈로그의 기록 기술(3,700만 건 이상, 2,500여 기관 포함)을 검색해 XML이나 JSON으로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "0d2fcc3957"
+  ],
+  "notes": "문서 주소는 terms-and-conditions 경로로 리디렉션돼요."
+ },
+ {
+  "id": "69dcedf912",
+  "name": "Find Case Law API",
+  "org": "The National Archives (UK)",
+  "orgIds": [
+   "tna-uk"
+  ],
+  "country": "영국",
+  "region": "해외",
+  "domain": [
+   "법·의회",
+   "기록·아카이브"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://caselaw.nationalarchives.gov.uk/the-find-case-law-api",
+  "serviceUrl": "https://caselaw.nationalarchives.gov.uk/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "Open Justice Licence(상업 이용 가능), 계산적 분석은 별도 신청 필요, IP당 5분 1,000건",
+  "summary": "영국 법원 판결과 심판소 결정을 Atom 피드와 문서별 XML(LegalDocML/Akoma Ntoso)로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "69dcedf912"
+  ],
+  "notes": "Open Justice Licence는 대량 검색·추출 같은 계산적 분석을 허용하지 않아 따로 신청해야 해요."
+ },
+ {
+  "id": "c67dd53f29",
+  "name": "Europeana APIs",
+  "org": "Europeana Foundation",
+  "orgIds": [
+   "europeana"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "문화유산",
+   "도서관",
+   "박물관·미술관",
+   "기록·아카이브"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://apis.europeana.eu",
+  "serviceUrl": "https://www.europeana.eu/",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "유럽 문화유산 기관의 디지털 자료를 Search, Record, IIIF API로 조회하고 SPARQL, OAI-PMH, 데이터셋 내려받기로 대량 수집할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "c67dd53f29"
+  ],
+  "notes": "키는 무료 Europeana 계정이 있어야 받아요."
+ },
+ {
+  "id": "1904ca4291",
+  "name": "Trove API v3",
+  "org": "National Library of Australia",
+  "orgIds": [
+   "nla"
+  ],
+  "country": "호주",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://trove.nla.gov.au/about/create-something/using-api",
+  "serviceUrl": "https://trove.nla.gov.au/",
+  "auth": "승인 필요",
+  "dataFormat": [
+   "XML",
+   "JSON"
+  ],
+  "terms": "Trove API Terms of Use 동의, 상업·전문 수집·AI 용도는 상위 심사와 면제 필요",
+  "summary": "Trove의 도서, 신문, 이미지 등 검색 결과와 레코드를 기본 XML, 선택 시 JSON으로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "1904ca4291"
+  ],
+  "notes": "Trove 계정으로 키를 신청하면 용도별 4단계로 심사해요. 현재 신청이 몰려 처리 지연과 접근 방식 재검토가 예고되어 있고, 2026년 12월 24일부터 2027년 1월 3일까지는 신청을 받지 않아요. v2는 2024년 9월 종료됐어요."
+ },
+ {
+  "id": "6bf0715750",
+  "name": "DigitalNZ API",
+  "org": "DigitalNZ (National Library of New Zealand)",
+  "orgIds": [
+   "natlib-nz"
+  ],
+  "country": "뉴질랜드",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://digitalnz.org/developers",
+  "serviceUrl": "https://digitalnz.org/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "Developer API Terms of Use(출처별 공개 라이선스, 비상업·상업 메타데이터 조건 구분)",
+  "summary": "뉴질랜드 관련 디지털 자료의 집계 메타데이터(제목, 설명, 날짜, 제작자, 권리 정보, 썸네일 주소 등)를 검색할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "6bf0715750"
+  ],
+  "notes": "키 없는 요청은 전체 공용 속도 제한을 받아서 자주 쓰면 계정 키를 받는 편이 좋아요."
+ },
+ {
+  "id": "9d5a5938d0",
+  "name": "BnF API et jeux de données",
+  "org": "Bibliothèque nationale de France (BnF)",
+  "orgIds": [
+   "bnf"
+  ],
+  "country": "프랑스",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "문화유산",
+   "웹 아카이브"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://api.bnf.fr/fr",
+  "serviceUrl": "https://catalogue.bnf.fr/",
+  "auth": "미확인",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "Gallica API는 IP당 분당 150건 공통 상한과 서비스별 쿼터 적용",
+  "summary": "Gallica, BnF 일반 목록, data.bnf.fr, BnF Archives et Manuscrits(EAD) 등의 API와 원본·가공 데이터셋을 한곳에서 안내해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "9d5a5938d0"
+  ],
+  "notes": "Gallica API 접근점이 openapi.bnf.fr로 바뀌어 기존 앱은 주소 수정이 필요해요. 2026년 6월 목록 시스템 교체로 몇 달간 데이터 영향이 있다고 해요."
+ },
+ {
+  "id": "5a8cfd1f09",
+  "name": "ジャパンサーチ 開発者向けAPI(SPARQL・簡易Web API)",
+  "org": "ジャパンサーチ (Japan Search, 国立国会図書館 운영)",
+  "orgIds": [
+   "ndl"
+  ],
+  "country": "일본",
+  "region": "해외",
+  "domain": [
+   "문화유산",
+   "도서관",
+   "박물관·미술관",
+   "기록·아카이브"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://jpsearch.go.jp/static/developer/",
+  "serviceUrl": "https://jpsearch.go.jp/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON",
+   "JSON-LD",
+   "RDF",
+   "Turtle",
+   "XML"
+  ],
+  "terms": "",
+  "summary": "일본 여러 기관 데이터베이스의 메타데이터를 간이 Web API(JSON)와 SPARQL 엔드포인트(RDF)로 검색·조회할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "5a8cfd1f09"
+  ],
+  "notes": "요청 수 제한이 있지만 구체적 상한은 공개하지 않아요. RDF 변환은 연계 310개 DB 중 240개 DB분(약 2,980만 건)만 대상이에요."
+ },
+ {
+  "id": "634d9e98fb",
+  "name": "End of Term Web Archive Datasets",
+  "org": "End of Term Web Archive(인터넷 아카이브, UNT 등 협력)",
+  "orgIds": [
+   "end-of-term-web-archive"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "웹 아카이브"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://eotarchive.org/data/",
+  "serviceUrl": "https://eotarchive.org/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "WARC",
+   "ARC"
+  ],
+  "terms": "사용·접근·내려받기 제한 없음(CC0), 인용 요청",
+  "summary": "2004년부터 2024년까지 미국 정권 교체기 연방정부 웹사이트 수집분을 WARC 파일로 받을 수 있어요(EOT-2024만 약 2.29PB).",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "데이터 페이지에는 접근 방법이 없고 AWS Registry(eot-web-archive)에 S3 버킷 eotarchive(us-east-1)로 올라 있어요. AWS 이관 작업이 아직 진행 중이라고 해요. 수집분 열람은 archive.org EndofTermWebCrawls 컬렉션에서도 돼요."
+ },
+ {
+  "id": "f2a66b4634",
+  "name": "Archival Descriptions from the National Archives Catalog",
+  "org": "미국 국립문서기록관리청(NARA)",
+  "orgIds": [
+   "nara-us"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://catalog.data.gov/dataset/archival-descriptions-from-the-national-archives-catalog",
+  "serviceUrl": "https://catalog.archives.gov/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "accessLevel public",
+  "summary": "NARA 영구 보존 기록의 기록 기술을 22개 zip 파일(각각 XML 수천 개)로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "파일은 2016년 2월 14일까지의 기술만 담고 그 뒤로 갱신되지 않았어요. 최신 전량은 NARA가 안내하는 AWS Registry of Open Data의 카탈로그 데이터셋을 써야 해요. 실제 파일은 archives.gov/open/dataset-arc.html에 있어요."
+ },
+ {
+  "id": "9c3539934d",
+  "name": "나라기록물 검색서비스 OpenAPI",
+  "org": "행정안전부 국가기록원",
+  "orgIds": [
+   "national-archives-of-korea"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.archives.go.kr/next/newsearch/openAPI01.do",
+  "serviceUrl": "https://www.archives.go.kr/next/main.do",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "공공누리 제1유형(출처표시), 무료 (공공데이터포털 표기)",
+  "summary": "국가기록원이 관리하는 기록물의 철·건 단위 메타데이터(제목, 생산기관, 생산년도, 공개구분, 원문 온라인 열람 여부, 상세페이지 링크 등)를 검색어로 조회할 수 있어요. 결과는 RSS 형식 XML로 와요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "9c3539934d",
+   "ad7bd01974"
+  ],
+  "notes": "인증키는 공공데이터포털의 '행정안전부 국가기록원_나라기록물정보 서비스_GW'(https://www.data.go.kr/data/15158780/openapi.do, 자동승인)에서 받아요. 하루 1,000건 미만 제한(개발계정 1,000건)이 있고 원문 파일은 주지 않아요."
+ },
+ {
+  "id": "1666f62567",
+  "name": "국립중앙도서관 Open API",
+  "org": "국립중앙도서관",
+  "orgIds": [
+   "nlk"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.nl.go.kr/NL/contents/N31101030400.do",
+  "serviceUrl": "https://www.nl.go.kr/",
+  "auth": "승인 필요",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "",
+  "summary": "국립중앙도서관 소장자료, 국가자료종합목록, ISBN 서지정보, 사서추천도서, 대한민국 국가서지 등의 서지 목록을 검색해 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "1666f62567"
+  ],
+  "notes": "국립중앙도서관 회원가입, 인증키 신청, 담당자 승인을 거쳐야 써요. 안내 페이지에서 이용조건·라이선스와 JSON 지원 여부는 확인하지 못했어요."
+ },
+ {
+  "id": "296c69ef5c",
+  "name": "도서관 정보나루 Open API·MCP",
+  "org": "국립중앙도서관·문화체육관광부",
+  "orgIds": [
+   "nlk",
+   "mcst"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "API",
+   "MCP"
+  ],
+  "docUrl": "https://www.data4library.kr/apiUtilization",
+  "serviceUrl": "https://www.data4library.kr/",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "",
+  "summary": "공공도서관 장서·대출 데이터로 만든 도서관 목록, 도서관별 장서/대출, 인기대출도서, 추천도서, 도서 상세·키워드, 대출 급상승 도서 등을 조회할 수 있어요. 같은 데이터를 AI 비서가 쓰도록 MCP 도구 16개도 제공해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "8d89b07bdc"
+  ],
+  "notes": "회원가입 후 인증키를 신청해 받아요. MCP 활용방법 페이지(https://www.data4library.kr/mcpUtilization)는 도구 목록과 인증키 자동 주입만 보여 주고 MCP 서버 주소는 내려받는 매뉴얼에 있어 확인하지 못했어요. 이용조건은 확인하지 못했어요."
+ },
+ {
+  "id": "da0b156272",
+  "name": "국회도서관 Open API",
+  "org": "국회도서관",
+  "orgIds": [
+   "nanet"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "도서관",
+   "법·의회"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.nanet.go.kr/usermadang/etc/openApiView.do",
+  "serviceUrl": "https://dl.nanet.go.kr/",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "국회전자도서관의 도서자료·학위논문 등 목록DB를 통합·상세 검색하고, 자료 1건의 상세정보와 목차정보를 조회할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "afaf3c9ad4"
+  ],
+  "notes": "공공데이터포털(apis.data.go.kr/9720000)을 거쳐 제공되며, 활용 가이드(https://openapi.nanet.go.kr/S1001.html)는 개발계정 하루 평균 10,000건, 운영계정 하루 최대 10만 건을 안내해요."
+ },
+ {
+  "id": "c23e5723c2",
+  "name": "국가유산청 Open API",
+  "org": "국가유산청",
+  "orgIds": [
+   "khs"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.khs.go.kr/html/HtmlPage.do?pg=%2Fpublicinfo%2Fpbinfo3_0201",
+  "serviceUrl": "https://www.heritage.go.kr/",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "국가유산청이 안내하는 국가유산 정보 Open API 페이지예요. 이번에는 페이지가 열리지 않아 제공 항목을 확인하지 못했어요.",
+  "status": "미확인",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "7329aec211"
+  ],
+  "notes": "공식 페이지가 자동 확인에서 열리지 않아 운영 상태를 확인하지 못했어요. 다른 네트워크에서 다시 확인해야 해요."
+ },
+ {
+  "id": "1ab8ced277",
+  "name": "국사편찬위원회 한국사데이터베이스 정보 (공공데이터포털 파일데이터)",
+  "org": "국사편찬위원회",
+  "orgIds": [
+   "nihk"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학",
+   "기록·아카이브"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://www.data.go.kr/biz/dcat/metadata/15153233.do",
+  "serviceUrl": "https://db.history.go.kr/",
+  "auth": "미확인",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "공공누리 제4유형(출처표시, 상업적 이용금지, 변경금지)",
+  "summary": "한국사데이터베이스에서 서비스하는 사료 중 공개 가능한 디지털 데이터를 자료별 묶음(zip 안의 XML)으로 받을 수 있어요. 이 페이지는 『중추원조사자료』 원문 데이터셋이에요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "1ab8ced277"
+  ],
+  "notes": "자료마다 데이터셋이 따로 있고, 공공데이터포털 검색에서 국사편찬위원회 파일데이터 96건과 오픈API 1건(역사지리정보 배경지도, WMS)이 나와요. 한국사DB와 국사편찬위원회 누리집 첫 화면에서는 자체 Open API 안내를 찾지 못했어요. 상업적 이용과 변경이 금지된 제4유형이라 쓰임새가 제한돼요."
+ },
+ {
+  "id": "0ab6a55549",
+  "name": "서울시립미술관 소장품 정보",
+  "org": "서울시립미술관 (서울 열린데이터광장)",
+  "orgIds": [
+   "sema"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://data.seoul.go.kr/dataList/OA-15321/S/1/datasetView.do",
+  "serviceUrl": "https://sema.seoul.go.kr/kr/knowledge_research/collection/landing",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML",
+   "JSON",
+   "XLS"
+  ],
+  "terms": "이용허락범위 제한 없음 (서울 열린데이터광장 표기)",
+  "summary": "서울시립미술관 소장 작품의 부문, 수집연도, 작품명(국문·영문), 작가명, 제작연도, 규격, 재질·기법 등을 조회할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "0ab6a55549"
+  ],
+  "notes": "서비스명은 SemaPsgudInfoKorInfo이고 호출 주소가 http://openapi.seoul.go.kr:8088 형식(http, 8088 포트)이에요. 영문판은 별도 데이터셋이고, 데이터셋 페이지의 파일내려받기 목록은 비어 있어요."
+ },
+ {
+  "id": "3844509a25",
+  "name": "열린국회정보 Open API",
+  "org": "국회사무처",
+  "orgIds": [
+   "national-assembly-secretariat"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "법·의회"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://open.assembly.go.kr/portal/openapi/main.do",
+  "serviceUrl": "https://open.assembly.go.kr/portal/mainPage.do",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML",
+   "JSON"
+  ],
+  "terms": "",
+  "summary": "국회의원 정보, 의안, 본회의 표결, 위원회 심사 회의 정보 등 열린국회정보 포털의 데이터를 API로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "formerCaseIds": [
+   "3844509a25"
+  ],
+  "notes": "인증키 없이 부르면 sample로 처리돼 10건만 나와요. 'Open API 이용약관'은 따로 있지만 내용은 확인하지 못했고, 국회도서관 등 소속기관 API는 별도 목록(openApiSupplyListPage.do)으로 링크만 모아 둬요."
+ },
+ {
+  "id": "c36e6bf7d6",
+  "name": "한국학자료통합플랫폼(KDP) OPEN API",
+  "org": "한국학중앙연구원",
+  "orgIds": [
+   "aks"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://kdp.aks.ac.kr/service/apiIntro",
+  "serviceUrl": "https://kdp.aks.ac.kr/",
+  "auth": "승인 필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "공익목적의 개인·기관·단체로 활용대상 한정",
+  "summary": "37개 연계기관의 한국학 DB를 통합 검색한 결과를 키워드, 분류(대·중·세), DB명 조건으로 받을 수 있어요. 학술행사 같은 한국학 동향 글 목록도 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "한국학중앙연구원 DB로 디지털 장서각, 옛한글 원문정보, 한국고문서자료관, 한국고전원문자료관, 한국구비문학대계, 한국민요방언구술자료, 한국민족문화대백과사전, 한국역대인물종합정보시스템, 한국학도서관, 한국학영문용어용례사전, 한국학용어사전, 한국향토문화전자대전이 연계돼 있어요(기관 카드는 13개, DB 선택 목록은 12개로 표시). 국사편찬위원회(8개 DB), 국립중앙도서관, 한국고전번역원 등도 연계돼 있지만 검색 API라서 원문 전체를 주는지는 확인하지 못했어요."
+ },
+ {
+  "id": "b3116e463c",
+  "name": "한국민족문화대백과사전 OpenAPI",
+  "org": "한국학중앙연구원",
+  "orgIds": [
+   "aks"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://encykorea.aks.ac.kr/Guide/OpenApiUse",
+  "serviceUrl": "https://encykorea.aks.ac.kr/",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "연구원이 저작재산권 전부를 가진 항목 원고와 공공누리 표시 미디어는 저작권법 제24조의2에 따라 출처 표기 후 자유이용",
+  "summary": "백과사전 항목 전체 목록, 항목 검색, 항목 본문과 미디어 목록·검색·상세를 REST로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "신청서를 내면 인증키가 이메일로 오고 30분 뒤부터 쓸 수 있으며, 키는 'X-API-Key' 헤더에 넣어요. 공공누리 표시가 없는 미디어는 저작권자에게 따로 허가를 받아야 해요. KDP에도 같은 백과사전이 연계돼 있어요."
+ },
+ {
+  "id": "49412c55f9",
+  "name": "e뮤지엄 소장품 조회 API",
+  "org": "국립중앙박물관",
+  "orgIds": [
+   "national-museum-of-korea"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "박물관·미술관",
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.emuseum.go.kr/openApi",
+  "serviceUrl": "https://www.emuseum.go.kr/main",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "공공누리 표시가 붙은 자료만 출처를 밝히고 자유이용 (e뮤지엄 저작권 정책)",
+  "summary": "e뮤지엄에 공개된 전국 박물관 소장품의 구분 코드 목록, 조건별 소장품 목록, 소장품 상세(설명, 이미지 목록, 연관 소장품)를 조회할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "인증키는 공공데이터포털 'e뮤지엄 박물관 소장품 정보'(https://www.data.go.kr/data/15159017/openapi.do)에서 활용신청해 받아요. 예제 호출 주소는 http://apis.data.go.kr/1371027/openapi/ 이에요."
+ },
+ {
+  "id": "df40d660d7",
+  "name": "우리말샘 오픈 API",
+  "org": "국립국어원",
+  "orgIds": [
+   "nikl"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://opendict.korean.go.kr/service/openApiInfo",
+  "serviceUrl": "https://opendict.korean.go.kr/",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML",
+   "JSON"
+  ],
+  "terms": "텍스트는 CC BY-SA 2.0 KR, 멀티미디어는 개별 설정, 출전 있는 용례는 원저작자 허락 필요 (링크된 국어사전 저작권 정책)",
+  "summary": "우리말샘 사전의 표제어 검색 결과와 사전 내용(뜻풀이, 용례 등)을 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "사전 검색 API는 https://opendict.korean.go.kr/api/search 이고 인증키는 16진수 32자리예요. 저작권 정책은 kdict.korean.go.kr/info/copyright로 연결되는 국어사전 공용 페이지 기준이에요. 사전 전체 내려받기 제공 여부는 확인하지 못했어요."
+ },
+ {
+  "id": "12a69a3a51",
+  "name": "표준국어대사전 오픈 API",
+  "org": "국립국어원",
+  "orgIds": [
+   "nikl"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://kdict.korean.go.kr/standard/openapi/openApiInfo.do",
+  "serviceUrl": "https://kdict.korean.go.kr/standard/main/main.do",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML",
+   "JSON"
+  ],
+  "terms": "텍스트는 CC BY-SA 2.0 KR, 멀티미디어는 개별 설정 (링크된 국어사전 저작권 정책)",
+  "summary": "표준국어대사전의 표제어 검색 결과와 사전 내용을 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "검색 API 주소는 https://kdict.korean.go.kr/standard/api/search.do 예요."
+ },
+ {
+  "id": "bd85bca67b",
+  "name": "모두의 말뭉치 (언어정보나눔터)",
+  "org": "국립국어원",
+  "orgIds": [
+   "nikl"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학",
+   "연구데이터"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://kli.korean.go.kr/corpus/request/faqInfo.do?lang=ko",
+  "serviceUrl": "https://kli.korean.go.kr/corpus/main/requestMain.do?lang=ko",
+  "auth": "승인 필요",
+  "dataFormat": [],
+  "terms": "이용 약정서 동의·서명 후 이용",
+  "summary": "국립국어원이 만든 원시·주석·병렬·구어 말뭉치(편지글, 지역어, 한국어-베트남어 병렬 등)를 신청해 내려받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "신청 사유와 이용 약정 기간을 적어 신청하면 관리자 승인 뒤 약정서에 서명하고 내려받아요. 기관·기업은 공문 접수가 더 필요해요. 신청 화면에 '일부 기능 장애로 인하여 해당 신청이 불가능합니다' 점검 안내 문구가 들어 있어 신청이 잠시 막혀 있을 수 있어요. 메뉴에 '오픈 에이피아이(API)' 인증키 신청도 있지만 내용은 확인하지 못했어요."
+ },
+ {
+  "id": "827ec6dd17",
+  "name": "한국고전종합DB OpenAPI",
+  "org": "한국고전번역원",
+  "orgIds": [
+   "itkc"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://db.itkc.or.kr/etc/openAPI?type=page1",
+  "serviceUrl": "https://db.itkc.or.kr/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "무단 복제·배포 금지, 수익 목적 이용은 사전 협의·허락 필요, 출처 명시 (한국고전번역원 저작권정책)",
+  "summary": "고전번역서, 고전원문, 한국문집총간, 한국고전총간, 조선왕조실록 등 한국고전종합DB 자료의 검색 결과(서지ID, 저자, 권차·기사명, 본문 일부 등)를 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "호출규칙(type=page2)에 인증키 변수가 없고, 실제로 키 없이 호출해 XML 응답을 받았어요. 검색 결과 단위로 주기 때문에 전체 원문을 한꺼번에 받는 용도에는 맞지 않아요."
+ },
+ {
+  "id": "dec5e26daa",
+  "name": "전통문양 조회서비스 (문화포털 API)",
+  "org": "한국문화정보원",
+  "orgIds": [
+   "kcisa"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.culture.go.kr/industry/apiGuideA.do",
+  "serviceUrl": "https://www.culture.go.kr/portal/cltKnw/trdPtt/list.do?menuNo=200055",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "비영리·영리 목적 모두 자유 활용 가능, 단 활용신청 필요 (전통문양 사용방법 안내)",
+  "summary": "문화포털 전통문양의 2D·3D 개별문양과 원시문양 목록, 상세정보를 조회할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "호출은 공공데이터포털 관문(apis.data.go.kr/B553457)과 Service Key로 해요. 응답 형식은 개발가이드 zip에 있어 확인하지 못했어요."
+ },
+ {
+  "id": "39039ed98f",
+  "name": "국립현대미술관 공공데이터개방 (저작권만료 소장품 목록 등)",
+  "org": "국립현대미술관",
+  "orgIds": [
+   "mmca"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://www.mmca.go.kr/civil/openPublicInfos.do",
+  "serviceUrl": "https://www.mmca.go.kr/collections/collectionsList.do",
+  "auth": "미확인",
+  "dataFormat": [
+   "XLSX"
+  ],
+  "terms": "",
+  "summary": "국립현대미술관 저작권만료 소장품 목록, 도서자료 서지정보, 전시프로그램 정보 등을 엑셀 파일로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "같은 페이지의 API는 채용정보(JSON)라 범위 밖이고, 미술은행 작품 정보는 artbank.go.kr로 연결돼요."
+ },
+ {
+  "id": "1259e70f9b",
+  "name": "국회도서관 입법자료포털(구 국회법률도서관) Open API",
+  "org": "국회도서관",
+  "orgIds": [
+   "nanet"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "법·의회"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://law.nanet.go.kr/bbs/openapi/define.do",
+  "serviceUrl": "https://law.nanet.go.kr/",
+  "auth": "승인 필요",
+  "dataFormat": [
+   "JSON",
+   "XML"
+  ],
+  "terms": "",
+  "summary": "주요국 최신 법령·판례 정보, 최신외국입법정보, 현안관련 외국입법례, 법률쟁점서비스(법률별·쟁점별) 등을 검색해 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "안내 페이지에는 '인증키는 타인에게 양도할 수 있습니다'라고 적혀 있는데 PDF는 '양도할 수 없습니다'라고 해서 서로 달라요."
+ },
+ {
+  "id": "903165e22e",
+  "name": "국가기록원 해외기록물 목록 (공공데이터포털 파일데이터)",
+  "org": "행정안전부 국가기록원",
+  "orgIds": [
+   "national-archives-of-korea"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://www.data.go.kr/data/15075581/fileData.do",
+  "serviceUrl": "https://www.archives.go.kr/next/main.do",
+  "auth": "미확인",
+  "dataFormat": [
+   "CSV"
+  ],
+  "terms": "이용허락범위 제한 없음 (공공데이터포털 표기)",
+  "summary": "해외 기록물관리기관이 가진 한국 관련 기록물 목록(건번호, 생산기간, 제목, 원어명, 내용요약)을 CSV로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "국가기록원은 공공데이터포털에 파일데이터 38건(관보, 대검찰청 및 산하기관 판결문, 연표와 기록 DB 등)을 올려 두었어요. 파일 내려받기 때 로그인이 필요한지는 확인하지 못했어요."
+ },
+ {
+  "id": "8123e9fe26",
+  "name": "arXiv MCP Server",
+  "org": "blazickjp",
+  "orgIds": [
+   "blazickjp"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "연구데이터"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/blazickjp/arxiv-mcp-server",
+  "serviceUrl": "https://arxiv.org",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "코드 Apache-2.0",
+  "summary": "arXiv 논문을 검색하고 내려받아 읽을 수 있게 해 주는 MCP 서버예요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "8123e9fe26"
+  ],
+  "notes": "README에 arXiv 키 설정 항목은 없고, 인용 그래프 기능만 Semantic Scholar 무료 키를 선택으로 받아요."
+ },
+ {
+  "id": "f8fa3ce1cc",
+  "name": "Wikidata MCP",
+  "org": "Wikimedia Deutschland (wmde)",
+  "orgIds": [
+   "wikimedia-deutschland"
+  ],
+  "country": "독일",
+  "region": "해외",
+  "domain": [
+   "연구데이터"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/wmde/WikidataMCP",
+  "serviceUrl": "https://www.wikidata.org",
+  "auth": "미확인",
+  "dataFormat": [
+   "CSV"
+  ],
+  "terms": "",
+  "summary": "Wikidata 항목·속성 검색, 진술 조회, SPARQL 실행을 MCP 도구로 제공해요. 공개 서버 wd-mcp.wmcloud.org/mcp가 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "f8fa3ce1cc"
+  ],
+  "notes": "SPARQL 결과는 CSV 텍스트로 돌려줘요. README에 키 관련 설명이 없어요."
+ },
+ {
+  "id": "3da7a6762b",
+  "name": "Wikidata MCP Server (zzaebok)",
+  "org": "zzaebok",
+  "orgIds": [
+   "zzaebok"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "연구데이터"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/zzaebok/mcp-wikidata",
+  "serviceUrl": "https://www.wikidata.org",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "코드 MIT",
+  "summary": "Wikidata 식별자 검색, 레이블·설명 조회, SPARQL 실행을 지원하는 MCP 서버예요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "3da7a6762b"
+  ],
+  "notes": "README에 키 관련 설명이 없어요."
+ },
+ {
+  "id": "d5cbffd928",
+  "name": "MCP Wayback Machine Server",
+  "org": "Mearman",
+  "orgIds": [
+   "mearman"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "웹 아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/Mearman/mcp-wayback-machine",
+  "serviceUrl": "https://web.archive.org",
+  "auth": "키 불필요",
+  "dataFormat": [],
+  "terms": "코드 CC BY-NC-SA 4.0",
+  "summary": "Wayback Machine에 URL 저장을 요청하고, 보관된 스냅숏 조회·CDX 검색·두 시점 비교를 할 수 있는 MCP 서버예요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "d5cbffd928"
+  ],
+  "notes": "익명으로도 동작하고 IA S3 자격증명은 저장 요청 한도를 늘리는 선택 사항이에요. 코드 라이선스가 비상업(NC)이에요."
+ },
+ {
+  "id": "b90ae3b8c4",
+  "name": "Internet Archive MCP Server",
+  "org": "cyanheads",
+  "orgIds": [
+   "cyanheads"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "웹 아카이브",
+   "도서관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/cyanheads/internet-archive-mcp-server",
+  "serviceUrl": "https://archive.org",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "",
+  "summary": "Wayback Machine 스냅숏과 Internet Archive 자료(1억 2,500만 건 이상)의 검색, 메타데이터·파일 목록·OCR 텍스트 조회를 지원해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "b90ae3b8c4"
+  ],
+  "notes": "스냅숏은 한 번에 최대 4MiB까지 읽어요."
+ },
+ {
+  "id": "e94d59f80d",
+  "name": "MCP Open Library",
+  "org": "8enSmith",
+  "orgIds": [
+   "8ensmith"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/8enSmith/mcp-open-library",
+  "serviceUrl": "https://openlibrary.org",
+  "auth": "미확인",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "",
+  "summary": "Open Library 도서·저자 검색, 표지 이미지 주소, 상세 정보를 MCP로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "e94d59f80d"
+  ],
+  "notes": "README에 키 관련 설명이 없어요."
+ },
+ {
+  "id": "28b74b06e0",
+  "name": "Library of Congress MCP Server",
+  "org": "wmo4buva",
+  "orgIds": [
+   "wmo4buva"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/wmo4buva/loc-mcp-server",
+  "serviceUrl": "https://www.loc.gov",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "",
+  "summary": "미국 의회도서관 디지털 컬렉션 검색, 형식별 검색, 컬렉션·항목·리소스 조회를 지원해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "28b74b06e0"
+  ],
+  "notes": "README 라이선스 항목에 'MIT'만 적혀 있어요."
+ },
+ {
+  "id": "f2566911bd",
+  "name": "LC Vocabularies MCP",
+  "org": "msuicaut",
+  "orgIds": [
+   "msuicaut"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/msuicaut/lc-vocabularies-mcp",
+  "serviceUrl": "https://id.loc.gov",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "코드 GPLv3",
+  "summary": "LCSH·LCNAF·LCGFT 전거 레코드를 id.loc.gov Linked Data API로 찾아 주는 MCP 서버예요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "f2566911bd"
+  ],
+  "notes": "README에 스스로 '실험적' 서버라고 적혀 있어요. 키 관련 설명은 없어요."
+ },
+ {
+  "id": "883f4cf0c7",
+  "name": "nara-catalog-mcp",
+  "org": "ianderso",
+  "orgIds": [
+   "ianderso"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/ianderso/nara-catalog-mcp",
+  "serviceUrl": "https://catalog.archives.gov",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "코드 MIT",
+  "summary": "NARA Catalog 기록 검색, 상세 기술·OCR 텍스트·이미지 조회와 AAD(전자기록 데이터베이스) 검색을 MCP로 제공해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "883f4cf0c7"
+  ],
+  "notes": "Catalog 도구는 NARA에 요청해 받은 API 키가 필요하고, AAD 도구는 키 없이 쓸 수 있어요. 월간 호출 한도가 있어요."
+ },
+ {
+  "id": "0e3733ed08",
+  "name": "tna-discovery-mcp",
+  "org": "ianderso",
+  "orgIds": [
+   "ianderso"
+  ],
+  "country": "영국",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/ianderso/tna-discovery-mcp",
+  "serviceUrl": "https://discovery.nationalarchives.gov.uk",
+  "auth": "키 불필요",
+  "dataFormat": [],
+  "terms": "카탈로그 정보 OGL v3.0, 코드 MIT",
+  "summary": "TNA Discovery 카탈로그(3,700만 건 이상, 영국 내 다른 기록관 포함)를 검색하고 기술 내용을 조회해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "0e3733ed08"
+  ],
+  "notes": "TNA 지침상 하루 3,000건, 초당 1건 이내로 호출해야 해요."
+ },
+ {
+  "id": "501ad8e04d",
+  "name": "ra-mcp",
+  "org": "AI-Riksarkivet (Swedish National Archives)",
+  "orgIds": [
+   "riksarkivet"
+  ],
+  "country": "스웨덴",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/AI-Riksarkivet/ra-mcp",
+  "serviceUrl": "",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "코드 Apache-2.0",
+  "summary": "스웨덴 국립기록원의 AI 전사 문서 수백만 쪽을 전문 검색하고 쪽별 전사문을 읽을 수 있는 MCP 서버예요. 원격 주소 riksarkivet-ra-mcp.hf.space/mcp를 바로 연결할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "501ad8e04d"
+  ],
+  "notes": "README에 키 관련 설명이 없고, 사람이 보는 Riksarkivet 검색 화면 주소도 적혀 있지 않아요."
+ },
+ {
+  "id": "7545dc787e",
+  "name": "Smithsonian Open Access MCP Server",
+  "org": "molanojustin",
+  "orgIds": [
+   "molanojustin"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/molanojustin/smithsonian-mcp",
+  "serviceUrl": "",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "CC0 이미지 여부를 항목별로 표시",
+  "summary": "스미스소니언 Open Access 소장품을 검색하고 CC0 이미지와 기록 자료를 조회할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "7545dc787e"
+  ],
+  "notes": "api.data.gov에서 무료 키를 받아야 해요. HTTP 모드로 띄우면 인증이 없어 키 한도가 남에게 쓰일 수 있다고 README가 경고해요."
+ },
+ {
+  "id": "d223ea4d54",
+  "name": "open-museum-mcp",
+  "org": "cfpramod",
+  "orgIds": [
+   "cfpramod"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/cfpramod/open-museum-mcp",
+  "serviceUrl": "",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "CC0·퍼블릭 도메인 결과만 반환",
+  "summary": "Met, Rijksmuseum, 스미스소니언, 클리블랜드 등 여러 미술관을 한 번에 검색해 저작권이 풀린 작품만 같은 형식으로 돌려줘요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "d223ea4d54"
+  ],
+  "notes": "대부분 출처는 키 없이 되지만 Europeana, Smithsonian, Harvard, Paris Musées는 무료 키를 넣어야 켜져요."
+ },
+ {
+  "id": "39b3f2125f",
+  "name": "Europeana Sequential Media Documenting (mcp-europeana)",
+  "org": "Kryzo",
+  "orgIds": [
+   "kryzo"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "문화유산"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/Kryzo/mcp-europeana",
+  "serviceUrl": "",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "Europeana 디지털 자료를 찾아 주제별 연구 문서를 만들어 주는 도구예요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "39b3f2125f"
+  ],
+  "notes": "Europeana API 키가 있어야 동작해요. 사람이 보는 Europeana 화면 주소는 README에 없어요."
+ },
+ {
+  "id": "4fd594cc14",
+  "name": "정보나루 도서검색 MCP",
+  "org": "isnow890",
+  "orgIds": [
+   "isnow890"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/isnow890/data4library-mcp",
+  "serviceUrl": "https://www.data4library.kr",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "코드 MIT",
+  "summary": "공공도서관 검색, 도서 소장·대출 가능 여부, 인기대출·대출 추이 통계 등 27개 도구를 제공해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "4fd594cc14"
+  ],
+  "notes": "정보나루 공식 MCP와 무관한 개인 프로젝트예요. 정보나루 API 응답 지연·타임아웃이 간헐적으로 있다고 README가 안내해요."
+ },
+ {
+  "id": "f40ee41370",
+  "name": "na-openapi-mcp",
+  "org": "rubatoyd",
+  "orgIds": [
+   "rubatoyd"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "도서관",
+   "법·의회"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/rubatoyd/na-openapi-mcp",
+  "serviceUrl": "",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "JSON",
+   "CSV"
+  ],
+  "terms": "",
+  "summary": "국회도서관 자료검색 OpenAPI의 도서·학위논문·기사·국회회의록·의안 등 21종 DB를 검색하고 xlsx/csv/json/sqlite로 내보내요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "f40ee41370"
+  ],
+  "notes": "data.go.kr 데이터셋 15098174 활용신청 키가 필요하고 개발계정은 하루 10,000건이에요. 잘못된 검색항목을 넣으면 API가 전체 DB를 돌려주는 함정을 서버가 막아 줘요."
+ },
+ {
+  "id": "9934c33f8c",
+  "name": "assembly-api-mcp",
+  "org": "hollobit",
+  "orgIds": [
+   "hollobit"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "법·의회"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/hollobit/assembly-api-mcp",
+  "serviceUrl": "https://open.assembly.go.kr",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "국회 Open API(의안, 회의록, 의원 정보 등)를 MCP로 제공하고 원격 서버 주소도 안내해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "9934c33f8c"
+  ],
+  "notes": "국회 키는 open.assembly.go.kr에서 무료로 받고 'sample' 키로 시험할 수 있어요. 국회예산정책처·국민참여입법센터 API는 별도 키가 필요해요."
+ },
+ {
+  "id": "d4555d39be",
+  "name": "NK History Timeline",
+  "org": "YoungjuSeo",
+  "orgIds": [
+   "youngjuseo"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/YoungjuSeo/nk-history-timeline",
+  "serviceUrl": "",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "코드 MIT",
+  "summary": "통일부 북한 연표 816건(1945-08-15~2024-06-19)을 키워드나 기간으로 찾아 출처와 함께 돌려줘요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "d4555d39be"
+  ],
+  "notes": "1990년대 항목이 29%로 많고 2024년 6월 이후 사건은 없어요."
+ },
+ {
+  "id": "4c1bc38f8e",
+  "name": "rijksmuseum-mcp+",
+  "org": "Arno Bosse (kintopp)",
+  "orgIds": [
+   "kintopp"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/kintopp/rijksmuseum-mcp-plus",
+  "serviceUrl": "https://www.rijksmuseum.nl/en/collection",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "데이터 PDM/CC0(일부 저작권), 코드 MIT",
+  "summary": "Rijksmuseum 소장품 메타데이터를 키워드·조건·의미 검색으로 찾고 Iconclass 도상 검색도 할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "4c1bc38f8e"
+  ],
+  "notes": "2026-05-02에 복사한 데이터라 최신·공식 자료로 보지 말라고 README가 경고해요. 키 관련 설명은 없어요."
+ },
+ {
+  "id": "0f7358e855",
+  "name": "rijksmuseum-iconclass-mcp",
+  "org": "Arno Bosse (kintopp)",
+  "orgIds": [
+   "kintopp"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관",
+   "문화유산"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/kintopp/rijksmuseum-iconclass-mcp",
+  "serviceUrl": "https://iconclass.org",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "Iconclass 도상 분류 기호를 자연어로 찾고, 기호별 Rijksmuseum 작품 수를 함께 보여 줘요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "0f7358e855"
+  ],
+  "notes": "rijksmuseum-mcp+와 함께 쓰도록 만든 서비스예요. 키 관련 설명은 없어요."
+ },
+ {
+  "id": "f4a58f05e2",
+  "name": "KOREA ARCHIVE 통합검색 (korea-archive-mcp)",
+  "org": "송창기 (GitHub changgi)",
+  "orgIds": [
+   "changgi"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/changgi/korea-archive-mcp",
+  "serviceUrl": "",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [],
+  "terms": "코드 MIT",
+  "summary": "미국·영국·프랑스·일본 등 8개국 43개 채널의 한국 관련 기록을 한 번에 검색하고 출처·이용 권리를 정리해 줘요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "f4a58f05e2"
+  ],
+  "notes": "환경변수(NARA, 국가기록원, 국립중앙도서관, Europeana 키)는 모두 선택이라 일부 채널만 키가 있어야 동작해요."
+ },
+ {
+  "id": "59fe74cfb2",
+  "name": "open.go.kr 원문정보 자동 수집 시스템",
+  "org": "송창기 (GitHub changgi)",
+  "orgIds": [
+   "changgi"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/changgi/open-go-kr-archive",
+  "serviceUrl": "https://www.open.go.kr",
+  "auth": "미확인",
+  "dataFormat": [
+   "CSV"
+  ],
+  "terms": "",
+  "summary": "정보공개포털 사전정보공표 원문정보를 수집·적재해 웹 대시보드와 MCP 서버에서 검색하게 해 줘요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "59fe74cfb2"
+  ],
+  "notes": "공식 API가 아닌 수집기 방식이에요. Supabase 키는 자체 DB용이에요."
+ },
+ {
+  "id": "408535205e",
+  "name": "Arke Institute MCP Server",
+  "org": "Arke Institute",
+  "orgIds": [
+   "arke-institute"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://glama.ai/mcp/servers/@Arke-Institute/arke-mcp-server",
+  "serviceUrl": "",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "코드 MIT(Glama 표기)",
+  "summary": "Arke Institute가 색인한 NARA 기록과 대통령기록관 자료를 의미 검색하는 MCP 서버예요.",
+  "status": "미확인",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "408535205e"
+  ],
+  "notes": "공식 페이지가 자동 확인에서 열리지 않아 운영 상태를 확인하지 못했어요. 기반 검색 API는 search.arke.institute예요."
+ },
+ {
+  "id": "07a1bd6dac",
+  "name": "archive-tools",
+  "org": "송창기 (changgi)",
+  "orgIds": [
+   "changgi"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학",
+   "기록·아카이브"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/changgi/archive-tools",
+  "serviceUrl": "https://archive.aks.ac.kr",
+  "auth": "미확인",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "코드 MIT, 텍스트 CC BY 4.0, 고문서 이미지는 소장처 동의 필요",
+  "summary": "조선시대 고문서 726건의 판독·번역·해제를 검색하고 훼손 빈칸 후보를 근거와 함께 내는 Claude 플러그인·MCP 모음이에요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "07a1bd6dac"
+  ],
+  "notes": "원격 MCP 주소 archive-tools-mcp.vercel.app/api/mcp가 있어요. 빈칸 후보는 사람 검토 전 가설이에요."
+ },
+ {
+  "id": "6a0d488444",
+  "name": "jp-lit-mcp",
+  "org": "itarunnn",
+  "orgIds": [
+   "itarunnn"
+  ],
+  "country": "일본",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "연구데이터"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/itarunnn/jp-lit-mcp",
+  "serviceUrl": "",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "코드 MIT",
+  "summary": "국립국회도서관, NDL 디지털컬렉션, CiNii, J-STAGE, IRDB, JDCat, 국회·제국의회 회의록 등 일본어 문헌 DB를 함께 검색해요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "6a0d488444"
+  ],
+  "notes": "CiNii Research는 공식 사양상 appid가 필요하다고 README가 안내해요. 다른 DB의 키 조건은 README에 정리돼 있지 않아요."
+ },
+ {
+  "id": "fb1a83ade2",
+  "name": "Japan Parliament MCP Server",
+  "org": "cyanheads",
+  "orgIds": [
+   "cyanheads"
+  ],
+  "country": "일본",
+  "region": "해외",
+  "domain": [
+   "법·의회"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/cyanheads/japan-parliament-mcp-server",
+  "serviceUrl": "https://kokkai.ndl.go.jp/",
+  "auth": "키 불필요",
+  "dataFormat": [],
+  "terms": "회의록 인용 시 출처 표기·원문 링크 유지, 코드 Apache-2.0",
+  "summary": "1947년 이후 일본 국회 발언과 회의 일정을 검색하고 원문 회의록을 읽을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "fb1a83ade2"
+  ],
+  "notes": "NDL API 이용 조건에 맞춰 요청을 한 번에 하나씩, 3초 이상 간격으로 보내요."
+ },
+ {
+  "id": "a40b2bd2b1",
+  "name": "6000 ground truth of VOC and notarial deeds, 3.000.000 HTR of VOC, WIC and notarial deeds",
+  "org": "Nationaal Archief / Noord-Hollands Archief",
+  "orgIds": [
+   "nationaal-archief",
+   "noord-hollands-archief"
+  ],
+  "country": "네덜란드",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://zenodo.org/records/11209325",
+  "serviceUrl": "",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "PAGE XML",
+   "TXT"
+  ],
+  "terms": "CC BY 4.0",
+  "summary": "VOC·공증문서 약 6,000쪽의 HTR 학습용 정답 데이터(PAGE XML, 이미지)와 VOC·WIC·공증문서 300만 쪽의 자동 전사 결과를 내려받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "a0f2c79656"
+  ],
+  "notes": "Zenodo 버전 8.1이에요. 파일이 수십 개이고 일부는 10GB가 넘어요(VOC 학습 이미지 7z 약 18GB). 훈련에 쓴 PyLaia 모델은 공개되지 않았어요."
+ },
+ {
+  "id": "414d3667ca",
+  "name": "日本古典籍くずし字データセット",
+  "org": "국문학연구자료관(NIJL) · CODH",
+  "orgIds": [
+   "codh",
+   "nijl"
+  ],
+  "country": "일본",
+  "region": "해외",
+  "domain": [
+   "인문·한국학",
+   "문화유산"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "http://codh.rois.ac.jp/char-shape/",
+  "serviceUrl": "http://codh.rois.ac.jp/char-shape/search/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "ZIP"
+  ],
+  "terms": "CC BY-SA 4.0",
+  "summary": "에도시대 고전적 44점 6,151쪽에서 잘라 낸 くずし字 4,328자종 1,086,326자의 좌표·글자 이미지를 책별 ZIP이나 전체 ZIP으로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "1303019f6d"
+  ],
+  "notes": "전체 ZIP은 약 4.9GB(글자 이미지 제외)와 7.4GB(포함) 두 가지예요. 규모 수치는 2019년 11월 기준이에요. 좌표 데이터 파일 형식은 페이지에 명시돼 있지 않아요."
+ },
+ {
+  "id": "b50eed1453",
+  "name": "TIB Subject Indexing Dataset (TIB-SID)",
+  "org": "TIB – Leibniz Information Centre for Science and Technology",
+  "orgIds": [
+   "tib"
+  ],
+  "country": "독일",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "연구데이터"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://github.com/sciknoworg/tib-sid",
+  "serviceUrl": "",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON-LD",
+   "CSV"
+  ],
+  "terms": "CC BY-SA 4.0",
+  "summary": "TIB 도서관 레코드 136,569건(영어·독일어)에 GND 주제어를 붙인 데이터를 train/dev/test로 나눠 JSON-LD로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "b50eed1453"
+  ],
+  "notes": "LLMs4Subjects 공유 과제(SemEval·GermEval 2025)에서 쓰인 벤치마크예요."
+ },
+ {
+  "id": "ebcf716047",
+  "name": "BigLAM (BigScience Libraries, Archives and Museums)",
+  "org": "BigLAM (Hugging Face × BigScience)",
+  "orgIds": [
+   "biglam"
+  ],
+  "country": "국제",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "기록·아카이브",
+   "박물관·미술관"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://huggingface.co/biglam",
+  "serviceUrl": "",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "Parquet",
+   "CSV"
+  ],
+  "terms": "데이터셋마다 다름(CC0, CC BY 등)",
+  "summary": "도서관·기록관·박물관 데이터를 머신러닝용으로 다시 묶은 이미지·텍스트·표 데이터셋 65개를 Hugging Face에서 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "ebcf716047"
+  ],
+  "notes": "데이터셋별 라이선스가 CC0, CC BY, CC BY-NC, 기타로 달라 각 카드에서 확인해야 해요. 데이터 수는 2026-12-15 API 조회 기준이에요."
+ },
+ {
+  "id": "543980e613",
+  "name": "Rahvusarhiiv on Hugging Face",
+  "org": "National Archives of Estonia (Rahvusarhiiv)",
+  "orgIds": [
+   "national-archives-of-estonia"
+  ],
+  "country": "에스토니아",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://huggingface.co/rahvusarhiiv",
+  "serviceUrl": "https://ais.ra.ee",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "Parquet"
+  ],
+  "terms": "CC0 1.0(공개 데이터셋 7종 모두)",
+  "summary": "에스토니아어·러시아어 손글씨 인식·분할 데이터셋과 기록물 제목 데이터(AIS_archival_titles) 등 7개 데이터셋과 모델 4개를 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "relatedCaseIds": [
+   "583ab66c12"
+  ],
+  "notes": "데이터셋 수는 2026-12-15 Hugging Face API 기준이에요. 조직 이름 표기는 'Rahvusarhiiv'예요."
+ },
+ {
+  "id": "1ae2976c13",
+  "name": "Nationaal Archief Open data (OAI-PMH 기록 목록)",
+  "org": "Nationaal Archief",
+  "orgIds": [
+   "nationaal-archief"
+  ],
+  "country": "네덜란드",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.nationaalarchief.nl/onderzoeken/open-data/archiefinventarissen-digitale-objecten-en-scans-van-archieven",
+  "serviceUrl": "https://www.nationaalarchief.nl/onderzoeken/archieven",
+  "auth": "미확인",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "기록 목록(archiefinventarissen) CC0",
+  "summary": "네덜란드 국가기록원의 기록 목록(인벤토리)을 OAI-PMH로 EAD/XML 형식으로 수확할 수 있어요. 사진, 색인, 기관 이력(Actorenregister), 주제별 데이터셋도 공개 데이터로 안내돼요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "기록 목록 중 약 2.8%는 제3자 저작권 때문에 공개 데이터에서 빠져 있어요. 사진·색인·주제별 데이터셋의 형식과 내려받기 방법은 하위 페이지별로 다르고 이번에는 자세히 확인하지 못했어요."
+ },
+ {
+  "id": "5eea5d546d",
+  "name": "Riksarkivet 데이터 API·내려받기 데이터셋",
+  "org": "Riksarkivet",
+  "orgIds": [
+   "riksarkivet"
+  ],
+  "country": "스웨덴",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://sok.riksarkivet.se/data-api/api",
+  "serviceUrl": "https://sok.riksarkivet.se/",
+  "auth": "미확인",
+  "dataFormat": [],
+  "terms": "",
+  "summary": "스웨덴 국가기록원 검색 서비스(sok.riksarkivet.se)에 API 안내와 내려받기 데이터셋 페이지가 있다고 공식 사이트가 연결하고 있어요.",
+  "status": "미확인",
+  "checkedAt": "2026-12-15",
+  "notes": "공식 페이지가 자동 확인에서 열리지 않아 운영 상태를 확인하지 못했어요."
+ },
+ {
+  "id": "d7aad333e5",
+  "name": "DDBapi (Deutsche Digitale Bibliothek API)",
+  "org": "Deutsche Digitale Bibliothek",
+  "orgIds": [
+   "deutsche-digitale-bibliothek"
+  ],
+  "country": "독일",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "기록·아카이브",
+   "박물관·미술관",
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://api.deutsche-digitale-bibliothek.de/",
+  "serviceUrl": "https://www.deutsche-digitale-bibliothek.de/",
+  "auth": "미확인",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "",
+  "summary": "독일 도서관·기록관·박물관 자료를 모은 DDB의 검색 색인과 객체 메타데이터를 REST API로 받을 수 있어요. 기록관 자료는 Archivportal-D(www.archivportal-d.de)로도 볼 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "/2/search/index 경로는 키 없이 응답했지만 /search 경로는 'NotAuthorizedException'을 돌려줘 키 정책은 확인하지 못했어요."
+ },
+ {
+  "id": "74c6fd871c",
+  "name": "Kalliope SRU 인터페이스",
+  "org": "Kalliope-Verbund",
+  "orgIds": [
+   "kalliope-verbund"
+  ],
+  "country": "독일",
+  "region": "해외",
+  "domain": [
+   "기록·아카이브",
+   "도서관",
+   "인문·한국학"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://kalliope-verbund.info/de/support/sru.html",
+  "serviceUrl": "https://kalliope-verbund.info/",
+  "auth": "미확인",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "",
+  "summary": "독일의 개인 문서(Nachlass)·자필 원고 등 기록류 소장 정보를 SRU(CQL 질의)로 검색해 MODS 3.7, MODS 3.4, Dublin Core 형식 XML로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "한 번에 기본 100건까지 돌려주므로 startRecord, maximumRecords로 나눠 받아야 해요. 이용 조건과 운영 기관 상세는 이번 확인 범위에서 찾지 못했어요."
+ },
+ {
+  "id": "c6fe9395cd",
+  "name": "NDL Search API (国立国会図書館サーチ)",
+  "org": "国立国会図書館",
+  "orgIds": [
+   "ndl"
+  ],
+  "country": "일본",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "문화유산"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://ndlsearch.ndl.go.jp/help/api",
+  "serviceUrl": "https://ndlsearch.ndl.go.jp/",
+  "auth": "승인 필요",
+  "dataFormat": [
+   "XML"
+  ],
+  "terms": "영리 목적은 이용 신청 필요, 데이터 제공 기관별 조건과 출처 표시 준수",
+  "summary": "일본 국립국회도서관 통합 검색의 서지 메타데이터를 SRU, OpenSearch, OpenURL로 검색하고 OAI-PMH로 수확할 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "비영리·무수익 이용은 신청이 필요 없지만 영리 이용은 신청과 허가가 필요해요. 계속 접속하는 이용자는 신청서로 연락처를 알려 달라고 요청하고, 동시 요청 수 제한이 있어요."
+ },
+ {
+  "id": "b34e1bee07",
+  "name": "DNB 메타데이터 전체 내려받기·SRU",
+  "org": "Deutsche Nationalbibliothek",
+  "orgIds": [
+   "dnb"
+  ],
+  "country": "독일",
+  "region": "해외",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://www.dnb.de/DE/Professionell/Metadatendienste/Datenbezug/Gesamtabzuege/gesamtabzuege_node.html",
+  "serviceUrl": "https://portal.dnb.de/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "XML",
+   "RDF",
+   "JSON-LD"
+  ],
+  "terms": "무료, 자유로운 재이용(kostenfrei und zur freien Nachnutzung)",
+  "summary": "독일 국립도서관 서지 데이터, 통합 전거 파일(GND), ZDB 연속간행물 데이터 전체를 MARC 21·RDF 등으로 정기 내려받을 수 있어요. SRU로 개별 검색과 반입도 돼요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "키 불필요는 SRU 페이지('kostenfrei und ohne Registrierung') 기준이에요. 전체 덤프는 연 1~2회 갱신 항목이 많아 최신 변경분은 별도 갱신 서비스를 봐야 해요."
+ },
+ {
+  "id": "7f374a3cea",
+  "name": "Wellcome Collection Catalogue API·카탈로그 스냅샷",
+  "org": "Wellcome Collection",
+  "orgIds": [
+   "wellcome-collection"
+  ],
+  "country": "영국",
+  "region": "해외",
+  "domain": [
+   "도서관",
+   "기록·아카이브",
+   "박물관·미술관"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://developers.wellcomecollection.org/docs/datasets",
+  "serviceUrl": "https://wellcomecollection.org/collections",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON",
+   "CSV",
+   "XML"
+  ],
+  "terms": "자체 생성 데이터 CC0, MOH 보고서 데이터 CC BY 4.0",
+  "summary": "의학사 박물관·도서관의 도서, 사진, 기록물, 필사본 목록을 Catalogue API로 검색하고 매일 갱신되는 전체 카탈로그 스냅샷(줄 단위 JSON)을 받을 수 있어요. 런던 보건의료관(MOH) 보고서 약 5,800건 전문과 표 데이터도 내려받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "Wellcome이 만들지 않은 데이터는 CC0가 아니어서 작품별 라이선스를 확인해야 해요. 디지털화 이미지는 IIIF API로 따로 제공돼요."
+ },
+ {
+  "id": "42dc55b5fc",
+  "name": "Rijksmuseum Data Services",
+  "org": "Rijksmuseum",
+  "orgIds": [
+   "rijksmuseum"
+  ],
+  "country": "네덜란드",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관",
+   "도서관"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://data.rijksmuseum.nl/docs/",
+  "serviceUrl": "https://www.rijksmuseum.nl/en/collection",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "RDF",
+   "JSON"
+  ],
+  "terms": "대부분 퍼블릭 도메인·CC0, 일부 CC BY 4.0",
+  "summary": "소장품 80만여 건 메타데이터와 도서관 서지 레코드를 Search API, OAI-PMH, LDES, SRU, IIIF로 받거나 Linked Art·Schema.org 기반 N-Triples 덤프로 내려받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "Search API는 박물관 소장품만 다루고 도서관·기록 레코드는 포함하지 않아요. 기관 기록(아카이브) 데이터 서비스는 앞으로 제공할 계획이라고 해요."
+ },
+ {
+  "id": "5625f780a7",
+  "name": "The Met Collection API·Open Access 데이터셋",
+  "org": "The Metropolitan Museum of Art",
+  "orgIds": [
+   "met-museum"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://metmuseum.github.io/",
+  "serviceUrl": "https://www.metmuseum.org/art/collection",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON",
+   "CSV"
+  ],
+  "terms": "Open Access 데이터 CC0",
+  "summary": "메트로폴리탄 미술관 소장품 47만여 건의 메타데이터와 퍼블릭 도메인 고해상도 이미지 링크를 REST API로 받을 수 있고, 전체 목록은 GitHub의 CSV 데이터셋으로 내려받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "초당 80건 이하로 요청해 달라고 해요. 기존 /v1/search는 2026-10-01 폐지 예정으로 안내돼 /v1.1/search로 옮겨야 해요."
+ },
+ {
+  "id": "115718eb65",
+  "name": "Harvard Art Museums API",
+  "org": "Harvard Art Museums",
+  "orgIds": [
+   "harvard-art-museums"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://harvardartmuseums.org/collections/api",
+  "serviceUrl": "https://harvardartmuseums.org/collections",
+  "auth": "승인 필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "",
+  "summary": "하버드 미술관 소장품, 인물, 전시, 출판물, 전시실 정보를 JSON REST API로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "모든 요청에 apikey가 필요하고 키는 신청서로 요청해요. 비용 여부와 이용 약관 세부는 확인하지 못했어요. 상세 문서는 GitHub(harvardartmuseums/api-docs)에 있어요."
+ },
+ {
+  "id": "669406bc8b",
+  "name": "V&A Collections API v2",
+  "org": "Victoria and Albert Museum",
+  "orgIds": [
+   "victoria-and-albert-museum"
+  ],
+  "country": "영국",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://developers.vam.ac.uk/",
+  "serviceUrl": "https://collections.vam.ac.uk/",
+  "auth": "미확인",
+  "dataFormat": [
+   "JSON",
+   "CSV"
+  ],
+  "terms": "V&A 이용 약관(특히 9조)에 따름",
+  "summary": "V&A 소장품 레코드 100만여 건과 이미지 50만여 건의 메타데이터를 JSON·CSV로 조회하고, 이미지는 IIIF Image API로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "문서에서 키 필요 여부 문구를 찾지 못했지만 api.vam.ac.uk/v2/objects/search 요청은 키 없이 JSON으로 응답했어요. 2009년판 구 API도 아직 열려 있어요."
+ },
+ {
+  "id": "7925055e6e",
+  "name": "Cleveland Museum of Art Open Access API",
+  "org": "The Cleveland Museum of Art",
+  "orgIds": [
+   "cleveland-museum-of-art"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://openaccess-api.clevelandart.org/",
+  "serviceUrl": "https://www.clevelandart.org/art/collection/search",
+  "auth": "미확인",
+  "dataFormat": [
+   "JSON",
+   "CSV"
+  ],
+  "terms": "CC0",
+  "summary": "클리블랜드 미술관 작품 레코드 6만 4천여 건과 3만 7천여 점의 이미지 링크를 API로 검색하고, 전체 데이터셋을 GitHub에서 JSON·CSV로 내려받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "문서에 키 관련 문구는 없었고 /api/artworks/ 요청은 키 없이 응답했어요. 문서 스스로 '작업 중'이라고 밝히고 있어요."
+ },
+ {
+  "id": "4d0e4b4776",
+  "name": "Art Institute of Chicago API·데이터 덤프",
+  "org": "Art Institute of Chicago",
+  "orgIds": [
+   "art-institute-of-chicago"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "박물관·미술관"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://api.artic.edu/docs/",
+  "serviceUrl": "https://www.artic.edu/collection",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "데이터 대부분 CC0, 일부 설명문 CC BY",
+  "summary": "시카고 미술관 소장품, 전시, 출판물 등 공개 데이터를 JSON REST API로 받고, 매주 갱신되는 전체 데이터 덤프도 내려받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "덤프는 GitHub(art-institute-of-chicago/api-data)로 안내돼요."
+ },
+ {
+  "id": "34fa20fd46",
+  "name": "Common Crawl 웹 크롤 데이터",
+  "org": "Common Crawl Foundation",
+  "orgIds": [
+   "common-crawl"
+  ],
+  "country": "미국",
+  "region": "해외",
+  "domain": [
+   "웹 아카이브",
+   "연구데이터"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://commoncrawl.org/get-started",
+  "serviceUrl": "https://index.commoncrawl.org/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "WARC"
+  ],
+  "terms": "Common Crawl 이용 약관(Terms of Use) 적용",
+  "summary": "웹 전체를 주기적으로 수집한 크롤 데이터를 WARC(원본), WAT(메타데이터), WET(추출 텍스트) 파일로 HTTP(S) 또는 AWS S3에서 받을 수 있고, URL 색인으로 특정 페이지를 찾을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "기관이 보존 목적으로 수집한 웹 아카이브와 달리 연구·분석용 대량 크롤이라 선별 기준이 달라요."
+ },
+ {
+  "id": "e9b0e17aa3",
+  "name": "Arquivo.pt API (전문·URL 검색, CDX, Memento)",
+  "org": "Arquivo.pt (FCT)",
+  "orgIds": [
+   "arquivo-pt"
+  ],
+  "country": "포르투갈",
+  "region": "해외",
+  "domain": [
+   "웹 아카이브"
+  ],
+  "access": [
+   "API",
+   "대량 내려받기"
+  ],
+  "docUrl": "https://arquivo.pt/api",
+  "serviceUrl": "https://arquivo.pt/",
+  "auth": "키 불필요",
+  "dataFormat": [
+   "JSON"
+  ],
+  "terms": "API별 사용 한도 준수(초과 시 IP 영구 차단)",
+  "summary": "포르투갈 웹 아카이브에 보존된 웹페이지를 전문 검색 API, 이미지 검색 API, CDX 서버, Memento API로 조회할 수 있어요. 대량 내려받기와 Bulk CDXJ API도 안내돼요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-15",
+  "notes": "키 불필요는 textsearch, cdx 요청이 키 없이 응답한 결과 기준이에요. 한도를 넘으면 IP가 영구 차단된다고 경고해요."
+ }
+]

@@ -40,6 +40,7 @@
       <a href="#ai">AI 모델</a>
       <a href="#archive">사례 아카이브</a>
       <a href="#makers">만든 사람·조직</a>
+      <a href="#data">데이터·API</a>
       <a href="#feedback" class="menu-only" id="menuFeedback">의견 보내기</a>
       <span class="nav-sep" aria-hidden="true"></span>
       <a href="#credit" class="nav-credit en" id="creditOpen" aria-haspopup="dialog">Credit</a>
@@ -194,6 +195,7 @@
           <p class="case-summary" id="dSummary"></p>
           <div class="tags" id="dTags"></div>
           <a class="glass-btn solid" id="dLink" href="#" target="_blank" rel="noopener">원문 보기 <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+          <button class="data-link" type="button" id="dData" hidden></button>
         </div>
         <aside class="case-side" id="dMakers"></aside>
       </div>
@@ -232,13 +234,43 @@
       <p class="empty" id="cpEmpty" hidden>조건에 맞는 사례가 없어요. 검색어나 조건을 바꿔 보세요.</p>
     </div>
     </section>
+
+    <section id="dataView" class="view cat-view data-view" hidden aria-labelledby="dsTitle">
+      <button class="case-back" type="button" id="dsBack"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>처음으로</button>
+    <div class="case-inner cp-inner">
+      <header class="cp-head ds-head">
+        <p class="cp-en en">Data &amp; APIs</p>
+        <h1 id="dsTitle">데이터·API</h1>
+        <p class="ds-lede">기록·아카이브, 도서관, 박물관, 문화유산 분야에서 AI 작업에 쓸 수 있는 데이터 출처를 모았어요. 공개 API, AI 도구가 바로 붙는 MCP 서버, 통째로 내려받을 수 있는 데이터를 함께 볼 수 있어요. AI를 적용한 사례는 '사례 아카이브'에 따로 모아 두었어요.</p>
+      </header>
+      <form class="search glass cp-search" id="dsForm" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="dsQ" type="search" placeholder="이름·기관·주제로 찾기" autocomplete="off" aria-label="데이터·API 검색">
+      </form>
+      <div class="cp-filters ds-filters" id="dsFilters"></div>
+      <div class="cp-tools" id="dsTools">
+        <p id="dsCount"></p>
+        <button class="glass-btn filter-open ds-filter-open" type="button" id="dsFilterOpen" aria-haspopup="dialog">필터</button>
+        <div class="sort plain-select">
+          <label for="dsSort" class="sr">정렬</label>
+          <select id="dsSort">
+            <option value="name">이름순</option>
+            <option value="country">국내 먼저</option>
+            <option value="checked">최근 확인순</option>
+          </select>
+        </div>
+      </div>
+      <div class="src-grid" id="dsGrid"></div>
+      <p class="empty" id="dsEmpty" hidden>조건에 맞는 데이터 출처가 없어요. 검색어나 조건을 바꿔 보세요.</p>
+    </div>
+    </section>
   </main>
 
   <footer class="footer">
     <div class="foot-top">
       <p class="foot-word en">RAX<span>.</span></p>
       <div class="foot-links">
-        <a href="#top">질문하기</a><a href="#archive">사례 아카이브</a>
+        <a href="#top">질문하기</a><a href="#archive">사례 아카이브</a><a href="#data">데이터·API</a>
         <a id="footerSubmit" href="#submit">사례 제보</a>
         <a id="footerFeedback" href="#feedback">의견 보내기</a>
         <a href="https://github.com/hyeji-simulacre/rax" target="_blank" rel="noopener">GitHub</a>

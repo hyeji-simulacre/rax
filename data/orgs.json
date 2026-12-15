@@ -2864,5 +2864,161 @@
     "url": "https://www.library.ca.gov"
    }
   ]
+ },
+ {
+  "id": "end-of-term-web-archive",
+  "name": "End of Term Web Archive",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://eotarchive.org/"
+   }
+  ]
+ },
+ {
+  "id": "national-museum-of-korea",
+  "name": "국립중앙박물관",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "e뮤지엄",
+    "url": "https://www.emuseum.go.kr/main"
+   }
+  ]
+ },
+ {
+  "id": "nikl",
+  "name": "국립국어원",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "우리말샘",
+    "url": "https://opendict.korean.go.kr/"
+   }
+  ]
+ },
+ {
+  "id": "kcisa",
+  "name": "한국문화정보원",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "문화포털",
+    "url": "https://www.culture.go.kr/"
+   }
+  ]
+ },
+ {
+  "id": "deutsche-digitale-bibliothek",
+  "name": "Deutsche Digitale Bibliothek",
+  "type": "공공기관",
+  "country": "독일",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.deutsche-digitale-bibliothek.de/"
+   }
+  ]
+ },
+ {
+  "id": "kalliope-verbund",
+  "name": "Kalliope-Verbund",
+  "type": "공공기관",
+  "country": "독일",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://kalliope-verbund.info/"
+   }
+  ]
+ },
+ {
+  "id": "wellcome-collection",
+  "name": "Wellcome Collection",
+  "type": "공공기관",
+  "country": "영국",
+  "links": [
+   {
+    "label": "소장품",
+    "url": "https://wellcomecollection.org/collections"
+   }
+  ]
+ },
+ {
+  "id": "met-museum",
+  "name": "The Metropolitan Museum of Art",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "Open Access",
+    "url": "https://metmuseum.github.io/"
+   }
+  ]
+ },
+ {
+  "id": "victoria-and-albert-museum",
+  "name": "Victoria and Albert Museum",
+  "type": "공공기관",
+  "country": "영국",
+  "links": [
+   {
+    "label": "소장품",
+    "url": "https://collections.vam.ac.uk/"
+   }
+  ]
+ },
+ {
+  "id": "cleveland-museum-of-art",
+  "name": "The Cleveland Museum of Art",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "소장품",
+    "url": "https://www.clevelandart.org/art/collection/search"
+   }
+  ]
+ },
+ {
+  "id": "art-institute-of-chicago",
+  "name": "Art Institute of Chicago",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "소장품",
+    "url": "https://www.artic.edu/collection"
+   }
+  ]
+ },
+ {
+  "id": "common-crawl",
+  "name": "Common Crawl Foundation",
+  "type": "개인·커뮤니티",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://commoncrawl.org/"
+   }
+  ]
+ },
+ {
+  "id": "arquivo-pt",
+  "name": "Arquivo.pt",
+  "type": "공공기관",
+  "country": "포르투갈",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://arquivo.pt/"
+   }
+  ]
  }
 ]

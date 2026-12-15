@@ -306,7 +306,9 @@
 
     if ($("#filterSheet").open) renderSheet();
   }
+  let sheetMode = "archive";
   function renderSheet() {
+    if (sheetMode === "data") { renderDataSheet(); return; }
     $("#fsBody").innerHTML = GROUPS.map(g => `<div class="fs-group"><p>${esc(g.label)}</p><div class="fs-opts">
       ${optionsOf(g).filter(([o, n]) => n || valOf(g.field) === o).map(([o, n]) => `<button class="chip" type="button" data-ff="${g.field}" data-val="${esc(o)}" data-toggle="1" aria-pressed="${valOf(g.field) === o}">${esc(o)}<span class="c">${n}</span></button>`).join("")}
     </div></div>`).join("");
@@ -735,7 +737,12 @@
     return `<span class="ai-meta">${types.map(t => `<span class="pill ai">${esc(t)}</span>`).join("")}${ms.map(m => `<span class="pill mdl">${esc(m)}</span>`).join("")}${note ? `<span class="pill nd">${note}</span>` : ""}</span>`;
   }
   function openDetail(id, { push = true } = {}) {
-    const it = cases.find(c => c.id === id); if (!it) return;
+    const it = cases.find(c => c.id === id);
+    if (!it) {
+      // 데이터·API 메뉴로 옮긴 예전 사례 주소는 그 항목으로 보낸다
+      loadSources().then(() => { const m = sources.find(x => (x.formerCaseIds || []).includes(id)); if (m) openData({ focus: m.id, push }).then(() => { if (!push) history.replaceState(history.state, "", `#data=${encodeURIComponent(m.id)}`); }); });
+      return;
+    }
     const img = imageFor(it), dc = $("#dCover");
     dc.hidden = !img;
     dc.innerHTML = img ? `<img src="${esc(img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.hidden=true">` : "";
@@ -746,6 +753,10 @@
     $("#dSummary").textContent = it.summary;
     $("#dTags").innerHTML = (it.tags || []).map(t => `<span>${esc(t)}</span>`).join("");
     $("#dLink").href = it.url;
+    const srcs = SRC_OF_CASE[it.id] || [];
+    $("#dData").hidden = !srcs.length;
+    $("#dData").innerHTML = srcs.length ? `데이터·API 메뉴에서 보기 →` : "";
+    $("#dData").dataset.srcId = srcs[0]?.id || "";
 
     // 만든 사람·조직: 이름, 종류·나라, 모아 둔 주소들, 이 사람·조직의 사례 보기
     const makers = makersOf(it);
@@ -819,20 +830,118 @@
     if (push) history.pushState({ view: 1 }, "", `#cat=${encodeURIComponent(key)}`);
   }
   const closeCat = leaveView;
+  // ---------- 데이터·API (전체 화면, 주소 #data 또는 #data=아이디) ----------
+  // AI 작업에 쓸 수 있는 외부 데이터 출처: 공개 API, MCP 서버, 대량 내려받기. data/sources.json
+  let sources = [], SRC_OF_CASE = {}, srcLoad = null;
+  const SRC_FACETS = [
+    { field: "access", label: "방식", values: ["API", "MCP", "대량 내려받기"] },
+    { field: "region", label: "지역", values: ["국내", "해외"] },
+    { field: "domain", label: "분야", values: [] },
+    { field: "auth", label: "인증", values: ["키 불필요", "키 필요(무료 신청)", "승인 필요", "미확인"] },
+  ];
+  const ds = { q: "", access: null, region: null, domain: null, auth: null, sort: "name", focus: null };
+  const srcHas = (it, f, v) => Array.isArray(it[f]) ? it[f].includes(v) : it[f] === v;
+  function loadSources() {
+    if (!srcLoad) srcLoad = fetch("data/sources.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : []).catch(() => []).then(list => {
+      sources = list.map(x => ({ ...x, _hay: [x.name, x.org, x.country, x.summary, x.notes, ...(x.domain || []), ...(x.access || []), ...(x.dataFormat || [])].join(" ").toLowerCase() }));
+      SRC_OF_CASE = {};
+      for (const x of sources) for (const id of [...(x.formerCaseIds || []), ...(x.relatedCaseIds || [])]) (SRC_OF_CASE[id] ||= []).push(x);
+      const dc = {}; for (const x of sources) for (const d of x.domain || []) dc[d] = (dc[d] || 0) + 1;
+      SRC_FACETS[2].values = Object.keys(dc).sort((a, b) => dc[b] - dc[a] || a.localeCompare(b, "ko"));
+      return sources;
+    });
+    return srcLoad;
+  }
+  function srcList({ ignore } = {}) {
+    const toks = tokenize(ds.q);
+    return sources.filter(it => {
+      for (const f of SRC_FACETS) if (ignore !== f.field && ds[f.field] && !srcHas(it, f.field, ds[f.field])) return false;
+      return !toks.length || toks.every(t => it._hay.includes(t));
+    });
+  }
+  const host = u => String(u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "");
+  function srcCardHTML(it) {
+    const rel = (it.relatedCaseIds || []).filter(id => cases.some(c => c.id === id));
+    const meta = [it.auth && it.auth !== "미확인" ? it.auth : "인증 미확인", (it.dataFormat || []).join(" · ")].filter(Boolean);
+    return `<article class="src-card${ds.focus === it.id ? " focus" : ""}" id="src-${esc(it.id)}">
+      <div class="src-top">${(it.access || []).map(a => `<span class="pill acc">${esc(a)}</span>`).join("")}
+        ${it.status && it.status !== "운영 중" ? `<span class="pill warn">${esc(it.status)}</span>` : ""}
+        <span class="src-where">${esc(it.country)}</span></div>
+      <h3>${esc(it.name)}</h3>
+      <p class="src-org">${esc(it.org)}${(it.domain || []).length ? ` · ${esc(it.domain.join(", "))}` : ""}</p>
+      <p class="src-sum">${esc(it.summary)}</p>
+      <p class="src-meta">${meta.map(esc).join("<i></i>")}</p>
+      ${it.terms ? `<p class="src-terms">이용 조건 · ${esc(it.terms)}</p>` : ""}
+      ${it.notes ? `<p class="src-note">${esc(it.notes)}</p>` : ""}
+      <div class="src-actions">
+        ${it.docUrl ? `<a class="glass-btn solid" href="${esc(it.docUrl)}" target="_blank" rel="noopener">${(it.access || []).includes("MCP") && !(it.access || []).includes("API") ? "설치 안내" : (it.access || []).length === 1 && it.access[0] === "대량 내려받기" ? "내려받기 안내" : "API 안내"} ↗</a>` : ""}
+        ${it.serviceUrl ? `<a class="glass-btn" href="${esc(it.serviceUrl)}" target="_blank" rel="noopener">서비스 보기 ↗</a>` : ""}
+        ${rel.length ? `<button class="src-rel" type="button" data-open="${esc(rel[0])}">관련 사례${rel.length > 1 ? ` ${rel.length}건` : ""} →</button>` : ""}
+      </div>
+      <p class="src-check">${it.checkedAt ? `${esc(it.checkedAt.replace(/-/g, "."))} 확인` : "확인일 없음"}${it.serviceUrl || it.docUrl ? ` · ${esc(host(it.serviceUrl || it.docUrl))}` : ""}</p>
+    </article>`;
+  }
+  function srcFilterRows(attr) {
+    return SRC_FACETS.map(f => {
+      const pool = srcList({ ignore: f.field });
+      const opts = f.values.map(v => [v, pool.filter(x => srcHas(x, f.field, v)).length]).filter(([v, n]) => n || ds[f.field] === v);
+      if (!opts.length) return "";
+      return [f, opts];
+    }).filter(Boolean).map(([f, opts]) => attr === "sheet"
+      ? `<div class="fs-group"><p>${esc(f.label)}</p><div class="fs-opts">${opts.map(([v, n]) => `<button class="chip" type="button" data-dsf="${f.field}" data-val="${esc(v)}" aria-pressed="${ds[f.field] === v}">${esc(v)}<span class="c">${n}</span></button>`).join("")}</div></div>`
+      : `<div class="cp-row"><span class="cp-label">${esc(f.label)}</span><div class="cp-opts">
+        <button class="chip" type="button" data-dsf="${f.field}" data-val="" aria-pressed="${!ds[f.field]}">전체</button>
+        ${opts.map(([v, n]) => `<button class="chip" type="button" data-dsf="${f.field}" data-val="${esc(v)}" aria-pressed="${ds[f.field] === v}">${esc(v)}<span class="c">${n}</span></button>`).join("")}
+      </div></div>`).join("");
+  }
+  function renderData() {
+    $("#dsTitle").innerHTML = `데이터·API<span>${sources.length}</span>`;
+    $("#dsFilters").innerHTML = srcFilterRows("row");
+    const by = {
+      name: (a, b) => nameGroup(a.name) - nameGroup(b.name) || a.name.localeCompare(b.name, "ko", { sensitivity: "base" }),
+      checked: (a, b) => (b.checkedAt || "").localeCompare(a.checkedAt || ""),
+      country: (a, b) => (a.region === "국내" ? 0 : 1) - (b.region === "국내" ? 0 : 1) || a.country.localeCompare(b.country, "ko") || a.name.localeCompare(b.name, "ko"),
+    };
+    const list = srcList().sort(by[ds.sort] || by.name);
+    const parts = SRC_FACETS.map(f => ds[f.field]).filter(Boolean);
+    if (ds.q) parts.push(`'${ds.q}'`);
+    const nf = parts.length - (ds.q ? 1 : 0);
+    $("#dsFilterOpen").innerHTML = `필터${nf ? `<span class="n">${nf}</span>` : ""}`;
+    $("#dsCount").textContent = `${parts.length ? parts.join(" · ") + ", " : ""}${list.length}곳`;
+    $("#dsGrid").innerHTML = list.map(srcCardHTML).join("");
+    $("#dsEmpty").hidden = list.length > 0;
+    if ($("#filterSheet").open && sheetMode === "data") renderDataSheet();
+  }
+  function renderDataSheet() {
+    $("#fsBody").innerHTML = srcFilterRows("sheet");
+    $("#fsDone").textContent = `${srcList().length}곳 보기`;
+  }
+  async function openData({ focus = null, push = true } = {}) {
+    await loadSources();
+    ds.focus = focus;
+    if (focus) Object.assign(ds, { q: "", access: null, region: null, domain: null, auth: null });
+    $("#dsQ").value = ds.q;
+    renderData();
+    showView("data");
+    if (push) history.pushState({ view: 1 }, "", focus ? `#data=${encodeURIComponent(focus)}` : "#data");
+    if (focus) requestAnimationFrame(() => { const el = document.getElementById("src-" + focus); if (el) goTo(el); });
+  }
+  const dataFromHash = () => { const m = /^#data(?:=(.+))?$/.exec(location.hash); return m ? { focus: m[1] ? decodeURIComponent(m[1]) : null } : null; };
+
   // ---------- 서브페이지 전환: 처음 화면 섹션을 숨기고 사례/카테고리 페이지만 보여 준다 ----------
   let homeY = 0, inView = null;
   function showView(name) {
     if (!inView) homeY = scrollY;
     inView = name;
     document.body.classList.add("in-view");
-    $("#caseView").hidden = name !== "case"; $("#catView").hidden = name !== "cat";
+    $("#caseView").hidden = name !== "case"; $("#catView").hidden = name !== "cat"; $("#dataView").hidden = name !== "data";
     if (lenis) lenis.scrollTo(0, { immediate: true }); else scrollTo(0, 0);
   }
   function showHome(restore = true) {
     if (!inView) return;
     inView = null;
     document.body.classList.remove("in-view");
-    $("#caseView").hidden = $("#catView").hidden = true;
+    $("#caseView").hidden = $("#catView").hidden = $("#dataView").hidden = true;
     if (restore) requestAnimationFrame(() => { if (lenis) lenis.scrollTo(homeY, { immediate: true }); else scrollTo(0, homeY); });
   }
   function leaveView() {
@@ -840,8 +949,9 @@
     else { showHome(); history.replaceState(null, "", location.pathname); }
   }
   function route() {
-    const id = caseFromHash(), cat = catFromHash();
-    if (id) openDetail(id, { push: false });
+    const id = caseFromHash(), cat = catFromHash(), dt = dataFromHash();
+    if (dt) openData({ focus: dt.focus, push: false });
+    else if (id) openDetail(id, { push: false });
     else if (cat) { if (inView !== "cat" || cp.cat !== cat) openCat(cat, { push: false }); else showView("cat"); }
     else showHome();
   }
@@ -925,13 +1035,32 @@
     // 모바일 필터 판: 열려 있는 동안 뒤 화면 스크롤(Lenis)을 멈춰 터치가 판 안에서만 동작하게 한다
     const sheet = $("#filterSheet");
     $("#filterOpen").addEventListener("click", () => {
-      renderSheet(); sheet.showModal();
+      sheetMode = "archive"; renderSheet(); sheet.showModal();
       document.documentElement.classList.add("sheet-open"); if (lenis) lenis.stop();
     });
     sheet.addEventListener("close", () => { document.documentElement.classList.remove("sheet-open"); if (lenis) lenis.start(); });
     $("#fsClose").addEventListener("click", () => sheet.close());
-    $("#fsDone").addEventListener("click", () => { sheet.close(); goTo("#grid"); });
-    $("#fsReset").addEventListener("click", () => clearFilter("all"));
+    $("#fsDone").addEventListener("click", () => { sheet.close(); goTo(sheetMode === "data" ? "#dsTools" : "#grid"); });
+    $("#fsReset").addEventListener("click", () => {
+      if (sheetMode === "data") { Object.assign(ds, { access: null, region: null, domain: null, auth: null }); renderData(); }
+      else clearFilter("all");
+    });
+    // 데이터·API
+    $("#dsFilterOpen").addEventListener("click", () => {
+      sheetMode = "data"; renderDataSheet(); sheet.showModal();
+      document.documentElement.classList.add("sheet-open"); if (lenis) lenis.stop();
+    });
+    document.addEventListener("click", e => {
+      const b = e.target.closest("[data-dsf]"); if (!b) return;
+      const f = b.dataset.dsf, v = b.dataset.val || null;
+      ds[f] = b.closest("#fsBody") && ds[f] === v ? null : v; ds.focus = null;
+      renderData();
+    });
+    $("#dsBack").addEventListener("click", leaveView);
+    $("#dsForm").addEventListener("submit", e => { e.preventDefault(); $("#dsQ").blur(); });
+    $("#dsQ").addEventListener("input", e => { ds.q = e.target.value.trim(); ds.focus = null; renderData(); });
+    $("#dsSort").addEventListener("change", e => { ds.sort = e.target.value; renderData(); });
+    $("#dData").addEventListener("click", () => { const id = $("#dData").dataset.srcId; if (id) openData({ focus: id }); });
     $("#filterSheet").addEventListener("click", e => { if (e.target === $("#filterSheet")) $("#filterSheet").close(); });
     $("#grid").addEventListener("click", e => { if (e.target.closest(".org-link")) return; const c = e.target.closest(".card"); if (c) openDetail(c.dataset.id); });
     $("#grid").addEventListener("keydown", e => { if (e.key === "Enter") { const c = e.target.closest(".card"); if (c) openDetail(c.dataset.id); } });
@@ -950,11 +1079,16 @@
       const h = $(".site-head"), mb = $("#menuBtn");
       h.classList.remove("menu-open"); mb.setAttribute("aria-expanded", "false"); mb.setAttribute("aria-label", "메뉴 열기");
     }, true);
+    // '데이터·API' 링크는 전체 화면 목록을 연다
+    document.addEventListener("click", e => {
+      const a = e.target.closest('a[href="#data"]'); if (!a) return;
+      e.preventDefault(); e.stopPropagation(); openData();
+    }, true);
     // 서브페이지에서 머리말·꼬리말의 #링크를 누르면 처음 화면으로 돌아가 그 위치로 간다
     document.addEventListener("click", e => {
       const a = e.target.closest('a[href^="#"], a.logo'); if (!a || !inView) return;
       const href = a.getAttribute("href");
-      if (/^#(submit|feedback|case=|cat=)/.test(href || "")) return;
+      if (/^#(submit|feedback|case=|cat=|data)/.test(href || "")) return;
       e.preventDefault(); e.stopPropagation();
       showHome(false); history.pushState(null, "", location.pathname);
       const t = href && href.startsWith("#") && href.length > 1 ? $(href) : null;
@@ -1049,7 +1183,8 @@
   }
 
   function bindSubmit() {
-    $("#submitCat").insertAdjacentHTML("beforeend", CATS.map(c => `<option>${esc(c.key)}</option>`).join(""));
+    $("#submitCat").insertAdjacentHTML("beforeend", CATS.map(c => `<option>${esc(c.key)}</option>`).join("")
+      + `<option value="데이터·API">데이터·API 제보 (공개 API·MCP·내려받기)</option>`);
     $("#submitLink").addEventListener("click", openSubmit);
     $("#footerSubmit").addEventListener("click", openSubmit);
     if (location.hash === "#submit") setTimeout(openSubmit, 300);
@@ -1130,8 +1265,10 @@
     if (location.search) history.replaceState(null, "", location.pathname + location.hash);
     const g0 = guides.find(x => x.id === gp);
     if (g0) startAsk(g0.q, g0);
-    const c0 = caseFromHash(), k0 = catFromHash();
-    if (c0) { history.replaceState(null, "", location.pathname); openDetail(c0); }
+    loadSources();
+    const c0 = caseFromHash(), k0 = catFromHash(), d0 = dataFromHash();
+    if (d0) { history.replaceState(null, "", location.pathname); openData({ focus: d0.focus }); }
+    else if (c0) { history.replaceState(null, "", location.pathname); openDetail(c0); }
     else if (k0) { history.replaceState(null, "", location.pathname); openCat(k0); }
   }
   init();
