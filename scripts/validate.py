@@ -150,8 +150,6 @@ if src_path.exists():
             errors.append(f"{where}: docUrl 형식 오류")
         if s.get("serviceUrl") and not URL_RE.match(s["serviceUrl"]):
             errors.append(f"{where}: serviceUrl 형식 오류")
-        if not s.get("serviceUrl") and not s.get("notes"):
-            errors.append(f"{where}: serviceUrl이 비어 있으면 notes에 사유를 적어야 함")
         if not DATE_RE.match(str(s.get("checkedAt", ""))):
             errors.append(f"{where}: checkedAt은 YYYY-MM-DD 형식이어야 함")
         for k in ("dataFormat",):

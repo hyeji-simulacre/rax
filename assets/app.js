@@ -837,7 +837,7 @@
     { field: "access", label: "방식", values: ["API", "MCP", "대량 내려받기"] },
     { field: "region", label: "지역", values: ["국내", "해외"] },
     { field: "domain", label: "분야", values: [] },
-    { field: "auth", label: "인증", values: ["키 불필요", "키 필요(무료 신청)", "승인 필요", "미확인"] },
+    { field: "auth", label: "인증", values: ["키 불필요", "키 필요(무료 신청)", "승인 필요"] },
   ];
   const ds = { q: "", access: null, region: null, domain: null, auth: null, sort: "name", focus: null };
   const srcHas = (it, f, v) => Array.isArray(it[f]) ? it[f].includes(v) : it[f] === v;
@@ -862,15 +862,14 @@
   const host = u => String(u || "").replace(/^https?:\/\/(www\.)?/, "").replace(/\/.*$/, "");
   function srcCardHTML(it) {
     const rel = (it.relatedCaseIds || []).filter(id => cases.some(c => c.id === id));
-    const meta = [it.auth && it.auth !== "미확인" ? it.auth : "인증 미확인", (it.dataFormat || []).join(" · ")].filter(Boolean);
+    const meta = [it.auth && it.auth !== "미확인" ? it.auth : "", (it.dataFormat || []).join(" · ")].filter(Boolean);
     return `<article class="src-card${ds.focus === it.id ? " focus" : ""}" id="src-${esc(it.id)}">
       <div class="src-top">${(it.access || []).map(a => `<span class="pill acc">${esc(a)}</span>`).join("")}
-        ${it.status && it.status !== "운영 중" ? `<span class="pill warn">${esc(it.status)}</span>` : ""}
         <span class="src-where">${esc(it.country)}</span></div>
       <h3>${esc(it.name)}</h3>
       <p class="src-org">${esc(it.org)}${(it.domain || []).length ? ` · ${esc(it.domain.join(", "))}` : ""}</p>
       <p class="src-sum">${esc(it.summary)}</p>
-      <p class="src-meta">${meta.map(esc).join("<i></i>")}</p>
+      ${meta.length ? `<p class="src-meta">${meta.map(esc).join("<i></i>")}</p>` : ""}
       ${it.terms ? `<p class="src-terms">이용 조건 · ${esc(it.terms)}</p>` : ""}
       ${it.notes ? `<p class="src-note">${esc(it.notes)}</p>` : ""}
       <div class="src-actions">
@@ -878,7 +877,6 @@
         ${it.serviceUrl ? `<a class="glass-btn" href="${esc(it.serviceUrl)}" target="_blank" rel="noopener">서비스 보기 ↗</a>` : ""}
         ${rel.length ? `<button class="src-rel" type="button" data-open="${esc(rel[0])}">관련 사례${rel.length > 1 ? ` ${rel.length}건` : ""} →</button>` : ""}
       </div>
-      <p class="src-check">${it.checkedAt ? `${esc(it.checkedAt.replace(/-/g, "."))} 확인` : "확인일 없음"}${it.serviceUrl || it.docUrl ? ` · ${esc(host(it.serviceUrl || it.docUrl))}` : ""}</p>
     </article>`;
   }
   function srcFilterRows(attr) {

@@ -1237,7 +1237,6 @@ body::before, body::after { max-width: 100%; }
 .src-top { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .src-top .pill { padding: 4px 10px; font-size: 12px; }
 .src-top .pill.acc { background: #eef0fb; border-color: transparent; color: #3b4cc0; font-weight: 600; }
-.src-top .pill.warn { background: #fff4e5; border-color: transparent; color: #a15c00; font-weight: 600; }
 .src-where { margin-left: auto; font: 500 13px var(--ko); color: var(--ink-3); }
 .src-card h3 { margin: 6px 0 0; font: 700 18px/1.4 var(--ko); letter-spacing: -.025em; color: #0f1115; word-break: keep-all; }
 .src-org { margin: 0; font: 500 13.5px/1.5 var(--ko); color: var(--ink-3); }
@@ -1249,7 +1248,6 @@ body::before, body::after { max-width: 100%; }
 .src-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: auto; padding-top: 10px; }
 .src-actions .glass-btn { height: 38px; padding: 0 14px; font-size: 14px; }
 .src-rel { border: 0; background: none; padding: 6px 2px; font: 600 14px var(--ko); color: #3b4cc0; cursor: pointer; }
-.src-check { margin: 2px 0 0; font: 400 12px var(--ko); color: #8a909c; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .data-link { display: inline-flex; margin: 14px 0 0 12px; border: 0; background: none; padding: 6px 0; font: 600 15px var(--ko); color: #3b4cc0; cursor: pointer; }
 .data-link[hidden] { display: none; }
 @media (max-width: 960px) { .src-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
