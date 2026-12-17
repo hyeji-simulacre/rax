@@ -131,7 +131,8 @@ if src_path.exists():
     for s in sources:
         where = f"source {s.get('id', '?')}"
         for k in SRC_REQUIRED:
-            if s.get(k) in (None, "", []):
+            # 여러 기관을 묶은 모음 카드는 orgIds가 빈 배열일 수 있다
+            if s.get(k) is None or s.get(k) == "" or (s.get(k) == [] and k != "orgIds"):
                 errors.append(f"{where}: '{k}' 누락")
         if s.get("id") in sids:
             errors.append(f"{where}: 중복 id")

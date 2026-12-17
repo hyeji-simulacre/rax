@@ -3020,5 +3020,114 @@
     "url": "https://arquivo.pt/"
    }
   ]
+ },
+ {
+  "id": "ktv",
+  "name": "한국정책방송원",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.ktv.go.kr"
+   }
+  ]
+ },
+ {
+  "id": "seoul-archives",
+  "name": "서울기록원",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://archives.seoul.go.kr"
+   }
+  ]
+ },
+ {
+  "id": "gyeongnam-archives",
+  "name": "경상남도기록원",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "independence-hall",
+  "name": "독립기념관",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "nfm",
+  "name": "국립민속박물관",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.nfm.go.kr"
+   }
+  ]
+ },
+ {
+  "id": "gogung",
+  "name": "국립고궁박물관",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.gogung.go.kr"
+   }
+  ]
+ },
+ {
+  "id": "nihc",
+  "name": "국립무형유산원",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.nihc.go.kr"
+   }
+  ]
+ },
+ {
+  "id": "much",
+  "name": "대한민국역사박물관",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "mpva",
+  "name": "국가보훈부",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "womens-history-hall",
+  "name": "여성사전시관",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "ulsan-city",
+  "name": "울산광역시",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "arko-arts-archive",
+  "name": "아르코예술기록원",
+  "type": "공공기관",
+  "country": "대한민국",
+  "links": []
  }
 ]
