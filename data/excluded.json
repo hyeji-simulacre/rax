@@ -943,5 +943,35 @@
   "url": "https://www.capgemini.com/nl-nl/nieuws/client-stories/amsterdam-brengt-750-jaar-aan-geschiedenis-tot-leven-met-ai/",
   "reason": "기사·발표: 업체(Capgemini) 홍보 사례로 공개 시기·운영 현황·이용 규모가 확인되지 않음. 기관 자체 발표를 찾으면 다시 검토",
   "date": "2026-12-13"
+ },
+ {
+  "url": "https://library.pref.yamaguchi.lg.jp/ai-ref-poc/",
+  "reason": "기사·발표: 야마구치현립도서관 'AI司書SHIORI' 실증실험(2026-12-14~2027-01-22) 시작 안내로 아직 결과가 없음. 실험 결과가 공개되면 다시 검토",
+  "date": "2026-12-21"
+ },
+ {
+  "url": "https://www.seoul.co.kr/news/economy/IT/2026/12/17/20261217500019",
+  "reason": "기사·발표: 파쇄 문서 AI 복원은 개인이 SNS에 올린 실험(문서 4건)으로 기관 도입·운영 사례가 아님",
+  "date": "2026-12-21"
+ },
+ {
+  "url": "https://www.news1.kr/local/daegu-gyeongbuk/6389919",
+  "reason": "기사·발표: 경북교육청 수기 학적기록물 전산화 완료 기사로 AI·OCR 활용 언급이 없음",
+  "date": "2026-12-21"
+ },
+ {
+  "url": "https://zdnet.co.kr/view/?no=20261216091853",
+  "reason": "기사·발표: 기업 수상 기사",
+  "date": "2026-12-21"
+ },
+ {
+  "url": "https://economicnewsbrasil.com.br/2026/12/16/ia-da-biblioteca-nacional/",
+  "reason": "기사·발표: 브라질 국립도서관재단의 AI 개발 의향서(협약) 체결 기사로 성과 전",
+  "date": "2026-12-21"
+ },
+ {
+  "url": "https://ai4lam.org/event/ai4lam-community-call-december-15-2026/",
+  "reason": "행사 안내: AI4LAM 커뮤니티 콜(2026-12-15) 발표 목록뿐이며 발표별 성과·수치가 공개되지 않음",
+  "date": "2026-12-21"
  }
 ]

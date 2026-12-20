@@ -2935,5 +2935,36 @@
   "status": "운영 중",
   "checkedAt": "2026-12-17",
   "notes": ""
+ },
+ {
+  "id": "bab2c43ce1",
+  "name": "nl-openapi-mcp",
+  "org": "rubatoyd",
+  "orgIds": [
+   "rubatoyd"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "도서관"
+  ],
+  "access": [
+   "MCP"
+  ],
+  "docUrl": "https://github.com/rubatoyd/nl-openapi-mcp",
+  "serviceUrl": "",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "CSV",
+   "JSON"
+  ],
+  "terms": "MIT(서버 코드)",
+  "summary": "국립중앙도서관 소장자료 검색 OpenAPI로 단행본·온라인자료의 서지, KDC 분류, 청구기호, 원문 제공 여부를 검색하고 xlsx/csv/json/sqlite로 내보내요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-21",
+  "relatedCaseIds": [
+   "bab2c43ce1"
+  ],
+  "notes": "국립중앙도서관 누리집에서 받은 인증키(NL_API_KEY)가 필요해요. API는 검색 한 번에 500건까지만 주므로 결과의 truncated·cap_hit 표시를 확인하세요. HTTP 전송 모드에는 인증이 없어 외부에 열지 말라고 안내해요."
  }
 ]
