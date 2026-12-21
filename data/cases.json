@@ -7907,5 +7907,195 @@
   ],
   "models": [],
   "modelDisclosure": "밝히지 않음"
+ },
+ {
+  "id": "a7f7f8144a",
+  "title": "Statement of Principles and Best Practices for Responsible AI Use in Libraries, Archives, and Museums (v1.0)",
+  "titleKo": "도서관·기록관·박물관의 책임 있는 AI 활용 원칙과 모범 실무 성명 1.0",
+  "org": "University of Utah / Boston Public Library / Yale Library",
+  "orgIds": [
+   "yale-library",
+   "university-of-utah",
+   "boston-public-library"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "보고서",
+  "category": "정책·가이드",
+  "summary": "유타대, 보스턴공공도서관, 예일대 도서관 실무자 4명이 도서관·기록관·박물관(LAM)이 AI를 책임 있게 쓰기 위한 원칙 12개와 모범 실무를 신뢰·주체성·지속가능성 세 기둥으로 정리해 2026년 12월 16일 Zenodo에 1.0판으로 공개했다. OCR·손글씨 인식·음성 전사 같은 기존 기계학습 도구와 생성형 AI를 모두 다루고, 기관 안에서 돌리는 모델과 상용·클라우드 서비스를 구분해 살핀다. Fantastic Futures 2026 워크숍에서 AI4LAM 참여자 의견을 받아 만들었고 CC BY 4.0으로 자유롭게 고쳐 쓸 수 있다.",
+  "tags": [
+   "AI 원칙",
+   "책임 있는 AI",
+   "AI4LAM",
+   "Fantastic Futures",
+   "CC BY"
+  ],
+  "url": "https://doi.org/10.5281/zenodo.25305634",
+  "aiTypes": [],
+  "models": [],
+  "modelDisclosure": "해당 없음"
+ },
+ {
+  "id": "b5d5ba21c1",
+  "title": "Ouija? Ouija? Ouija?: Reducing repetition and hallucination errors in archival OCR",
+  "titleKo": "19세기 신문 OCR에서 VLM의 반복·환각 오류 줄이기",
+  "org": "National Library of Scotland / University of Glasgow / UCL",
+  "orgIds": [
+   "national-library-of-scotland",
+   "university-of-glasgow"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "영국",
+  "year": 2026,
+  "format": "논문",
+  "category": "OCR·고문서",
+  "summary": "스코틀랜드국립도서관·글래스고대 등의 연구진이 19세기 심령주의 신문 'The Spiritualist'를 VLM 기반 OCR 모델 3종으로 읽으며 해상도·온도 설정을 바꿔 대규모로 시험했다. 오류의 대부분은 같은 글을 되풀이하는 반복 루프에서 나왔고, 루프가 생긴 부분만 온도 1로 5번 다시 읽자 240 DPI에서 문자오류율(CER)이 4.74%에서 1.97%로 58% 줄었으며 비용은 약 1.6% 늘었다. 큰 모델일수록 'Ouija' 같은 시대에 맞지 않는 단어를 지어내는 경향도 확인해 OUIJA 오류로 이름 붙였다.",
+  "tags": [
+   "VLM OCR",
+   "문자오류율",
+   "환각",
+   "역사 신문",
+   "스코틀랜드국립도서관"
+  ],
+  "url": "https://arxiv.org/abs/2612.29271",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "olmOCR2",
+   "LightOnOCR2",
+   "DeepSeek OCR 2"
+  ],
+  "modelDisclosure": "명시"
+ },
+ {
+  "id": "6af7c2ee57",
+  "title": "Dansk klimaprojekt vinder international innovationspris – 6000 skoleelever hjælper klimaforskere",
+  "titleKo": "덴마크 국립기록원, AI로 읽은 항해일지 기상관측 166만 건을 학생 6천 명이 게임으로 검수",
+  "org": "Rigsarkivet / DMI",
+  "orgIds": [
+   "rigsarkivet",
+   "dmi"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "덴마크",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "덴마크 국립기록원(Rigsarkivet)과 기상연구소(DMI)의 ROPEWALK 사업은 350년 넘는 항해일지 3만 1천 권(약 200만 쪽)을 디지털화하고, AI로 먼저 읽어 낸 기상관측 기록을 게임 'Klimamatch'로 사람이 검수하게 했다. 2025년 가을 7주 동안 7~10학년 253개 학급 6,050명이 관측값 1,664,622건을 확인·수정했고, 이 데이터는 DMI 기후모델에 쓰인다. 이 성과로 2026년 11월 EURBICA 혁신상을 받았으며, 보도자료에 AI 모델 이름과 정확도는 나오지 않는다.",
+  "tags": [
+   "항해일지",
+   "기상관측",
+   "크라우드소싱",
+   "손글씨 인식",
+   "EURBICA"
+  ],
+  "url": "https://via.ritzau.dk/pressemeddelelse/15286677/dansk-klimaprojekt-vinder-international-innovationspris-6000-skoleelever-hjaelper-klimaforskere",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
+ },
+ {
+  "id": "f61dd42119",
+  "title": "Digitising historical books at Mönchengladbach City Library",
+  "titleKo": "묀헨글라트바흐 시립도서관, Transkribus로 향토 장서를 직접 전문화해 679권 공개",
+  "org": "Stadtbibliothek Mönchengladbach / READ-COOP",
+  "orgIds": [
+   "stadtbibliothek-moenchengladbach",
+   "read-coop"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "독일",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "독일 묀헨글라트바흐 시립도서관 역사장서팀이 7만 권이 넘는 'Volksverein' 장서를 Transkribus로 자체 디지털화하고 있다. 장서의 활자에 맞춘 문자인식 모델을 직접 학습시켜 초벌 전사를 만들고 사람이 고친 뒤, 2026년 10월 기준 2,504권을 올려 679권을 검수·공개했다. 공개한 책은 Transkribus Sites에서 전문 검색이 되고 도서관 목록에서 바로 연결된다. Transkribus 운영사 블로그의 인터뷰 기사이며 정확도 수치는 밝히지 않았다.",
+  "tags": [
+   "Transkribus",
+   "공공도서관",
+   "향토자료",
+   "전문 검색",
+   "자체 모델 학습"
+  ],
+  "url": "https://www.transkribus.org/blog/digitising-historical-books-moenchengladbach-library",
+  "aiTypes": [
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Transkribus"
+  ],
+  "modelDisclosure": "명시"
+ },
+ {
+  "id": "6dbf0681ab",
+  "title": "AIくずし字認識アプリ「みを（miwo）」バージョン2",
+  "titleKo": "CODH, AI 초서체(구즈시지) 인식 앱 'miwo' 2판 공개",
+  "org": "ROIS-DS 人文学オープンデータ共同利用センター (CODH) / Sakana AI",
+  "orgIds": [
+   "codh",
+   "sakana-ai"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "일본",
+  "year": 2026,
+  "format": "사이트·서비스",
+  "category": "OCR·고문서",
+  "summary": "일본 CODH가 Sakana AI와 함께 고문서의 흘림 글씨(구즈시지)를 사진으로 찍으면 현대 글자로 바꿔 주는 무료 앱 miwo의 2판을 2026년 12월 4일 공개했다. 새 인식 모델 RURI는 학습에 쓰지 않은 27권 기준 글자 정확도 약 91%(필사본 약 90%, 한문 약 87%)이고 이전보다 약 9배 빠르다. 거대언어모델로 20개 언어 요약을 만들고, 연호 248개를 서기로 바꾸며, 글자 단위로 결과를 고칠 수 있다.",
+  "tags": [
+   "구즈시지",
+   "고문서",
+   "모바일 앱",
+   "무료",
+   "일본"
+  ],
+  "url": "https://codh.rois.ac.jp/miwo/v2/",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "생성형 LLM"
+  ],
+  "models": [
+   "RURI",
+   "Metom",
+   "Sakana Namazu",
+   "Evo-Ukiyoe-v2"
+  ],
+  "modelDisclosure": "명시"
+ },
+ {
+  "id": "bab2c43ce1",
+  "title": "nl-openapi-mcp",
+  "titleKo": "국립중앙도서관 소장자료 검색 OpenAPI MCP",
+  "org": "rubatoyd",
+  "orgIds": [
+   "rubatoyd"
+  ],
+  "orgType": "개인·커뮤니티",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2026,
+  "format": "MCP·API",
+  "apiType": "MCP",
+  "category": "검색·챗봇",
+  "summary": "국립중앙도서관 소장자료 검색 OpenAPI를 AI 에이전트에서 쓸 수 있게 만든 MCP 서버 겸 명령줄 도구다. 단행본·온라인자료의 서지, KDC 분류, 청구기호, 원문 제공 여부를 검색하고 여러 검색어 결과를 합쳐 xlsx·csv·json·sqlite로 저장한다. API가 한 번에 500건까지만 돌려주는데도 전체 건수는 더 크게 표시되는 함정을 알려 주는 표시를 넣었다. 같은 개발자의 국회도서관 MCP에 이은 도구다.",
+  "tags": [
+   "국립중앙도서관",
+   "MCP",
+   "소장자료 검색",
+   "KDC"
+  ],
+  "url": "https://github.com/rubatoyd/nl-openapi-mcp",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
  }
 ]

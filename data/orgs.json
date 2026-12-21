@@ -3129,5 +3129,72 @@
   "type": "공공기관",
   "country": "대한민국",
   "links": []
+ },
+ {
+  "id": "yale-library",
+  "name": "Yale Library",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://library.yale.edu"
+   }
+  ]
+ },
+ {
+  "id": "university-of-utah",
+  "name": "University of Utah",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.utah.edu"
+   }
+  ]
+ },
+ {
+  "id": "national-library-of-scotland",
+  "name": "National Library of Scotland",
+  "type": "공공기관",
+  "country": "영국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.nls.uk"
+   }
+  ]
+ },
+ {
+  "id": "dmi",
+  "name": "Danmarks Meteorologiske Institut (DMI)",
+  "type": "공공기관",
+  "country": "덴마크",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.dmi.dk"
+   }
+  ]
+ },
+ {
+  "id": "stadtbibliothek-moenchengladbach",
+  "name": "Stadtbibliothek Mönchengladbach",
+  "type": "공공기관",
+  "country": "독일",
+  "links": []
+ },
+ {
+  "id": "sakana-ai",
+  "name": "Sakana AI",
+  "type": "기업",
+  "country": "일본",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://sakana.ai"
+   }
+  ]
  }
 ]
