@@ -2484,7 +2484,7 @@
    "대량 내려받기"
   ],
   "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B8%B0%EB%A1%9D%EA%B4%80&dType=FILE",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.pa.go.kr",
   "auth": "미확인",
   "dataFormat": [
    "CSV"
@@ -2566,7 +2566,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EB%8F%85%EB%A6%BD%EA%B8%B0%EB%85%90%EA%B4%80&dType=API",
-  "serviceUrl": "",
+  "serviceUrl": "https://i815.or.kr",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "XML"
@@ -2682,7 +2682,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B5%AD%EB%A6%BD%EB%AC%B8%ED%99%94%EC%9C%A0%EC%82%B0%EC%97%B0%EA%B5%AC%EC%9B%90&dType=API",
-  "serviceUrl": "",
+  "serviceUrl": "https://portal.nrich.go.kr",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "JSON",
@@ -2711,7 +2711,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/data/3062575/openapi.do",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.much.go.kr",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "XML"
@@ -2739,7 +2739,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/data/15058996/openapi.do",
-  "serviceUrl": "",
+  "serviceUrl": "https://e-gonghun.mpva.go.kr",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "XML"
@@ -2766,7 +2766,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/data/15057812/openapi.do",
-  "serviceUrl": "",
+  "serviceUrl": "https://jsg.aks.ac.kr",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "XML"
@@ -2794,7 +2794,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/data/15078220/openapi.do",
-  "serviceUrl": "",
+  "serviceUrl": "http://eherstory.mogef.go.kr/",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "JSON",
@@ -2849,7 +2849,7 @@
    "대량 내려받기"
   ],
   "docUrl": "https://www.data.go.kr/data/15096601/fileData.do",
-  "serviceUrl": "",
+  "serviceUrl": "https://artsarchive.arko.or.kr/",
   "auth": "미확인",
   "dataFormat": [
    "RDF"
@@ -2983,7 +2983,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B5%AD%EB%A6%BD%EA%B5%AD%EC%96%B4%EC%9B%90&dType=API",
-  "serviceUrl": "",
+  "serviceUrl": "https://krdict.korean.go.kr",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "XML",
@@ -3012,7 +3012,7 @@
    "대량 내려받기"
   ],
   "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B5%AD%EB%A6%BD%EA%B5%AD%EC%96%B4%EC%9B%90&dType=FILE",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.korean.go.kr",
   "auth": "미확인",
   "dataFormat": [
    "CSV",
@@ -3041,7 +3041,7 @@
    "대량 내려받기"
   ],
   "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80&dType=FILE",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.museum.go.kr",
   "auth": "미확인",
   "dataFormat": [
    "CSV"

@@ -3057,7 +3057,12 @@
   "name": "독립기념관",
   "type": "공공기관",
   "country": "대한민국",
-  "links": []
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://i815.or.kr"
+   }
+  ]
  },
  {
   "id": "nfm",
@@ -3100,7 +3105,12 @@
   "name": "대한민국역사박물관",
   "type": "공공기관",
   "country": "대한민국",
-  "links": []
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.much.go.kr"
+   }
+  ]
  },
  {
   "id": "mpva",
@@ -3128,7 +3138,12 @@
   "name": "아르코예술기록원",
   "type": "공공기관",
   "country": "대한민국",
-  "links": []
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://artsarchive.arko.or.kr/"
+   }
+  ]
  },
  {
   "id": "yale-library",
