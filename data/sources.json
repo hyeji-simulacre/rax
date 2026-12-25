@@ -1251,7 +1251,7 @@
    "MCP"
   ],
   "docUrl": "https://github.com/AI-Riksarkivet/ra-mcp",
-  "serviceUrl": "",
+  "serviceUrl": "https://sok.riksarkivet.se/",
   "auth": "미확인",
   "dataFormat": [],
   "terms": "코드 Apache-2.0",
@@ -1279,7 +1279,7 @@
    "MCP"
   ],
   "docUrl": "https://github.com/molanojustin/smithsonian-mcp",
-  "serviceUrl": "",
+  "serviceUrl": "https://collections.si.edu/",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [],
   "terms": "CC0 이미지 여부를 항목별로 표시",
@@ -1337,7 +1337,7 @@
    "MCP"
   ],
   "docUrl": "https://github.com/Kryzo/mcp-europeana",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.europeana.eu/",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [],
   "terms": "",
@@ -1394,7 +1394,7 @@
    "MCP"
   ],
   "docUrl": "https://github.com/rubatoyd/na-openapi-mcp",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.nanet.go.kr/",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "JSON",
@@ -1538,7 +1538,7 @@
    "MCP"
   ],
   "docUrl": "https://github.com/changgi/korea-archive-mcp",
-  "serviceUrl": "",
+  "serviceUrl": "https://korea.archives.ai.kr/channels",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [],
   "terms": "코드 MIT",
@@ -1713,7 +1713,7 @@
    "대량 내려받기"
   ],
   "docUrl": "https://zenodo.org/records/11209325",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.nationaalarchief.nl/onderzoeken/open-data/archiefinventarissen-digitale-object",
   "auth": "키 불필요",
   "dataFormat": [
    "PAGE XML",
@@ -2822,7 +2822,7 @@
    "API"
   ],
   "docUrl": "https://www.data.go.kr/data/15095688/openapi.do",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.ulsan.go.kr/archive/index.jsp",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "XML"
@@ -2952,7 +2952,7 @@
    "MCP"
   ],
   "docUrl": "https://github.com/rubatoyd/nl-openapi-mcp",
-  "serviceUrl": "",
+  "serviceUrl": "https://www.nl.go.kr/",
   "auth": "키 필요(무료 신청)",
   "dataFormat": [
    "CSV",

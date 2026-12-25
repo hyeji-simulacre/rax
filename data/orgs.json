@@ -3136,7 +3136,12 @@
   "name": "울산광역시",
   "type": "공공기관",
   "country": "대한민국",
-  "links": []
+  "links": [
+   {
+    "label": "도시경관기록",
+    "url": "https://www.ulsan.go.kr/archive/index.jsp"
+   }
+  ]
  },
  {
   "id": "arko-arts-archive",
