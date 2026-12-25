@@ -2966,5 +2966,90 @@
    "bab2c43ce1"
   ],
   "notes": "국립중앙도서관 누리집에서 받은 인증키(NL_API_KEY)가 필요해요. API는 검색 한 번에 500건까지만 주므로 결과의 truncated·cap_hit 표시를 확인하세요. HTTP 전송 모드에는 인증이 없어 외부에 열지 말라고 안내해요."
+ },
+ {
+  "id": "ae1ab6ddeb",
+  "name": "한국어기초사전·어문 규범 용례 API (공공데이터포털)",
+  "org": "국립국어원",
+  "orgIds": [
+   "nikl"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학"
+  ],
+  "access": [
+   "API"
+  ],
+  "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B5%AD%EB%A6%BD%EA%B5%AD%EC%96%B4%EC%9B%90&dType=API",
+  "serviceUrl": "",
+  "auth": "키 필요(무료 신청)",
+  "dataFormat": [
+   "XML",
+   "JSON"
+  ],
+  "terms": "한국어기초사전은 공공누리 제1유형(출처표시), 어문 규범 용례는 제2유형(출처표시·상업적 이용금지)",
+  "summary": "한국어 학습자를 위한 한국어기초사전과, 한국어 어문 규범 누리집의 외래어·로마자 표기 용례를 조회해요. 공공데이터포털에는 우리말샘과 표준국어대사전 API도 함께 올라 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-25",
+  "notes": "어문 규범 용례 API는 운영계정으로 바꿀 때 심의 승인이 필요해요."
+ },
+ {
+  "id": "21f1f00c16",
+  "name": "국립국어원 파일데이터 모음 (수어사전·지역어·말뭉치 등)",
+  "org": "국립국어원",
+  "orgIds": [
+   "nikl"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "인문·한국학",
+   "연구데이터"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B5%AD%EB%A6%BD%EA%B5%AD%EC%96%B4%EC%9B%90&dType=FILE",
+  "serviceUrl": "",
+  "auth": "미확인",
+  "dataFormat": [
+   "CSV",
+   "JSON"
+  ],
+  "terms": "데이터셋마다 달라요 (지역어 어휘는 제한 없음, 한국수어누리사전은 공공누리 제4유형)",
+  "summary": "한국수어누리사전과 한국수어사전, 지역어종합정보시스템의 지역별 어휘, 국회 회의록 말뭉치, 한국어 어문규범 규정, 사진으로 보는 생활어, 한국어 학습자 말뭉치, 한국어교수학습샘터 어휘 정보를 파일로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-25",
+  "notes": "지역어 어휘 파일은 표준어와 강원, 경기, 충북, 충남, 전북, 전남, 경북, 경남, 제주의 시군구별 대응 어휘를 함께 담고 있어요."
+ },
+ {
+  "id": "8c49df97ce",
+  "name": "국립중앙박물관 파일데이터 모음 (조선총독부박물관 문권·외규장각 의궤 등)",
+  "org": "국립중앙박물관",
+  "orgIds": [
+   "national-museum-of-korea"
+  ],
+  "country": "대한민국",
+  "region": "국내",
+  "domain": [
+   "박물관·미술관",
+   "기록·아카이브"
+  ],
+  "access": [
+   "대량 내려받기"
+  ],
+  "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80&dType=FILE",
+  "serviceUrl": "",
+  "auth": "미확인",
+  "dataFormat": [
+   "CSV"
+  ],
+  "terms": "데이터셋마다 달라요 (조선총독부박물관 문권·외규장각 의궤는 공공누리 제1유형)",
+  "summary": "조선총독부박물관이 생산한 공문서 585건의 문권 제목·분류·연도, 외규장각 의궤 297책의 원문 이미지·텍스트·해제 정보, 외국 박물관이 소장한 한국문화재, 국립부여박물관 유물정보, 연구자료, 큐레이터 추천 소장품을 CSV로 받을 수 있어요.",
+  "status": "운영 중",
+  "checkedAt": "2026-12-25",
+  "notes": "소장품 검색 API는 e뮤지엄 카드에 따로 있어요."
  }
 ]
