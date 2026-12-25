@@ -2538,7 +2538,7 @@
    "대량 내려받기"
   ],
   "docUrl": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?keyword=%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84_%EA%B8%B0%EB%A1%9D%EC%9B%90&dType=FILE",
-  "serviceUrl": "",
+  "serviceUrl": "https://archives.gyeongnam.go.kr/main.web",
   "auth": "미확인",
   "dataFormat": [
    "CSV"
