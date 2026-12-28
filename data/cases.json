@@ -8097,5 +8097,286 @@
   ],
   "models": [],
   "modelDisclosure": "해당 없음"
+ },
+ {
+  "id": "d87050f004",
+  "title": "AI, 도서관 데이터 더 쉽게 활용한다: 국립중앙도서관, '도서관 정보나루' MCP 서비스 개시",
+  "org": "국립중앙도서관",
+  "orgIds": [
+   "nlk"
+  ],
+  "orgType": "공공기관",
+  "region": "국내",
+  "country": "대한민국",
+  "year": 2026,
+  "format": "MCP·API",
+  "apiType": "MCP",
+  "category": "검색·챗봇",
+  "summary": "국립중앙도서관이 2026년 8월 26일 공공도서관 빅데이터 플랫폼 '도서관 정보나루'에 공식 MCP 서비스를 열었다. 기존 Open API를 바탕으로 인기대출도서, 도서 상세정보, 소장 도서관 조회 등 16종의 도구를 만들어 생성형 AI가 도서관 데이터를 직접 조회할 수 있게 했다. 대상 데이터는 공공도서관 약 1,600곳의 장서 약 2억 권, 대출 약 24.9억 건 규모이며, 12월 성과 보도자료에서 이 MCP 도입을 올해 데이터 개방 성과로 꼽았다.",
+  "tags": [
+   "도서관정보나루",
+   "MCP",
+   "공식 MCP",
+   "국립중앙도서관",
+   "공공도서관"
+  ],
+  "url": "https://www.nl.go.kr/NL/contents/N50603000000.do?schM=view&page=1&viewCount=9&id=58649",
+  "aiTypes": [
+   "AI 연결·기반 데이터"
+  ],
+  "models": [],
+  "modelDisclosure": "해당 없음"
+ },
+ {
+  "id": "d1f4ea878c",
+  "title": "山东聊城将档案信息化建设融入全市数字化转型大局",
+  "titleKo": "산둥 랴오청시당안관, '당안 전문가' 대형모델 운영",
+  "org": "聊城市档案馆",
+  "orgIds": [
+   "liaocheng-archives"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "중국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "검색·챗봇",
+  "summary": "중국 산둥성 랴오청시당안관이 자체 '당안 전문가(档案专家)' 대형모델을 가동해 법률·법규, 혁명역사 기록, 주요 행사 기록 등 주제별 지식베이스를 먼저 만들고 지능형 질의응답과 기록 지식 검색 기능을 업무에 쓰고 있다. 올해 국가당안국 인공지능 응용 시범기관으로 뽑혔고, 시 감사국과 함께 대형언어모델을 감사기록 관리시스템에 넣은 국산 기술 기반 지능형 기록관리시스템도 만들었다. 국가당안국 누리집 보도이며 AI 성능 수치나 바탕 모델 이름은 밝히지 않았다.",
+  "tags": [
+   "대형모델",
+   "지식베이스",
+   "질의응답",
+   "감사기록",
+   "중국 당안관"
+  ],
+  "url": "https://www.saac.gov.cn/daj/c100222/202612/335d0fa649bb4d0586586ad69ef1da10.shtml",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
+ },
+ {
+  "id": "4317534fcf",
+  "title": "Nyt forskningsregister skal gøre Danmark førende i forskning i arv, sygdom og sociale forhold",
+  "titleKo": "덴마크 국립기록원, 손글씨 교회기록부 2만 2천여 권을 AI로 읽어 다세대 가족 등록부 구축",
+  "org": "Rigsarkivet / Aarhus Universitet / Københavns Universitet",
+  "orgIds": [
+   "rigsarkivet",
+   "aarhus-university",
+   "university-of-copenhagen"
+  ],
+  "orgType": "공공기관",
+  "region": "해외",
+  "country": "덴마크",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "OCR·고문서",
+  "summary": "덴마크 국립기록원(Rigsarkivet)이 오르후스대·코펜하겐대와 함께 손으로 쓴 교회기록부를 디지털화하고, 이름·날짜·가족관계를 읽는 전용 기계학습 모델로 구조화해 주민등록(CPR)과 연결하는 '다세대 등록부'를 만들고 있다. 2026년 9월 발표 기준 교회기록부 2만 2천여 권을 디지털화·전사했고, 1920~1960년 출생자의 가족관계 약 100만 건을 새로 찾아냈다. 베타판이 이미 공개돼 The Lancet Psychiatry 연구에 쓰였고, 노보 노디스크 재단이 3년 연장 사업에 1천만 크로네를 더 지원한다. 사용 모델 이름은 밝히지 않았다.",
+  "tags": [
+   "교회기록부",
+   "손글씨 인식",
+   "레코드 링크",
+   "등록부",
+   "늦게 찾은 사례"
+  ],
+  "url": "https://via.ritzau.dk/pressemeddelelse/15116536/nyt-forskningsregister-skal-gore-danmark-forende-i-forskning-i-arv-sygdom-og-sociale-forhold",
+  "aiTypes": [
+   "OCR·손글씨 인식",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
+ },
+ {
+  "id": "911454ab41",
+  "title": "International collaboration (VŠE Prague, UT Austin, UC Berkeley) builds agentic AI system for CIA FOIA archives",
+  "titleKo": "CIA 정보공개 기록 2,122쪽을 에이전트 AI로 분석한 국제 공동연구",
+  "org": "Prague University of Economics and Business / UT Austin / UC Berkeley Library",
+  "orgIds": [
+   "vse-prague",
+   "ut-austin",
+   "uc-berkeley"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "기사·발표",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "프라하경제대·텍사스대 오스틴·UC버클리 연구진이 대량 디지털 기록에서 구조화된 역사 정보를 뽑아내는 8개 에이전트 기반 LLM 시스템을 만들어 CIA 정보공개 열람실의 1968년 체코슬로바키아 관련 대통령 일일 브리핑 201건(2,122쪽)에 적용했다. OCR로 얻은 137만여 자 가운데 관련 있는 26만 5,550자(19.3%)만 추려 월별 요약, 인물·기관·사건 연표, 주제별 보도 비중을 만들었다. 완전 자동 분석은 아직 믿기 어려워 사람 검토가 필요하다고 결론지었고, 사용 모델 이름은 밝히지 않았다(The Electronic Library 게재).",
+  "tags": [
+   "에이전트 AI",
+   "FOIA 공개 기록",
+   "CIA",
+   "정보 추출",
+   "늦게 찾은 사례"
+  ],
+  "url": "https://update.lib.berkeley.edu/2026/01/26/international-collaboration-vse-prague-ut-austin-uc-berkeley-builds-agentic-ai-system-for-cia-foia-archives/",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
+ },
+ {
+  "id": "a4e952b39b",
+  "title": "From Retrieval to Reasoning: Knowledge Graph Augmented Generative AI for Cultural Archives",
+  "titleKo": "ChatLoS v3: 지식그래프를 더한 메릴랜드주 노예제 기록 대화형 검색",
+  "org": "University of Maryland / Maryland State Archives",
+  "orgIds": [
+   "university-of-maryland",
+   "maryland-state-archives"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "논문",
+  "category": "검색·챗봇",
+  "summary": "메릴랜드대 연구진이 메릴랜드주립기록관의 '노예제의 유산(Legacy of Slavery)' 데이터셋을 대화로 조회하는 ChatLoS를 RAG(v1), 에이전트(v2)에 이어 Neo4j 지식그래프를 결합한 v3로 발전시켰다. 답변마다 그래프 질의와 원 기록 링크를 보여 줘 출처와 근거를 확인할 수 있게 했다. 전문 아카이비스트 평가에서 지식그래프를 더한 판이 사용성과 신뢰를 높였다고 보고했으며, 평가는 정성적이고 사용한 LLM 이름은 밝히지 않았다(SAA 2026년 2월 공개).",
+  "tags": [
+   "지식그래프",
+   "RAG",
+   "출처 표시",
+   "노예제 기록",
+   "늦게 찾은 사례"
+  ],
+  "url": "https://www2.archivists.org/sites/all/files/Gnanasekaran_Marciano_paper.pdf",
+  "aiTypes": [
+   "생성형 LLM"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
+ },
+ {
+  "id": "cb81840d3a",
+  "title": "Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?",
+  "titleKo": "역사 인쇄물 전사, AI 에이전트로 다시 확인하면 나아질까",
+  "org": "University of Zurich (Paul Götz)",
+  "orgIds": [
+   "university-of-zurich"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "스위스",
+  "year": 2026,
+  "format": "논문",
+  "category": "OCR·고문서",
+  "summary": "취리히대 연구자가 쪽마다 불확실한 부분을 확대해 보고 결과를 원본과 대조한 뒤 넘어가는 오픈소스 전사·추출 에이전트 'Mabillon'을 만들어, 관보·주소록 등 6종 120쪽에서 같은 모델의 한 번 호출과 비교했다. 6개 모델 12개 비교 중 에이전트가 뚜렷하게 나아진 것은 한 번 호출이 크게 실패한 2건뿐이었고(Claude Haiku 5.5 문자오류율 0.137→0.077, GPT-6.1 Sol 추출 F1 0.903→0.948), 비용은 1.97~9.35배 들었다. 한 번 호출 오류율은 0.035~0.184로 Tesseract(0.216)보다 낮아, 작업 방식보다 모델 선택이 더 중요하다고 결론지었다.",
+  "tags": [
+   "AI 에이전트",
+   "역사 인쇄물",
+   "전사",
+   "정보 추출",
+   "비용 비교"
+  ],
+  "url": "https://arxiv.org/abs/2612.11774",
+  "aiTypes": [
+   "생성형 LLM",
+   "OCR·손글씨 인식"
+  ],
+  "models": [
+   "Claude Haiku 5.5",
+   "GPT-6.1 Sol",
+   "Tesseract"
+  ],
+  "modelDisclosure": "명시"
+ },
+ {
+  "id": "5aac6ff6c3",
+  "title": "Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing",
+  "titleKo": "고전학 서지 데이터베이스 주제색인, LLM과 지도학습 분류기 비교",
+  "org": "University of Augsburg",
+  "orgIds": [
+   "university-of-augsburg"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "독일",
+  "year": 2026,
+  "format": "논문",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "아우크스부르크대 연구진이 고전학 다국어 서지 'Gnomon Bibliographic Database'로 주제명 648개짜리 계층형 다중 분류 벤치마크를 만들어, 공개 가중치 LLM 4종의 제로샷 주제색인과 지도학습 분류기를 비교했다. 미세조정한 지도학습 모델이 제로샷 LLM보다 꾸준히 나았고 계층 구조를 반영한 분류기가 가장 좋았으며, LLM으로 만든 합성 데이터는 드문 주제명에 특히 도움이 됐다. CHR 2027 발표 논문이며 초록에는 모델 이름이 없다.",
+  "tags": [
+   "주제색인",
+   "서지 데이터베이스",
+   "통제어휘",
+   "합성 데이터",
+   "고전학"
+  ],
+  "url": "https://arxiv.org/abs/2612.16875",
+  "aiTypes": [
+   "생성형 LLM",
+   "분류·기계학습"
+  ],
+  "models": [],
+  "modelDisclosure": "밝히지 않음"
+ },
+ {
+  "id": "fbc4b85a5a",
+  "title": "Plurality, Framing, and Evidence Boundaries in AI-Generated Museum Interpretation: A Qwen3-VL Diagnostic Study",
+  "titleKo": "소장품 기록으로 AI가 쓴 박물관 해설, 근거는 얼마나 지켰나",
+  "org": "University of the Peloponnese (Amalia Foka)",
+  "orgIds": [
+   "university-of-the-peloponnese"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "그리스",
+  "year": 2026,
+  "format": "논문",
+  "category": "메타데이터·기술·패러데이터",
+  "summary": "펠로폰네소스대 연구자가 작품 이미지와 소장품 목록 7개 항목을 Qwen3-VL 세 가지 설정에 주고 작품 48점의 해설 432건을 만들어, 해석이 실제로 다른지와 주장마다 근거가 있는지를 점검했다. 복수 해석은 모두 두 가지 읽기를 담았지만 근거 구분은 평균 5점 만점에 3.0점이었고, 주장 단위 144개 중 38개가 근거가 없거나 근거와 어긋났다. 연구자는 출처가 보이고 주장별로 검토할 수 있는 편집 절차가 필요하다고 제안했다.",
+  "tags": [
+   "박물관 해설",
+   "소장품 기록",
+   "근거 검증",
+   "환각",
+   "VLM"
+  ],
+  "url": "https://arxiv.org/abs/2612.01246",
+  "aiTypes": [
+   "생성형 LLM",
+   "이미지·영상 분석"
+  ],
+  "models": [
+   "Qwen3-VL"
+  ],
+  "modelDisclosure": "명시"
+ },
+ {
+  "id": "cd8690303f",
+  "title": "From Digital Library Records to Trust-Grounded Virtual Experts for Knowledge Retention",
+  "titleKo": "NASA 기술보고서 기록으로 퇴직 전문가의 지식을 묻고 답하는 '가상 전문가'",
+  "org": "Old Dominion University / NASA Langley Research Center",
+  "orgIds": [
+   "old-dominion-university",
+   "nasa"
+  ],
+  "orgType": "학계·연구",
+  "region": "해외",
+  "country": "미국",
+  "year": 2026,
+  "format": "논문",
+  "category": "검색·챗봇",
+  "summary": "올드도미니언대와 NASA 랭글리 연구센터 출신 연구진이 NASA 기술보고서 서버(NTRS)의 저자별 출판 기록으로 전문가마다 지식그래프를 만들어, 떠난 전문가의 지식을 질의응답으로 남기는 '가상 전문가' 시제품을 만들었다. 74편·5,866청크에서 개체 25,534개와 관계 22,734개를 뽑았고, 신뢰도를 따라 경로를 찾는 검색법(TPPR)으로 GPT-4o 기반 다중 단계 질의응답을 평가했다(2WikiMultihopQA 정확일치 56.5%, MuSiQue 32.5%). NASA 전문가 10명이 참여한 소규모 시범도 함께 보고했다.",
+  "tags": [
+   "지식 보존",
+   "지식그래프",
+   "디지털 도서관",
+   "질의응답",
+   "출처 추적"
+  ],
+  "url": "https://arxiv.org/abs/2612.31496",
+  "aiTypes": [
+   "생성형 LLM",
+   "임베딩·의미 검색"
+  ],
+  "models": [
+   "GPT-4o"
+  ],
+  "modelDisclosure": "명시"
  }
 ]
