@@ -3221,5 +3221,145 @@
     "url": "https://sakana.ai"
    }
   ]
+ },
+ {
+  "id": "liaocheng-archives",
+  "name": "聊城市档案馆",
+  "nameKo": "랴오청시당안관",
+  "type": "공공기관",
+  "country": "중국",
+  "links": []
+ },
+ {
+  "id": "aarhus-university",
+  "name": "Aarhus Universitet",
+  "type": "학계·연구",
+  "country": "덴마크",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.au.dk"
+   }
+  ]
+ },
+ {
+  "id": "university-of-copenhagen",
+  "name": "Københavns Universitet",
+  "type": "학계·연구",
+  "country": "덴마크",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.ku.dk"
+   }
+  ]
+ },
+ {
+  "id": "vse-prague",
+  "name": "Prague University of Economics and Business (VŠE)",
+  "type": "학계·연구",
+  "country": "체코",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.vse.cz"
+   }
+  ]
+ },
+ {
+  "id": "ut-austin",
+  "name": "The University of Texas at Austin",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.utexas.edu"
+   }
+  ]
+ },
+ {
+  "id": "uc-berkeley",
+  "name": "University of California, Berkeley",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.berkeley.edu"
+   }
+  ]
+ },
+ {
+  "id": "maryland-state-archives",
+  "name": "Maryland State Archives",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://msa.maryland.gov"
+   }
+  ]
+ },
+ {
+  "id": "university-of-zurich",
+  "name": "University of Zurich",
+  "type": "학계·연구",
+  "country": "스위스",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.uzh.ch"
+   }
+  ]
+ },
+ {
+  "id": "university-of-augsburg",
+  "name": "University of Augsburg",
+  "type": "학계·연구",
+  "country": "독일",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.uni-augsburg.de"
+   }
+  ]
+ },
+ {
+  "id": "university-of-the-peloponnese",
+  "name": "University of the Peloponnese",
+  "type": "학계·연구",
+  "country": "그리스",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.uop.gr"
+   }
+  ]
+ },
+ {
+  "id": "old-dominion-university",
+  "name": "Old Dominion University",
+  "type": "학계·연구",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.odu.edu"
+   }
+  ]
+ },
+ {
+  "id": "nasa",
+  "name": "NASA",
+  "type": "공공기관",
+  "country": "미국",
+  "links": [
+   {
+    "label": "홈페이지",
+    "url": "https://www.nasa.gov"
+   }
+  ]
  }
 ]
