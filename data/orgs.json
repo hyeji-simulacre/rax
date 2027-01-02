@@ -3361,5 +3361,27 @@
     "url": "https://www.nasa.gov"
    }
   ]
+ },
+ {
+  "id": "national-archives-of-malaysia",
+  "name": "Arkib Negara Malaysia (National Archives of Malaysia)",
+  "nameKo": "말레이시아 국가기록원",
+  "type": "공공기관",
+  "country": "말레이시아",
+  "links": []
+ },
+ {
+  "id": "ph7-conservation",
+  "name": "pH7°",
+  "type": "기업",
+  "country": "대한민국",
+  "links": []
+ },
+ {
+  "id": "thais-simonian",
+  "name": "타이스 시모니언",
+  "type": "개인·커뮤니티",
+  "country": "미국",
+  "links": []
  }
 ]
